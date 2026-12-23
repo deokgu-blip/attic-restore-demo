@@ -699,8 +699,8 @@
   {
    "id": "models-tools",
    "path": "models/tools.glb",
-   "bytes": 356156,
-   "sha256": "ec8064734d9975b2a66e0ae5f59c3b44596b5f6353949834f5cdcb5326768fa2",
+   "bytes": 872596,
+   "sha256": "ce5aa67c47016b9fb2c52cb63c3f887b1ba10fdb3b42d67a5f68318829b96fcd",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
