@@ -16,8 +16,8 @@
      "to": "steel"
     },
     {
-     "tool": "torch",
-     "to": "blued"
+     "tool": "polish",
+     "to": "chrome"
     }
    ],
    "after": [],
@@ -212,8 +212,8 @@
      "to": "steel"
     },
     {
-     "tool": "torch",
-     "to": "blued"
+     "tool": "polish",
+     "to": "chrome"
     }
    ],
    "after": [

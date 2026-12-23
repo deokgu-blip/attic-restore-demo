@@ -143,12 +143,8 @@
      "to": "steel"
     },
     {
-     "tool": "primer",
-     "to": "primer"
-    },
-    {
-     "tool": "paint",
-     "to": "paint"
+     "tool": "polish",
+     "to": "chrome"
     }
    ],
    "after": [
@@ -168,8 +164,7 @@
     -90,
     0,
     0
-   ],
-   "color": 1
+   ]
   },
   {
    "id": "dial",
