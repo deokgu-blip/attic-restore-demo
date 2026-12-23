@@ -579,32 +579,32 @@
   {
    "id": "fonts-dohyeon",
    "path": "fonts/dohyeon.woff2",
-   "bytes": 51908,
-   "sha256": "37e9b0bbd03c88630094ccc3009e16d53bd11a842a5f90c78e32d0890d43b046",
+   "bytes": 52848,
+   "sha256": "106ff5158b8f12a66ab9c4320008f2772275e4a2e0f21cf2ba6994522eed5b4e",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 57740,
-   "sha256": "5903bfa9924e7725889edfb6b2745956fdac8b592a3b9e331a9c8b84d98678a9",
+   "bytes": 58820,
+   "sha256": "968f2f41b48dcae24897bf7d6e248247f52c8f5520fa10fcbb266054e7717cf3",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 57700,
-   "sha256": "52930984dc338aac4a3a7db42f1db343ba59a4a5dd24308d4fa566f829ee63bb",
+   "bytes": 58964,
+   "sha256": "6ace201fafd759cfef808fc2e1d050db944441f29f622565b588ec9e4bb9e67c",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-800",
    "path": "fonts/pretendard-800.woff2",
-   "bytes": 58028,
-   "sha256": "cbbc512c465de1ca9f963a7ccd81e7fecf1b3644cf951c7ba2b1dabd58e908d9",
+   "bytes": 58916,
+   "sha256": "4ae0dd142ba80c0e3e0d1eb75cbdb39d499a2c25be92aaa5ddfc25c482313d30",
    "source": "fonts",
    "generatedBy": "fonts"
   },
