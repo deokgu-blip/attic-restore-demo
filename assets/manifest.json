@@ -1,0 +1,508 @@
+{
+ "assets": [
+  {
+   "id": "audio-air",
+   "path": "audio/air.m4a",
+   "bytes": 26940,
+   "sha256": "a2178902ca48a5bb658d98b464aea857efe0c92726a25ade6880076cb87a4364",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-attach",
+   "path": "audio/attach.m4a",
+   "bytes": 6433,
+   "sha256": "586aff81f4ab88b6345227d9af9c665be356e10738827562df3c35764758da83",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-bath",
+   "path": "audio/bath.m4a",
+   "bytes": 26964,
+   "sha256": "bd7696727240bb04cc4c6f0c48225e1d70f905a018be5b19d05415add919c839",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-blast",
+   "path": "audio/blast.m4a",
+   "bytes": 26860,
+   "sha256": "09cdb7d6ebd8a0f40a243250990a75d0a015119e12f7eb5519919101b8268b8f",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-click",
+   "path": "audio/click.m4a",
+   "bytes": 2112,
+   "sha256": "7de6a282fe9dea7cbe1c7ca1bc78121ff98ea56afad1e3eab157039bf13222ae",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-creak",
+   "path": "audio/creak.m4a",
+   "bytes": 7414,
+   "sha256": "2717642870d52ab740f00e786602e62a2328a47ebfca79f8433912003165a601",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-finish",
+   "path": "audio/finish.m4a",
+   "bytes": 69287,
+   "sha256": "4d31e6979a36b3cf92639b4722809106adcfbfeeebf6f47a5338e1ff64a2a1a1",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-laser",
+   "path": "audio/laser.m4a",
+   "bytes": 26920,
+   "sha256": "f6b73d7534f781e5369cbe85b327921baa17615edc26753b1221665f0e0259af",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-lift",
+   "path": "audio/lift.m4a",
+   "bytes": 5719,
+   "sha256": "122cbc89fe21e9bcf2f5bb03f1f1945d6dfdec5e09d1c40b7f0e89c0c8ddb08d",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-match",
+   "path": "audio/match.m4a",
+   "bytes": 11245,
+   "sha256": "7ea9324c3aa49ab2a7a0393d07e44cf126bb4a8bb24ac14a9e9b7a103ecee3d1",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-music",
+   "path": "audio/music.m4a",
+   "bytes": 909991,
+   "sha256": "2a6355143855a67918acad80efb6c69b08b0d0ee8e2598711be343cd86f26158",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-place",
+   "path": "audio/place.m4a",
+   "bytes": 6060,
+   "sha256": "6c621e7ef57d0a8cee241bf642e343c9c860e0fdda222f30f647fa703fd6c599",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-polish",
+   "path": "audio/polish.m4a",
+   "bytes": 26932,
+   "sha256": "55cce2daefdce170b4eed59c2a8f3f77df7863b3df226a38ec9958622fac503d",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-pop",
+   "path": "audio/pop.m4a",
+   "bytes": 4104,
+   "sha256": "ad39800334693041048317785d3272f2ad6b7a06548f0a6178793ec3f7196e01",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-rain",
+   "path": "audio/rain.m4a",
+   "bytes": 153214,
+   "sha256": "78fe201cd8dae0fc3e8e76b7254b1e256d6a54811825dbf560b5eccb7d804d7f",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-ratchet",
+   "path": "audio/ratchet.m4a",
+   "bytes": 7968,
+   "sha256": "350399e0f4c1a72d825b5839ba606bb9c7d50351208ffd9b6bbddbc083058c38",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-restored",
+   "path": "audio/restored.m4a",
+   "bytes": 39981,
+   "sha256": "5534c106db98eb0ce30c8668e36c4ccef52fc4b1454c26fc9d6328dde58d2cfb",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-spray",
+   "path": "audio/spray.m4a",
+   "bytes": 26915,
+   "sha256": "dc872b86b074c34c853c25c64cdcf3487c6338f2068ec5b8a64d69080bed46dc",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-stage",
+   "path": "audio/stage.m4a",
+   "bytes": 21460,
+   "sha256": "172430315a764616d024d809dc8204ab7c0ced2c2c89a4caecaefa7f67856c79",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-strip",
+   "path": "audio/strip.m4a",
+   "bytes": 26972,
+   "sha256": "effec0d290f10306e9e243a0985ecfe3262b6dac8d56540e4cc40795ce974088",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-torch",
+   "path": "audio/torch.m4a",
+   "bytes": 26852,
+   "sha256": "0e9c5bee55c46cdae9f3b519a3db40c602925e45f99339706033b91ca4d60837",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-uv",
+   "path": "audio/uv.m4a",
+   "bytes": 7911,
+   "sha256": "275d1e64714dcf95f5d406c6a9e497e21c39719e0aa2199f51e6f42ce022015e",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "data-phone-shapes",
+   "path": "data/phone-shapes.json",
+   "bytes": 932,
+   "sha256": "e5e83539cebe45a2e438d0049d7e6d7833ff1f9a583b8728453e357f540b1837",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-phone",
+   "path": "data/phone.json",
+   "bytes": 8718,
+   "sha256": "a90e7088d2aec97c7efdd63a46ca45f7565651ccfb62a77a48df6af619a6403b",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-room",
+   "path": "data/room.json",
+   "bytes": 79,
+   "sha256": "c8d47d768abfb89e191e2e990723cb72cd5abdbc8ce57881b3e2578804e9ec76",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "fonts-dohyeon",
+   "path": "fonts/dohyeon.woff2",
+   "bytes": 40980,
+   "sha256": "8e63a450849d1943e900f3c3daa8b7733a0aa1944f4b146b7968d31310bafb19",
+   "source": "fonts",
+   "generatedBy": "fonts"
+  },
+  {
+   "id": "fonts-pretendard-500",
+   "path": "fonts/pretendard-500.woff2",
+   "bytes": 45172,
+   "sha256": "95e80ff070d22f1881a60e8a826f032b429b7e6f109643349359374a0bbc28dc",
+   "source": "fonts",
+   "generatedBy": "fonts"
+  },
+  {
+   "id": "fonts-pretendard-700",
+   "path": "fonts/pretendard-700.woff2",
+   "bytes": 45412,
+   "sha256": "f7b9e299601b811402e415bab8eb71604fb3af361ad682616942a95b72a53f94",
+   "source": "fonts",
+   "generatedBy": "fonts"
+  },
+  {
+   "id": "fonts-pretendard-800",
+   "path": "fonts/pretendard-800.woff2",
+   "bytes": 45476,
+   "sha256": "f7fadd34fd80744bcb0674c865a5afe064a3b0b42a41fd7bbfac2eb851193bc4",
+   "source": "fonts",
+   "generatedBy": "fonts"
+  },
+  {
+   "id": "models-phone",
+   "path": "models/phone.glb",
+   "bytes": 808724,
+   "sha256": "39394c0a1089688ba886fb8812e1e8a42fe64e129cae936556650a93101ad86a",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-room",
+   "path": "models/room.glb",
+   "bytes": 754744,
+   "sha256": "59e5aea833a4245ac55f5c35374d8dd65b9531e3f7451286542acc506ebf8833",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-tools",
+   "path": "models/tools.glb",
+   "bytes": 277444,
+   "sha256": "c6d803a8f9d243fd82bbf47aa0f30b8df57a14dba7a0c14d2f2ab3a16231f81c",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "textures-dial",
+   "path": "textures/dial.webp",
+   "bytes": 48368,
+   "sha256": "186208ff573f5d09eedc4c6876a93d693576510f5db54b2d319a60826b651b41",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-env",
+   "path": "textures/env.hdr",
+   "bytes": 1623272,
+   "sha256": "3cc3422e6b08df218ef1d840e34a0950dad89b1ef308f069051f0f39df8b8f56",
+   "source": "raw/",
+   "generatedBy": "pack_tex"
+  },
+  {
+   "id": "textures-phone-bell",
+   "path": "textures/phone-bell.webp",
+   "bytes": 27232,
+   "sha256": "5e1b80ad67a4399b5f58f5cf4d4365a1f6538d2e9c9a7fa6068c8740933581fa",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-phone-cradle",
+   "path": "textures/phone-cradle.webp",
+   "bytes": 90408,
+   "sha256": "1917b025719f99fd37764ce9e1f9a3c6de67ed999e86a02d3a7dba6e739819b4",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-phone-ear",
+   "path": "textures/phone-ear.webp",
+   "bytes": 32582,
+   "sha256": "7ee0ff968eaa36f9ba0da2f5ea4be6d1f5cb879f8b742e3858af8206f25a797e",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-phone-earpad",
+   "path": "textures/phone-earpad.webp",
+   "bytes": 23512,
+   "sha256": "f4422145266aa6708fda16928d546098fd2bff91efe90778fb77bbbbb11d0ffb",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-phone-face",
+   "path": "textures/phone-face.webp",
+   "bytes": 13034,
+   "sha256": "5e4db46b739aecc4945d57a0ce9a41e273215cde31f8cd77893ca063de75f77f",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-phone-handle",
+   "path": "textures/phone-handle.webp",
+   "bytes": 19908,
+   "sha256": "786b7291f56dfd308e6ebebb2ad6e5e927aae868bcb9e51ebb0e47e6493bf50e",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-phone-horn",
+   "path": "textures/phone-horn.webp",
+   "bytes": 34206,
+   "sha256": "c6a80df23a325b53549a74877480e5a753c730da049814c2b76ca2780cb9e2bc",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-phone-mouth",
+   "path": "textures/phone-mouth.webp",
+   "bytes": 37440,
+   "sha256": "0bb5460d389ab5dd4a19b5f0e6c1594dba0586a2a273d553c6797fde024f43d0",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-phone-pan",
+   "path": "textures/phone-pan.webp",
+   "bytes": 51144,
+   "sha256": "4c9e70895d85ee90c2363353a13d1c41751e53209bf94813885dcbab2110bab3",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-phone-screw",
+   "path": "textures/phone-screw.webp",
+   "bytes": 12364,
+   "sha256": "7c5ae11d04181977eba39d514910142afc30cb81885e6faab317f887a946f86c",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 256,
+   "height": 256
+  },
+  {
+   "id": "textures-phone-shell",
+   "path": "textures/phone-shell.webp",
+   "bytes": 90864,
+   "sha256": "8ad5d7ac0e72d623415121a861daa7863997141eef87de4875812a0c4d5adcca",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-phone-wheel",
+   "path": "textures/phone-wheel.webp",
+   "bytes": 54866,
+   "sha256": "8ea31527cde03c60f3eb8854a19771889542e38d3cb13a250a584bc02b65c152",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-phone-works",
+   "path": "textures/phone-works.webp",
+   "bytes": 244272,
+   "sha256": "d743d66e78d2f14372390c1843b69646a57220154472bbddfc6df27eb2dd2809",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-room-bench",
+   "path": "textures/room-bench.webp",
+   "bytes": 392654,
+   "sha256": "659a3fbf19d1a9596550d290c56737216a6e706328e8e6a6da60fe92dc6d531a",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "id": "textures-room-far",
+   "path": "textures/room-far.webp",
+   "bytes": 133212,
+   "sha256": "69959b1fb5b88cb4b42c4a10f999fd6745ae934a346745924e8f5337dec48311",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-room-mat",
+   "path": "textures/room-mat.webp",
+   "bytes": 239718,
+   "sha256": "c790344e3facb9790b9d748036792de2d004cbee942c2cab7e8673aacc37b4f0",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 2048,
+   "height": 1352
+  },
+  {
+   "id": "textures-room-props",
+   "path": "textures/room-props.webp",
+   "bytes": 365284,
+   "sha256": "a894d4d3de76ca9e9b628ab82e131af10ba510e016bb3f82a9a5b9d05ab2f77c",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "id": "textures-room-room",
+   "path": "textures/room-room.webp",
+   "bytes": 310748,
+   "sha256": "79e685ecf968d0feabccbf047b840026153d7d53029ac1cf0d914a45637e0758",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "id": "textures-rust",
+   "path": "textures/rust.webp",
+   "bytes": 92726,
+   "sha256": "c17af389e27fe021143e213cdfd57282c355654a3d95f7c865227a3ed439cc50",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-soil",
+   "path": "textures/soil.webp",
+   "bytes": 150286,
+   "sha256": "cd3a828c7d4aef2f5c05660e237351af780901368f3182f5e7fd5f1f6e6bdb74",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-wear",
+   "path": "textures/wear.webp",
+   "bytes": 502468,
+   "sha256": "778e70c8c8887d16f8f90ef46740763a4c24441641d4c6b1e596feaaf1721f61",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-wood",
+   "path": "textures/wood.webp",
+   "bytes": 42884,
+   "sha256": "14f5c39445e0cb2f4d4817af6a4413c4708b8d80d685ee6421fe1345a95105d1",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "ui-phone",
+   "path": "ui/phone.webp",
+   "bytes": 14328,
+   "sha256": "ea113ed1f01b47701fc145a12b31c3aa2c842953c9284bd2db6af3c5e53af75b",
+   "source": "pipeline/blender/",
+   "generatedBy": "icons",
+   "width": 256,
+   "height": 256
+  }
+ ]
+}

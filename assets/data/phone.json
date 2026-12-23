@@ -1,0 +1,756 @@
+{
+ "id": "phone",
+ "name": "탁상 다이얼 전화기",
+ "origin": "유럽, 1930년대",
+ "base": "pan",
+ "hoverM": 0.075,
+ "parts": [
+  {
+   "id": "pan",
+   "name": "바닥판",
+   "look": "oldpaint",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "steel"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.17,
+    0,
+    -0.235
+   ],
+   "turn": [
+    0,
+    8,
+    0
+   ],
+   "color": 0,
+   "old": "#2f6b4f"
+  },
+  {
+   "id": "works",
+   "name": "벨 장치",
+   "look": "dusty",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "works"
+    }
+   ],
+   "after": [
+    "shell"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.085,
+    0,
+    -0.262
+   ],
+   "turn": [
+    0,
+    -14,
+    0
+   ]
+  },
+  {
+   "id": "shell",
+   "name": "몸통",
+   "look": "oldpaint",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "steel"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [
+    "bell",
+    "face"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.345,
+    0,
+    -0.215
+   ],
+   "turn": [
+    0,
+    -16,
+    0
+   ],
+   "color": 0,
+   "old": "#2f6b4f"
+  },
+  {
+   "id": "bell",
+   "name": "종",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "cradle"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.47,
+    0,
+    0.0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "cradle",
+   "name": "받침대",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "handle"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.4,
+    0,
+    0.13
+   ],
+   "turn": [
+    -90,
+    0,
+    25
+   ],
+   "stuck": true
+  },
+  {
+   "id": "face",
+   "name": "숫자판",
+   "look": "grime",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "enamel"
+    }
+   ],
+   "after": [
+    "wheel"
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    -0.36,
+    0,
+    -0.095
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "wheel",
+   "name": "손가락판",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    -0.47,
+    0,
+    -0.17
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "handle",
+   "name": "손잡이",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [
+    "ear",
+    "mouth"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.385,
+    0,
+    0.135
+   ],
+   "turn": [
+    0,
+    32,
+    0
+   ],
+   "color": 0,
+   "old": "#3f7a5a"
+  },
+  {
+   "id": "ear",
+   "name": "수화기 통",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "earpad"
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "tray": [
+    -0.285,
+    0,
+    0.265
+   ],
+   "turn": [
+    0,
+    30,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "earpad",
+   "name": "수화기 덮개",
+   "look": "dusty",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "bakelite"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "tray": [
+    0.47,
+    0,
+    0.255
+   ],
+   "turn": [
+    180,
+    0,
+    0
+   ],
+   "color": 0
+  },
+  {
+   "id": "mouth",
+   "name": "송화기 통",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "horn"
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "tray": [
+    -0.46,
+    0,
+    0.275
+   ],
+   "turn": [
+    0,
+    -20,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "horn",
+   "name": "송화구",
+   "look": "dusty",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "bakelite"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "tray": [
+    0.27,
+    0,
+    0.27
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "color": 0
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "pan0",
+   "kind": "screw",
+   "at": [
+    -0.083,
+    0.004,
+    0.064
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "on": "pan",
+   "holds": [
+    "shell"
+   ]
+  },
+  {
+   "id": "pan1",
+   "kind": "screw",
+   "at": [
+    0.083,
+    0.004,
+    0.064
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "on": "pan",
+   "holds": [
+    "shell"
+   ]
+  },
+  {
+   "id": "pan2",
+   "kind": "screw",
+   "at": [
+    0.083,
+    0.004,
+    -0.064
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "on": "pan",
+   "holds": [
+    "shell"
+   ]
+  },
+  {
+   "id": "pan3",
+   "kind": "screw",
+   "at": [
+    -0.083,
+    0.004,
+    -0.064
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "on": "pan",
+   "holds": [
+    "shell"
+   ]
+  },
+  {
+   "id": "works0",
+   "kind": "screw",
+   "at": [
+    -0.068,
+    0.0132,
+    0.03
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "works",
+   "holds": [
+    "works"
+   ],
+   "after": [
+    "shell"
+   ]
+  },
+  {
+   "id": "works1",
+   "kind": "screw",
+   "at": [
+    0.068,
+    0.0132,
+    -0.006
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "works",
+   "holds": [
+    "works"
+   ],
+   "after": [
+    "shell"
+   ]
+  },
+  {
+   "id": "wheel0",
+   "kind": "screw",
+   "at": [
+    0,
+    0.064,
+    0.0908
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "wheel",
+   "holds": [
+    "wheel"
+   ]
+  },
+  {
+   "id": "face0",
+   "kind": "screw",
+   "at": [
+    -0.0125,
+    0.064,
+    0.0836
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "face",
+   "holds": [
+    "face"
+   ],
+   "after": [
+    "wheel"
+   ]
+  },
+  {
+   "id": "face1",
+   "kind": "screw",
+   "at": [
+    0.0125,
+    0.064,
+    0.0836
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "face",
+   "holds": [
+    "face"
+   ],
+   "after": [
+    "wheel"
+   ]
+  },
+  {
+   "id": "ear0",
+   "kind": "screw",
+   "at": [
+    -0.07855,
+    0.1947,
+    0.01659
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "ear",
+   "holds": [
+    "earpad"
+   ]
+  },
+  {
+   "id": "ear1",
+   "kind": "screw",
+   "at": [
+    -0.10258,
+    0.1947,
+    -0.00281
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "ear",
+   "holds": [
+    "earpad"
+   ]
+  },
+  {
+   "id": "ear2",
+   "kind": "screw",
+   "at": [
+    -0.0737,
+    0.1947,
+    -0.01376
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "ear",
+   "holds": [
+    "earpad"
+   ]
+  },
+  {
+   "id": "mouth0",
+   "kind": "screw",
+   "at": [
+    0.085,
+    0.186,
+    0.0186
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "mouth",
+   "holds": [
+    "horn"
+   ]
+  },
+  {
+   "id": "mouth1",
+   "kind": "screw",
+   "at": [
+    0.085,
+    0.186,
+    -0.0186
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "mouth",
+   "holds": [
+    "horn"
+   ]
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 201",
+   "rgb": "#2b3f66"
+  },
+  {
+   "code": "G 114",
+   "rgb": "#7c2320"
+  },
+  {
+   "code": "G 305",
+   "rgb": "#1f4d3d"
+  },
+  {
+   "code": "G 412",
+   "rgb": "#c9ccc4"
+  },
+  {
+   "code": "G 007",
+   "rgb": "#1c1c1f"
+  },
+  {
+   "code": "G 530",
+   "rgb": "#c4681f"
+  },
+  {
+   "code": "G 618",
+   "rgb": "#d8a92f"
+  },
+  {
+   "code": "G 722",
+   "rgb": "#5e7f8c"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    0,
+    0.15,
+    0.0
+   ],
+   "text": "몸통 위의 종은 전화국에서 보낸 교류 전류로 울렸다. 전류의 방향이 바뀔 때마다 추가 좌우로 움직여 종을 쳤다."
+  },
+  {
+   "at": [
+    0.026,
+    0.064,
+    0.094
+   ],
+   "text": "다이얼을 돌렸다 놓으면 태엽이 되돌아오며 번호만큼 전류를 끊는다. 0번은 열 번 끊는다."
+  },
+  {
+   "at": [
+    0.085,
+    0.16,
+    0.02
+   ],
+   "text": "송화기 안에는 탄소 알갱이가 들어 있다. 목소리에 눌리면 저항이 바뀌고, 그 변화가 소리로 전해진다."
+  },
+  {
+   "at": [
+    -0.05,
+    0.178,
+    0.0
+   ],
+   "text": "수화기를 받침대에 올리면 그 무게로 안쪽 스위치가 눌려 통화가 끊긴다."
+  }
+ ]
+}
