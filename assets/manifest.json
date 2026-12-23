@@ -193,6 +193,38 @@
    "generatedBy": "items"
   },
   {
+   "id": "data-clock-shapes",
+   "path": "data/clock-shapes.json",
+   "bytes": 1045,
+   "sha256": "3dc34f6b9b801ae19f9e7313175f2badc52cf04559c5eb2d5ad68964b12e4095",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-clock",
+   "path": "data/clock.json",
+   "bytes": 7387,
+   "sha256": "46a9fee896a94b7a76980f04a9ea919d38a6f08f2f57ed0957a8375ec252ebfc",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-compass-shapes",
+   "path": "data/compass-shapes.json",
+   "bytes": 665,
+   "sha256": "9a18f6f27de5116f147c5a5cc565f084551c035e6380809f701d154bcc9216da",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-compass",
+   "path": "data/compass.json",
+   "bytes": 4263,
+   "sha256": "dec1834d91bcd1d392ce83cb7fc33a2d18f510c84d4202bacd682ce66c4fa0ef",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
    "id": "data-elephant-shapes",
    "path": "data/elephant-shapes.json",
    "bytes": 942,
@@ -203,8 +235,72 @@
   {
    "id": "data-elephant",
    "path": "data/elephant.json",
-   "bytes": 7030,
-   "sha256": "5fafa34814ab6a4b5e1f5b2e21ab9a427309697f53ffcd86068bc4b9ad661455",
+   "bytes": 6983,
+   "sha256": "ce6b7864afb63079e95ba3662d3d8192303d1cde804b56d77e4c8bbfcef23185",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-gramophone-shapes",
+   "path": "data/gramophone-shapes.json",
+   "bytes": 834,
+   "sha256": "6043ca1d258fff272b99219d4f1cfb8160783f982c8bcef1cca8e61d228132fd",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-gramophone",
+   "path": "data/gramophone.json",
+   "bytes": 6638,
+   "sha256": "3c6b405782bb2250846c186a69a7ac4a819736e3ba31e007502c331452528305",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-grinder-shapes",
+   "path": "data/grinder-shapes.json",
+   "bytes": 788,
+   "sha256": "fd297f8ee547ea5a23ba570fc70664a045fecd574fa893c52cf16f486ab59a69",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-grinder",
+   "path": "data/grinder.json",
+   "bytes": 5645,
+   "sha256": "c81bab480ffd3af73071d7852ff18440f82f6143728781b629e3b0bf82ca7152",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-kettle-shapes",
+   "path": "data/kettle-shapes.json",
+   "bytes": 659,
+   "sha256": "b7ba61e2e69778460edc99936029fe49f0eacad0074eec9098dcc5c186a45d03",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-kettle",
+   "path": "data/kettle.json",
+   "bytes": 4779,
+   "sha256": "5633764e5005f20433c24ec186d360f447fb06b7595c368a79ae0da983e0a684",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-lantern-shapes",
+   "path": "data/lantern-shapes.json",
+   "bytes": 735,
+   "sha256": "9a0a8f7399fb0bba0ba36540fe3fee8e333c0b59229fd3533ff48ca6e27c5585",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-lantern",
+   "path": "data/lantern.json",
+   "bytes": 5639,
+   "sha256": "2bc6520dd76eb24452381118c69288497c943a3a8f5ea7b63994f73121f113dc",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
@@ -219,8 +315,8 @@
   {
    "id": "data-phone",
    "path": "data/phone.json",
-   "bytes": 8733,
-   "sha256": "70f210682648b7eb1ee529a1ff3370bf32ccaaebf2c09163d9bd5801cbb4fd1a",
+   "bytes": 7194,
+   "sha256": "38f1fc361a6a113da25f4e8c8157e3f77323bccdaaf9da057dd3f1cd1f12a7bb",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
@@ -273,6 +369,22 @@
    "generatedBy": "pack-models"
   },
   {
+   "id": "models-clock",
+   "path": "models/clock.glb",
+   "bytes": 447048,
+   "sha256": "27ab88490c3f2b72057dc1f044d808964f74799cb4db344a856e4ba25c1c6edf",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-compass",
+   "path": "models/compass.glb",
+   "bytes": 248472,
+   "sha256": "5e84063bb15076dd2c7c16452f27b6c1dcb9829f22e0256d3d3834655f4a95c2",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
    "id": "models-elephant",
    "path": "models/elephant.glb",
    "bytes": 345888,
@@ -281,10 +393,50 @@
    "generatedBy": "pack-models"
   },
   {
+   "id": "models-gramophone",
+   "path": "models/gramophone.glb",
+   "bytes": 529364,
+   "sha256": "bd06c7c404044a54f70c443d9ad8d464c0d2cb20f355f979c8a84fbf0b24f61c",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-grinder",
+   "path": "models/grinder.glb",
+   "bytes": 236000,
+   "sha256": "5b7b81932ecacdb2f6e5b8a7eb9a537aa1dfd55b3aa724ae7bbf571955741128",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-kettle",
+   "path": "models/kettle.glb",
+   "bytes": 298608,
+   "sha256": "20ce7c6978cf8c305d0046b53f4530cd15ea1f0298f4c32048f4e83d2b2b292c",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-lantern",
+   "path": "models/lantern.glb",
+   "bytes": 393348,
+   "sha256": "1790a280a5f8451c1c82ce7db9773520137620738c3ee2c66a1f931f4ff82b11",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
    "id": "models-phone",
    "path": "models/phone.glb",
    "bytes": 808724,
    "sha256": "39394c0a1089688ba886fb8812e1e8a42fe64e129cae936556650a93101ad86a",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-pins",
+   "path": "models/pins.glb",
+   "bytes": 44888,
+   "sha256": "1bcc287642598e849cf74e9359a299bea2bc10a6956eaf1a9d4a1be82b5ada12",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
@@ -375,14 +527,224 @@
    "height": 512
   },
   {
-   "id": "textures-cleaver-nail",
-   "path": "textures/cleaver-nail.webp",
-   "bytes": 7832,
-   "sha256": "c46d5d820aa1185bb9f721591d51313b84182fe4b0a90a8ce388e4ee9c992003",
+   "id": "textures-clock-back",
+   "path": "textures/clock-back.webp",
+   "bytes": 36032,
+   "sha256": "55f194d5d7f30bf09822d9bb78864f395d2f9691a5b37f5dac2838795769f16e",
    "source": "raw/",
    "generatedBy": "pack_tex",
-   "width": 256,
-   "height": 256
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-belll",
+   "path": "textures/clock-belll.webp",
+   "bytes": 26014,
+   "sha256": "fee71020774c4d20995067273d5ac51ad61f9822fb76e465555a2cf252f22fa6",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-bellr",
+   "path": "textures/clock-bellr.webp",
+   "bytes": 24712,
+   "sha256": "ecd399ec97d1b4b0a4c6b4da4c70a37e7efdd3cd1c1755c3c4d9c8a18c783db1",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-bezel",
+   "path": "textures/clock-bezel.webp",
+   "bytes": 34010,
+   "sha256": "3ba08667a51ae4f5d2598fdb6833482431d25e6f5c9051fcc383fefe10015bcd",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-body",
+   "path": "textures/clock-body.webp",
+   "bytes": 26044,
+   "sha256": "c025d3a95f74d3e81d33475939474273e51d55ebd24910eb0da6fc1c93053b34",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-face",
+   "path": "textures/clock-face.webp",
+   "bytes": 17990,
+   "sha256": "7249be1e3a6eb74afd3157b81cc387fe4cf44454e3849a77bf807c8a583d382a",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-footl",
+   "path": "textures/clock-footl.webp",
+   "bytes": 17646,
+   "sha256": "9008f1ce01935bc6bb72d8e13d3d1c31e62cb4fe2081eccfdcb89b85e9dbd8ac",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-footr",
+   "path": "textures/clock-footr.webp",
+   "bytes": 16992,
+   "sha256": "b2bcb3a748a8ae883bc0090b8b1bae12d36dd80d1dce110c822eeddddafc4c8c",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-hammer",
+   "path": "textures/clock-hammer.webp",
+   "bytes": 13308,
+   "sha256": "f923c628d15e3228387fefa21d5195c140bad2a9a5031e00cde70712f98eb16c",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-handle",
+   "path": "textures/clock-handle.webp",
+   "bytes": 22556,
+   "sha256": "d85b0d4c8724b44b77136942fef9a002b88e7b38dd65ba89b4908c544a0724d2",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-hands",
+   "path": "textures/clock-hands.webp",
+   "bytes": 36798,
+   "sha256": "15fd6a1b6e834efe53360d30e2508a30cf2d1495c36d9b78c45976b2d13e3561",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-key",
+   "path": "textures/clock-key.webp",
+   "bytes": 29118,
+   "sha256": "2b1bdaeb8d4445eb8b515441ec8667587feefc2a61a61068726a3658da838349",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-clock-works",
+   "path": "textures/clock-works.webp",
+   "bytes": 136416,
+   "sha256": "addd5098eb7e276ca0129273847fdd4eb9ad528b1f0ccd88cf0e7b9131bab28b",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-compass-bezel",
+   "path": "textures/compass-bezel.webp",
+   "bytes": 55864,
+   "sha256": "b70052c518c699a73659046266fdb994c8dec082d4f8552f3da818ac78202100",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-compass-case",
+   "path": "textures/compass-case.webp",
+   "bytes": 90312,
+   "sha256": "76871ae862359b36ee748e0ee980bc188b5b8711015b37a705af98f703b712ed",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-compass-dial",
+   "path": "textures/compass-dial.webp",
+   "bytes": 18750,
+   "sha256": "dfb80cc367654a292b855108aa69f7800f470a80751d4ff058e22f3ca99a9b6d",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-compass-glass",
+   "path": "textures/compass-glass.webp",
+   "bytes": 11312,
+   "sha256": "c53a21fee4e087061ce156775ac48b6226a97cf6a1d3c3f4eaaa9a3fb2abf924",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-compass-lid",
+   "path": "textures/compass-lid.webp",
+   "bytes": 114548,
+   "sha256": "b4ac9058e882bea2ca33014511f65e54e26aaa89faeab94624022f380522d6ca",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-compass-loop",
+   "path": "textures/compass-loop.webp",
+   "bytes": 14542,
+   "sha256": "780d4806db419a38924f6db10884f1d7c7c34b6cb60f7adf9da9c1923f002411",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-compass-needle",
+   "path": "textures/compass-needle.webp",
+   "bytes": 13196,
+   "sha256": "4e99b31cb785d22e99730c5bdb65b863959d40c2129c5634bd088482c7a1b604",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-dial-clock",
+   "path": "textures/dial-clock.webp",
+   "bytes": 49312,
+   "sha256": "e53b77b74f9a60294b2587cf8ede868be9ea7e0307a66172634564b000f69538",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-dial-compass",
+   "path": "textures/dial-compass.webp",
+   "bytes": 67606,
+   "sha256": "eea409d7356a528bafd6388950f532653a7469a9a23ceaa4c813501fc9f55b18",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
   },
   {
    "id": "textures-dial",
@@ -435,16 +797,6 @@
    "height": 1024
   },
   {
-   "id": "textures-elephant-nail",
-   "path": "textures/elephant-nail.webp",
-   "bytes": 7786,
-   "sha256": "62ae441a16b061eb15a43b5b7cbe75b79e703fc3abb5bf2a47229b91db126850",
-   "source": "raw/",
-   "generatedBy": "pack_tex",
-   "width": 256,
-   "height": 256
-  },
-  {
    "id": "textures-elephant-ring",
    "path": "textures/elephant-ring.webp",
    "bytes": 25618,
@@ -463,16 +815,6 @@
    "generatedBy": "pack_tex",
    "width": 512,
    "height": 512
-  },
-  {
-   "id": "textures-elephant-screw",
-   "path": "textures/elephant-screw.webp",
-   "bytes": 12364,
-   "sha256": "7c5ae11d04181977eba39d514910142afc30cb81885e6faab317f887a946f86c",
-   "source": "raw/",
-   "generatedBy": "pack_tex",
-   "width": 256,
-   "height": 256
   },
   {
    "id": "textures-elephant-wheel0b",
@@ -521,6 +863,376 @@
    "sha256": "3cc3422e6b08df218ef1d840e34a0950dad89b1ef308f069051f0f39df8b8f56",
    "source": "raw/",
    "generatedBy": "pack_tex"
+  },
+  {
+   "id": "textures-gramophone-box",
+   "path": "textures/gramophone-box.webp",
+   "bytes": 52884,
+   "sha256": "9410e4dd36ca854358f83829a375b73a809108ec9aed6b8ecfcba49d5b9a08f0",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-gramophone-bracket",
+   "path": "textures/gramophone-bracket.webp",
+   "bytes": 27656,
+   "sha256": "cc7685022b63217a26fc81b66a8e48ae316be68b6cbc9f6efa114bee37cb45ce",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-gramophone-crank",
+   "path": "textures/gramophone-crank.webp",
+   "bytes": 23980,
+   "sha256": "861976a8b0bb348c0b8cea7db36caf1fa3328b473ec21de466e28a23bbd51b17",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-gramophone-deck",
+   "path": "textures/gramophone-deck.webp",
+   "bytes": 2064,
+   "sha256": "62af7d6e5907adf54e11df2c5c4f8fc0a76907ff8b8a48266702fcd85caab161",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-gramophone-grip",
+   "path": "textures/gramophone-grip.webp",
+   "bytes": 8952,
+   "sha256": "af0e2750395030847208e3eb9cd59f7e878b4e548520c9525343eebd9f6b41b3",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-gramophone-horn",
+   "path": "textures/gramophone-horn.webp",
+   "bytes": 124022,
+   "sha256": "995f55a1f9520e7abded1c69c367bd2caf4961843be8e1df9bf94ff676cecd9f",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-gramophone-motor",
+   "path": "textures/gramophone-motor.webp",
+   "bytes": 59128,
+   "sha256": "ce80fe982be4d466e36a1e7961f8b0fc3b4bf7ee97586d9fb1ec6f846c5f8c01",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-gramophone-platter",
+   "path": "textures/gramophone-platter.webp",
+   "bytes": 17510,
+   "sha256": "4c121610de64ebf814cfc298eac5bd14742e5edc65c96a3b1369b64221fb4396",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-gramophone-record",
+   "path": "textures/gramophone-record.webp",
+   "bytes": 12036,
+   "sha256": "9e2515e1f073840a030c2f2826331509daa479d1761480e6e62e0b08a2dd2849",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-gramophone-soundbox",
+   "path": "textures/gramophone-soundbox.webp",
+   "bytes": 23326,
+   "sha256": "27a92217ce5656e37d9f4a0ce6a92b27216644e3aaf63378b4d604d4e03b8371",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-gramophone-tonearm",
+   "path": "textures/gramophone-tonearm.webp",
+   "bytes": 25916,
+   "sha256": "8b17ede228afc9b9f586287868e374d1c9f61e0e6dec206daca0b5034057e08d",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-grinder-base",
+   "path": "textures/grinder-base.webp",
+   "bytes": 14130,
+   "sha256": "16b578c63cef9d9423f170adc4f26307001c0fe26d70d514395ed8b25cb73cd8",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-grinder-box",
+   "path": "textures/grinder-box.webp",
+   "bytes": 36222,
+   "sha256": "6e17f9e9c2314249bfc6a01bfce01fc9faf11889fcf85490bb58e8d663d47b95",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-grinder-crank",
+   "path": "textures/grinder-crank.webp",
+   "bytes": 24660,
+   "sha256": "77de4c628421f8a190c14853a02c64b994909cc34338e19f3b39694d5687f300",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-grinder-dome",
+   "path": "textures/grinder-dome.webp",
+   "bytes": 43058,
+   "sha256": "e9c120365429264817c75f8d106d654c37a364d64042b37a4139af651ef80eb2",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-grinder-drawer",
+   "path": "textures/grinder-drawer.webp",
+   "bytes": 15600,
+   "sha256": "bb29dd4db56f8227ccc8fcb233f25046460c6e3e3a859d071b6733c3b3ae830e",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-grinder-grip",
+   "path": "textures/grinder-grip.webp",
+   "bytes": 16636,
+   "sha256": "5373bc77116c0d21953d4b6e7aa5a9f8cef4607774216f3d61b4ffa191d85e56",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-grinder-knob",
+   "path": "textures/grinder-knob.webp",
+   "bytes": 22780,
+   "sha256": "6c373044e3f6fc34a7064bc9da1ad89396644679fd46162d57ff83fb043b9da7",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-grinder-mill",
+   "path": "textures/grinder-mill.webp",
+   "bytes": 67400,
+   "sha256": "a8eef88bdb529daedc358230197d825b42e1fd487bb0c6c64d7104f859d0baa3",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-grinder-top",
+   "path": "textures/grinder-top.webp",
+   "bytes": 18154,
+   "sha256": "be74803ba1d25b965d1e1d99a246235db32b2e507a4603469f4fac2f337dde98",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-kettle-body",
+   "path": "textures/kettle-body.webp",
+   "bytes": 97116,
+   "sha256": "4127129e8f72f8951cdfa1004ca224c0431d0e72fe4fafa9a780ddcec1599416",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-kettle-burner",
+   "path": "textures/kettle-burner.webp",
+   "bytes": 25284,
+   "sha256": "09eb7f80ceaf4ab09d17051929752e46d5c703f6a10ee3389ad35cf6cc185557",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-kettle-grip",
+   "path": "textures/kettle-grip.webp",
+   "bytes": 7096,
+   "sha256": "8f6039774c50f73540b83d3107c2a716cc4ba8fe928189c7bbde13aa16917569",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-kettle-handle",
+   "path": "textures/kettle-handle.webp",
+   "bytes": 22150,
+   "sha256": "2cfbd8b05a6480473e1716b519f7042580ae65e17d36053c1120240368511900",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-kettle-knob",
+   "path": "textures/kettle-knob.webp",
+   "bytes": 19812,
+   "sha256": "4a0a6fb7a3e87dd589b0e4cabaf11abeb2dea84a13bb60204de2f3263dd4efb2",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-kettle-lid",
+   "path": "textures/kettle-lid.webp",
+   "bytes": 30220,
+   "sha256": "06f758368d0a55ef36f457c9e8ccdb474f14cfbe63c773e4e251ba4d7d1def3f",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-kettle-spout",
+   "path": "textures/kettle-spout.webp",
+   "bytes": 29218,
+   "sha256": "90f1acd37c105818c21764d0e889237649567f8d47839ebab316a241e158c769",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-kettle-stand",
+   "path": "textures/kettle-stand.webp",
+   "bytes": 51012,
+   "sha256": "d782ba7cd80b229857e7a6abd17564a41e1e1c6efdf4c938f78ba79dd92b7b32",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-lantern-bail",
+   "path": "textures/lantern-bail.webp",
+   "bytes": 16502,
+   "sha256": "99a4980f78745ef7ec76126904c8d53482cfd7831d3c83d0d80c99d4cba3efb2",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-lantern-burner",
+   "path": "textures/lantern-burner.webp",
+   "bytes": 49374,
+   "sha256": "cd1ce050c850720a746e11267252be65586b97a1703bcf85ed4c8b42f7db9911",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-lantern-chimney",
+   "path": "textures/lantern-chimney.webp",
+   "bytes": 36946,
+   "sha256": "eecf49f367a6d12fccd481971e3ac5a809b01a2b9f063fa5bd43b4ef8abaa214",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-lantern-filler",
+   "path": "textures/lantern-filler.webp",
+   "bytes": 32038,
+   "sha256": "2c34225bb83ed1e39aee145ef09b01e5dbb0f1ad7b8c0e3140c5ba716a818fc2",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-lantern-frame",
+   "path": "textures/lantern-frame.webp",
+   "bytes": 78310,
+   "sha256": "7f0a6309b71f71fd779e3507ef12350552d888e14d64a5f4f004fb2600630e8b",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-lantern-glass",
+   "path": "textures/lantern-glass.webp",
+   "bytes": 22982,
+   "sha256": "f463285ca5f23f925ba340d3a988b7c7e522213c3c192faae926be6eaa928cd9",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-lantern-grip",
+   "path": "textures/lantern-grip.webp",
+   "bytes": 5712,
+   "sha256": "9046fbf9a76ce6ef00444e481b5b5fab321f32279cd33f6a2a5cfc9c86e7fe89",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-lantern-guard",
+   "path": "textures/lantern-guard.webp",
+   "bytes": 45296,
+   "sha256": "558482a43272412aab8099fff04b787a3d22180709e7e7aab47f63e49c5a5d91",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-lantern-tank",
+   "path": "textures/lantern-tank.webp",
+   "bytes": 67248,
+   "sha256": "c0be774c29006a68a3c10c110bb22470ae275312e143e7a8c8002aecd241a1b4",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
   },
   {
    "id": "textures-phone-bell",
@@ -613,16 +1325,6 @@
    "height": 1024
   },
   {
-   "id": "textures-phone-screw",
-   "path": "textures/phone-screw.webp",
-   "bytes": 12364,
-   "sha256": "7c5ae11d04181977eba39d514910142afc30cb81885e6faab317f887a946f86c",
-   "source": "raw/",
-   "generatedBy": "pack_tex",
-   "width": 256,
-   "height": 256
-  },
-  {
    "id": "textures-phone-shell",
    "path": "textures/phone-shell.webp",
    "bytes": 90864,
@@ -651,6 +1353,26 @@
    "generatedBy": "pack_tex",
    "width": 1024,
    "height": 1024
+  },
+  {
+   "id": "textures-pins-nail",
+   "path": "textures/pins-nail.webp",
+   "bytes": 14168,
+   "sha256": "9975a15f8e367fd1e72567e044e9de45aebc9a4af9d6ea2299073208c3d156c4",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-pins-screw",
+   "path": "textures/pins-screw.webp",
+   "bytes": 30250,
+   "sha256": "4b645383b33a1bbf7e016b8d7385dfff590e33e76ca0e7efa2f0aaa86f4756f1",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
   },
   {
    "id": "textures-room-bench",
@@ -745,32 +1467,92 @@
   {
    "id": "ui-cleaver",
    "path": "ui/cleaver.webp",
-   "bytes": 9396,
-   "sha256": "e82df5dfee2a3a462109b840e2f23953e4ba89d142f3537c7714c8b2a11fe0fc",
+   "bytes": 8606,
+   "sha256": "aa29cf065ff48d3777127397e86c963b7998d275d5066c5773cad8d9530cd01c",
    "source": "pipeline/blender/",
    "generatedBy": "icons",
-   "width": 256,
-   "height": 256
+   "width": 320,
+   "height": 240
+  },
+  {
+   "id": "ui-clock",
+   "path": "ui/clock.webp",
+   "bytes": 9418,
+   "sha256": "634981da93866d15666ad290b950807d350342fdc99dd27252c4415f0f308373",
+   "source": "pipeline/blender/",
+   "generatedBy": "icons",
+   "width": 320,
+   "height": 240
+  },
+  {
+   "id": "ui-compass",
+   "path": "ui/compass.webp",
+   "bytes": 9358,
+   "sha256": "7e5214b2abac0bb32204e8445b1cec6b46d762054cf1e43d096d9e06a035e4d4",
+   "source": "pipeline/blender/",
+   "generatedBy": "icons",
+   "width": 320,
+   "height": 240
   },
   {
    "id": "ui-elephant",
    "path": "ui/elephant.webp",
-   "bytes": 12272,
-   "sha256": "e62ca8c96d9ea4bcbe94d10d5c7ce82391870ebed5816950b7e966e3cc7ab49d",
+   "bytes": 11482,
+   "sha256": "d61869670fb8bc896d55f8c664072dbb7a2ab8fd15a23e2d7f45e60126ddbe8f",
    "source": "pipeline/blender/",
    "generatedBy": "icons",
-   "width": 256,
-   "height": 256
+   "width": 320,
+   "height": 240
+  },
+  {
+   "id": "ui-gramophone",
+   "path": "ui/gramophone.webp",
+   "bytes": 10704,
+   "sha256": "a04e162857e565e6f93ee4cc1eb96aeed01c3d9d353ae6ab7f32d9d2c59b439a",
+   "source": "pipeline/blender/",
+   "generatedBy": "icons",
+   "width": 320,
+   "height": 240
+  },
+  {
+   "id": "ui-grinder",
+   "path": "ui/grinder.webp",
+   "bytes": 9722,
+   "sha256": "bd43367d3fd60897185514f23cdb80f5368aa416c88dc7d8ec348da1b0697df7",
+   "source": "pipeline/blender/",
+   "generatedBy": "icons",
+   "width": 320,
+   "height": 240
+  },
+  {
+   "id": "ui-kettle",
+   "path": "ui/kettle.webp",
+   "bytes": 9276,
+   "sha256": "d2729bdd118d6093eae2a1ea1c2719f0407d3d9b87ce8682386803997b0ec24a",
+   "source": "pipeline/blender/",
+   "generatedBy": "icons",
+   "width": 320,
+   "height": 240
+  },
+  {
+   "id": "ui-lantern",
+   "path": "ui/lantern.webp",
+   "bytes": 9908,
+   "sha256": "330723ebc62b86c84230b7f5b11457937ffb670918e42c878b359e8eaced9b85",
+   "source": "pipeline/blender/",
+   "generatedBy": "icons",
+   "width": 320,
+   "height": 240
   },
   {
    "id": "ui-phone",
    "path": "ui/phone.webp",
-   "bytes": 13830,
-   "sha256": "39571b17cd36269ccfc6fdd5ff639d67fa064de82be7e86acd1f4c3c76403e98",
+   "bytes": 11716,
+   "sha256": "d594fa8927de8c5cd6d79b1b9c1e96dd658228992685c4affd5e3531cef33bd2",
    "source": "pipeline/blender/",
    "generatedBy": "icons",
-   "width": 256,
-   "height": 256
+   "width": 320,
+   "height": 240
   }
  ]
 }

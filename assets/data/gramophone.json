@@ -1,0 +1,555 @@
+{
+ "id": "gramophone",
+ "name": "나팔 축음기",
+ "origin": "독일, 1910년대",
+ "base": "box",
+ "bath": true,
+ "hoverM": 0.03,
+ "parts": [
+  {
+   "id": "box",
+   "name": "나무 상자",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [
+    "motor"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.33,
+    0,
+    -0.2
+   ],
+   "turn": [
+    0,
+    14,
+    0
+   ],
+   "old": "#5a3a24"
+  },
+  {
+   "id": "deck",
+   "name": "윗판",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [
+    "platter",
+    "bracket"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.1,
+    0,
+    -0.27
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "old": "#5a3a24"
+  },
+  {
+   "id": "motor",
+   "name": "태엽 장치",
+   "look": "dusty",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "works"
+    }
+   ],
+   "after": [
+    "deck",
+    "crank"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.45,
+    0,
+    0.03
+   ],
+   "turn": [
+    0,
+    20,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "platter",
+   "name": "돌림판",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [
+    "record"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.46,
+    0,
+    -0.03
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "record",
+   "name": "음반",
+   "look": "dusty",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "record"
+    }
+   ],
+   "after": [
+    "soundbox"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.38,
+    0,
+    0.17
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "태엽 크랭크",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [
+    "grip"
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "tray": [
+    -0.35,
+    0,
+    0.21
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "grip",
+   "name": "크랭크 손잡이",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "tray": [
+    -0.23,
+    0,
+    0.29
+   ],
+   "turn": [
+    0,
+    20,
+    0
+   ],
+   "old": "#5a3a24",
+   "stuck": true
+  },
+  {
+   "id": "bracket",
+   "name": "받침 기둥",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "tonearm"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.06,
+    0,
+    0.3
+   ],
+   "turn": [
+    0,
+    0,
+    90
+   ]
+  },
+  {
+   "id": "tonearm",
+   "name": "소리 관",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "horn",
+    "soundbox"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.21,
+    0,
+    0.27
+   ],
+   "turn": [
+    0,
+    30,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "soundbox",
+   "name": "진동판",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "tray": [
+    -0.12,
+    0,
+    0.29
+   ],
+   "turn": [
+    0,
+    0,
+    90
+   ]
+  },
+  {
+   "id": "horn",
+   "name": "나팔",
+   "look": "oldpaint",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "steel"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.36,
+    0,
+    -0.24
+   ],
+   "turn": [
+    70,
+    0,
+    0
+   ],
+   "color": 1,
+   "old": "#7c2f26"
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "horn0",
+   "kind": "screw",
+   "at": [
+    0.0146,
+    0.158,
+    -0.074
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "on": "horn",
+   "holds": [
+    "horn"
+   ]
+  },
+  {
+   "id": "sb",
+   "kind": "screw",
+   "at": [
+    0.0519,
+    0.113,
+    0.01
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "on": "soundbox",
+   "holds": [
+    "soundbox"
+   ],
+   "scale": 0.8
+  },
+  {
+   "id": "br0",
+   "kind": "screw",
+   "at": [
+    -0.0168,
+    0.0815,
+    -0.07
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "bracket",
+   "holds": [
+    "bracket"
+   ]
+  },
+  {
+   "id": "br1",
+   "kind": "screw",
+   "at": [
+    0.0168,
+    0.0815,
+    -0.07
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "bracket",
+   "holds": [
+    "bracket"
+   ]
+  },
+  {
+   "id": "deck0",
+   "kind": "screw",
+   "at": [
+    -0.0735,
+    0.0787,
+    -0.0735
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "deck",
+   "holds": [
+    "deck"
+   ]
+  },
+  {
+   "id": "deck1",
+   "kind": "screw",
+   "at": [
+    0.0735,
+    0.0787,
+    0.0735
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "deck",
+   "holds": [
+    "deck"
+   ]
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 201",
+   "rgb": "#2b3f66"
+  },
+  {
+   "code": "G 114",
+   "rgb": "#7c2320"
+  },
+  {
+   "code": "G 305",
+   "rgb": "#1f4d3d"
+  },
+  {
+   "code": "G 412",
+   "rgb": "#c9ccc4"
+  },
+  {
+   "code": "G 007",
+   "rgb": "#1c1c1f"
+  },
+  {
+   "code": "G 530",
+   "rgb": "#c4681f"
+  },
+  {
+   "code": "G 618",
+   "rgb": "#d8a92f"
+  },
+  {
+   "code": "G 722",
+   "rgb": "#5e7f8c"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    0.0,
+    0.29,
+    0.06
+   ],
+   "text": "나팔은 전기 없이 소리를 키운다. 바늘의 떨림이 진동판을 울리고, 그 소리가 관을 지나 나팔에서 커진다."
+  },
+  {
+   "at": [
+    -0.04,
+    0.0925,
+    0.03
+   ],
+   "text": "납작한 원반에 소리를 새기는 방식은 에밀 베를리너가 1887년에 특허를 냈다. 그 전에는 원통에 새겼다."
+  },
+  {
+   "at": [
+    0.048,
+    0.095,
+    0.015
+   ],
+   "text": "쇠바늘은 음반 한 면을 틀 때마다 갈아 끼웠다. 닳은 바늘이 홈을 긁어 음반을 망가뜨리기 때문이다."
+  },
+  {
+   "at": [
+    0.113,
+    0.03,
+    0.02
+   ],
+   "text": "크랭크로 태엽을 감는다. 음반 한 면은 3분에서 4분이어서 곡을 바꿀 때마다 태엽도 다시 감았다."
+  }
+ ]
+}

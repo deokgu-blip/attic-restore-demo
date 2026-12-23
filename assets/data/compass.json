@@ -1,0 +1,352 @@
+{
+ "id": "compass",
+ "name": "뚜껑 달린 놋쇠 나침반",
+ "origin": "영국, 1900년대",
+ "base": "case",
+ "bath": true,
+ "hoverM": 0.055,
+ "parts": [
+  {
+   "id": "case",
+   "name": "몸통",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "dial",
+    "lid",
+    "loop"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.3,
+    0,
+    -0.2
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "lid",
+   "name": "뚜껑",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.32,
+    0,
+    -0.2
+   ],
+   "turn": [
+    -76,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "bezel",
+   "name": "유리 테",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.45,
+    0,
+    0.02
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "glass",
+   "name": "유리",
+   "look": "sooty",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "glass"
+    }
+   ],
+   "after": [
+    "bezel"
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.36,
+    0,
+    0.2
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "needle",
+   "name": "자침",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [
+    "glass"
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    -0.24,
+    0,
+    0.26
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "color": 1
+  },
+  {
+   "id": "dial",
+   "name": "방위판",
+   "look": "grime",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "enamel"
+    }
+   ],
+   "after": [
+    "needle"
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    -0.45,
+    0,
+    0.03
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "loop",
+   "name": "고리",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "tray": [
+    -0.38,
+    0,
+    0.19
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "stuck": true
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hinge",
+   "kind": "nail",
+   "at": [
+    0.0154,
+    0.1635,
+    -0.0035
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "on": "lid",
+   "holds": [
+    "lid"
+   ],
+   "scale": 0.9
+  },
+  {
+   "id": "pivot",
+   "kind": "screw",
+   "at": [
+    0,
+    0.098,
+    0.0026
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "needle",
+   "holds": [
+    "needle"
+   ],
+   "after": [
+    "glass"
+   ],
+   "scale": 0.8
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 201",
+   "rgb": "#2b3f66"
+  },
+  {
+   "code": "G 114",
+   "rgb": "#7c2320"
+  },
+  {
+   "code": "G 305",
+   "rgb": "#1f4d3d"
+  },
+  {
+   "code": "G 412",
+   "rgb": "#c9ccc4"
+  },
+  {
+   "code": "G 007",
+   "rgb": "#1c1c1f"
+  },
+  {
+   "code": "G 530",
+   "rgb": "#c4681f"
+  },
+  {
+   "code": "G 618",
+   "rgb": "#d8a92f"
+  },
+  {
+   "code": "G 722",
+   "rgb": "#5e7f8c"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    0.012,
+    0.14,
+    0.012
+   ],
+   "text": "자침은 지구 자기장을 따라 남북을 가리킨다. 지도의 북쪽과는 조금 어긋나는데, 이 차이를 편각이라고 한다."
+  },
+  {
+   "at": [
+    -0.034,
+    0.07,
+    0.012
+   ],
+   "text": "옛 뱃사람은 한 바퀴를 32방위로 나누고 이름을 모두 외웠다."
+  },
+  {
+   "at": [
+    0.0,
+    0.225,
+    0.0
+   ],
+   "text": "뚜껑은 유리를 지킨다. 안쪽에 거울을 단 것은 먼 곳의 방향을 잴 때 썼다."
+  },
+  {
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "text": "바늘로 방향을 찾는 법은 11세기 중국 송나라의 책 «몽계필담»에 나온다."
+  }
+ ],
+ "dial": {
+  "art": "compass",
+  "sizeM": 0.112
+ }
+}

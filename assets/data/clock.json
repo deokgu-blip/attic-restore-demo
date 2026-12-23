@@ -1,0 +1,627 @@
+{
+ "id": "clock",
+ "name": "종 두 개짜리 자명종",
+ "origin": "독일, 1920년대",
+ "base": "body",
+ "bath": true,
+ "hoverM": 0.075,
+ "parts": [
+  {
+   "id": "body",
+   "name": "몸통",
+   "look": "oldpaint",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "steel"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [
+    "works",
+    "face",
+    "belll",
+    "bellr",
+    "hammer",
+    "footl",
+    "footr"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.32,
+    0,
+    -0.2
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "color": 0,
+   "old": "#2f6b4f"
+  },
+  {
+   "id": "back",
+   "name": "뒤판",
+   "look": "oldpaint",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "steel"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [
+    "key"
+   ],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "tray": [
+    0.33,
+    0,
+    -0.2
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ],
+   "color": 0,
+   "old": "#2f6b4f"
+  },
+  {
+   "id": "works",
+   "name": "태엽 장치",
+   "look": "dusty",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "works"
+    }
+   ],
+   "after": [
+    "back"
+   ],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "tray": [
+    0.11,
+    0,
+    -0.25
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "key",
+   "name": "태엽 열쇠",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "tray": [
+    0.33,
+    0,
+    0.27
+   ],
+   "turn": [
+    90,
+    0,
+    20
+   ]
+  },
+  {
+   "id": "bezel",
+   "name": "앞 테두리",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.46,
+    0,
+    -0.02
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "hands",
+   "name": "바늘",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "torch",
+     "to": "blued"
+    }
+   ],
+   "after": [
+    "bezel"
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.42,
+    0,
+    0.14
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "face",
+   "name": "숫자판",
+   "look": "grime",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "enamel"
+    }
+   ],
+   "after": [
+    "hands"
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    -0.1,
+    0,
+    -0.25
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "handle",
+   "name": "손잡이",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.17,
+    0,
+    0.27
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "belll",
+   "name": "왼쪽 종",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "handle"
+   ],
+   "out": [
+    -0.389,
+    0.921,
+    0
+   ],
+   "tray": [
+    -0.46,
+    0,
+    -0.02
+   ],
+   "turn": [
+    0,
+    0,
+    -23
+   ]
+  },
+  {
+   "id": "bellr",
+   "name": "오른쪽 종",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "handle"
+   ],
+   "out": [
+    0.389,
+    0.921,
+    0
+   ],
+   "tray": [
+    -0.46,
+    0,
+    0.09
+   ],
+   "turn": [
+    0,
+    0,
+    23
+   ]
+  },
+  {
+   "id": "hammer",
+   "name": "망치",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [
+    "belll",
+    "bellr"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.36,
+    0,
+    0.18
+   ],
+   "turn": [
+    0,
+    30,
+    90
+   ],
+   "stuck": true
+  },
+  {
+   "id": "footl",
+   "name": "왼쪽 다리",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "tray": [
+    -0.27,
+    0,
+    0.27
+   ],
+   "turn": [
+    0,
+    40,
+    90
+   ],
+   "stuck": true
+  },
+  {
+   "id": "footr",
+   "name": "오른쪽 다리",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "tray": [
+    -0.17,
+    0,
+    0.29
+   ],
+   "turn": [
+    0,
+    -20,
+    90
+   ],
+   "stuck": true
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "back0",
+   "kind": "screw",
+   "at": [
+    -0.04323,
+    0.10573,
+    -0.025
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "back",
+   "holds": [
+    "back"
+   ]
+  },
+  {
+   "id": "back1",
+   "kind": "screw",
+   "at": [
+    0.04323,
+    0.07427,
+    -0.025
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "back",
+   "holds": [
+    "back"
+   ]
+  },
+  {
+   "id": "nutl",
+   "kind": "screw",
+   "at": [
+    -0.04642,
+    0.19129,
+    0
+   ],
+   "axis": [
+    -0.389,
+    0.921,
+    0
+   ],
+   "on": "belll",
+   "holds": [
+    "belll"
+   ]
+  },
+  {
+   "id": "nutr",
+   "kind": "screw",
+   "at": [
+    0.04642,
+    0.19129,
+    0
+   ],
+   "axis": [
+    0.389,
+    0.921,
+    0
+   ],
+   "on": "bellr",
+   "holds": [
+    "bellr"
+   ]
+  },
+  {
+   "id": "hand0",
+   "kind": "screw",
+   "at": [
+    -0.068,
+    0.11,
+    0
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "on": "handle",
+   "holds": [
+    "handle"
+   ]
+  },
+  {
+   "id": "hand1",
+   "kind": "screw",
+   "at": [
+    0.068,
+    0.11,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "on": "handle",
+   "holds": [
+    "handle"
+   ]
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 201",
+   "rgb": "#2b3f66"
+  },
+  {
+   "code": "G 114",
+   "rgb": "#7c2320"
+  },
+  {
+   "code": "G 305",
+   "rgb": "#1f4d3d"
+  },
+  {
+   "code": "G 412",
+   "rgb": "#c9ccc4"
+  },
+  {
+   "code": "G 007",
+   "rgb": "#1c1c1f"
+  },
+  {
+   "code": "G 530",
+   "rgb": "#c4681f"
+  },
+  {
+   "code": "G 618",
+   "rgb": "#d8a92f"
+  },
+  {
+   "code": "G 722",
+   "rgb": "#5e7f8c"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    0.037,
+    0.185,
+    0.015
+   ],
+   "text": "알람 시각이 되면 두 종 사이의 망치가 빠르게 오가며 양쪽 종을 번갈아 친다."
+  },
+  {
+   "at": [
+    0.0,
+    0.09,
+    0.022
+   ],
+   "text": "원하는 시각에 맞출 수 있는 기계식 자명종은 1847년 프랑스의 시계공 앙투안 르디에가 특허를 냈다."
+  },
+  {
+   "at": [
+    -0.03,
+    0.108,
+    0.02
+   ],
+   "text": "바늘을 불에 달구면 겉이 검푸르게 변하면서 녹이 덜 슨다. 옛 시계 바늘에 푸른빛이 도는 까닭이다."
+  },
+  {
+   "at": [
+    0.052,
+    0.055,
+    0.02
+   ],
+   "text": "태엽은 시계용과 알람용이 따로 있다. 알람 태엽이 다 풀리면 종도 저절로 그친다."
+  }
+ ],
+ "dial": {
+  "art": "clock",
+  "sizeM": 0.113
+ }
+}

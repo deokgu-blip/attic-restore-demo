@@ -1,0 +1,477 @@
+{
+ "id": "grinder",
+ "name": "나무 커피 그라인더",
+ "origin": "프랑스, 1900년대",
+ "base": "base",
+ "bath": true,
+ "hoverM": 0.085,
+ "parts": [
+  {
+   "id": "base",
+   "name": "밑판",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.33,
+    0,
+    -0.2
+   ],
+   "turn": [
+    0,
+    14,
+    0
+   ],
+   "old": "#5a3a24"
+  },
+  {
+   "id": "box",
+   "name": "몸통",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [
+    "mill",
+    "drawer"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.33,
+    0,
+    -0.19
+   ],
+   "turn": [
+    0,
+    18,
+    0
+   ],
+   "old": "#5a3a24"
+  },
+  {
+   "id": "drawer",
+   "name": "서랍",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [
+    "knob"
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    -0.43,
+    0,
+    0.06
+   ],
+   "turn": [
+    0,
+    20,
+    0
+   ],
+   "old": "#5a3a24",
+   "stuck": true
+  },
+  {
+   "id": "knob",
+   "name": "서랍 꼭지",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    -0.33,
+    0,
+    0.2
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "top",
+   "name": "윗판",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [
+    "dome"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.11,
+    0,
+    -0.25
+   ],
+   "turn": [
+    0,
+    -8,
+    0
+   ],
+   "old": "#5a3a24"
+  },
+  {
+   "id": "dome",
+   "name": "놋쇠 돔",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "crank"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.46,
+    0,
+    0.0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "mill",
+   "name": "쇠 맷돌",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [
+    "top"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.42,
+    0,
+    0.17
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "crank",
+   "name": "크랭크",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [
+    "grip"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.24,
+    0,
+    0.27
+   ],
+   "turn": [
+    0,
+    25,
+    0
+   ]
+  },
+  {
+   "id": "grip",
+   "name": "손잡이",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.2,
+    0,
+    0.28
+   ],
+   "turn": [
+    90,
+    0,
+    30
+   ],
+   "color": 1,
+   "old": "#7c2f26",
+   "stuck": true
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "nut",
+   "kind": "screw",
+   "at": [
+    0,
+    0.188,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "crank",
+   "holds": [
+    "crank"
+   ]
+  },
+  {
+   "id": "top0",
+   "kind": "screw",
+   "at": [
+    -0.063,
+    0.1238,
+    0.063
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "top",
+   "holds": [
+    "top"
+   ]
+  },
+  {
+   "id": "top1",
+   "kind": "screw",
+   "at": [
+    0.063,
+    0.1238,
+    -0.063
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "top",
+   "holds": [
+    "top"
+   ]
+  },
+  {
+   "id": "base0",
+   "kind": "nail",
+   "at": [
+    -0.045,
+    0.0,
+    0.045
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "on": "base",
+   "holds": [
+    "box"
+   ],
+   "scale": 1.2
+  },
+  {
+   "id": "base1",
+   "kind": "nail",
+   "at": [
+    0.045,
+    0.0,
+    -0.045
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "on": "base",
+   "holds": [
+    "box"
+   ],
+   "scale": 1.2
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 201",
+   "rgb": "#2b3f66"
+  },
+  {
+   "code": "G 114",
+   "rgb": "#7c2320"
+  },
+  {
+   "code": "G 305",
+   "rgb": "#1f4d3d"
+  },
+  {
+   "code": "G 412",
+   "rgb": "#c9ccc4"
+  },
+  {
+   "code": "G 007",
+   "rgb": "#1c1c1f"
+  },
+  {
+   "code": "G 530",
+   "rgb": "#c4681f"
+  },
+  {
+   "code": "G 618",
+   "rgb": "#d8a92f"
+  },
+  {
+   "code": "G 722",
+   "rgb": "#5e7f8c"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    0.112,
+    0.225,
+    0.012
+   ],
+   "text": "크랭크를 돌리면 원뿔 모양 쇠 맷돌이 함께 돌며 콩을 부순다. 날로 자르는 기계보다 알갱이 크기가 고르다."
+  },
+  {
+   "at": [
+    0.0,
+    0.16,
+    0.045
+   ],
+   "text": "돔 뚜껑은 갈리는 동안 콩이 튀어 나가는 것을 막는다."
+  },
+  {
+   "at": [
+    0.0,
+    0.052,
+    0.068
+   ],
+   "text": "갈린 가루는 아래 서랍에 모인다. 서랍만 빼서 주전자에 바로 부었다."
+  },
+  {
+   "at": [
+    0.066,
+    0.118,
+    0.066
+   ],
+   "text": "자동차 회사로 알려진 푸조는 자동차보다 먼저, 1840년부터 커피 그라인더를 만들었다."
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "id": "kettle",
+ "name": "구리 주전자와 화로",
+ "origin": "네덜란드, 1890년대",
+ "base": "stand",
+ "bath": true,
+ "hoverM": 0.075,
+ "parts": [
+  {
+   "id": "stand",
+   "name": "쇠 받침",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "torch",
+     "to": "blued"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.32,
+    0,
+    -0.2
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "burner",
+   "name": "알코올 버너",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "body"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.45,
+    0,
+    0.03
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "body",
+   "name": "주전자 몸통",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "copperraw"
+    },
+    {
+     "tool": "polish",
+     "to": "copper"
+    }
+   ],
+   "after": [
+    "lid",
+    "spout"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.32,
+    0,
+    -0.19
+   ],
+   "turn": [
+    0,
+    -20,
+    0
+   ]
+  },
+  {
+   "id": "spout",
+   "name": "부리",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "copperraw"
+    },
+    {
+     "tool": "polish",
+     "to": "copper"
+    }
+   ],
+   "after": [],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "tray": [
+    0.45,
+    0,
+    0.05
+   ],
+   "turn": [
+    90,
+    0,
+    20
+   ],
+   "stuck": true
+  },
+  {
+   "id": "lid",
+   "name": "뚜껑",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "copperraw"
+    },
+    {
+     "tool": "polish",
+     "to": "copper"
+    }
+   ],
+   "after": [
+    "knob",
+    "handle"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.1,
+    0,
+    -0.25
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "knob",
+   "name": "뚜껑 꼭지",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.34,
+    0,
+    0.21
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "old": "#5a3a24"
+  },
+  {
+   "id": "handle",
+   "name": "들손",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "torch",
+     "to": "blued"
+    }
+   ],
+   "after": [
+    "grip"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.22,
+    0,
+    0.26
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "grip",
+   "name": "손잡이",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.18,
+    0,
+    0.28
+   ],
+   "turn": [
+    0,
+    25,
+    0
+   ],
+   "old": "#5a3a24",
+   "stuck": true
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cap",
+   "kind": "screw",
+   "at": [
+    0,
+    0.2084,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "knob",
+   "holds": [
+    "knob"
+   ]
+  },
+  {
+   "id": "han0",
+   "kind": "screw",
+   "at": [
+    -0.0695,
+    0.1575,
+    0
+   ],
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "on": "handle",
+   "holds": [
+    "handle"
+   ]
+  },
+  {
+   "id": "han1",
+   "kind": "screw",
+   "at": [
+    0.0695,
+    0.1575,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "on": "handle",
+   "holds": [
+    "handle"
+   ]
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 201",
+   "rgb": "#2b3f66"
+  },
+  {
+   "code": "G 114",
+   "rgb": "#7c2320"
+  },
+  {
+   "code": "G 305",
+   "rgb": "#1f4d3d"
+  },
+  {
+   "code": "G 412",
+   "rgb": "#c9ccc4"
+  },
+  {
+   "code": "G 007",
+   "rgb": "#1c1c1f"
+  },
+  {
+   "code": "G 530",
+   "rgb": "#c4681f"
+  },
+  {
+   "code": "G 618",
+   "rgb": "#d8a92f"
+  },
+  {
+   "code": "G 722",
+   "rgb": "#5e7f8c"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    0.0,
+    0.115,
+    0.074
+   ],
+   "text": "구리는 쇠보다 열을 다섯 배쯤 잘 전한다. 그래서 물이 고르게, 빨리 데워진다."
+  },
+  {
+   "at": [
+    0.11,
+    0.14,
+    0.01
+   ],
+   "text": "구리 주전자 안쪽에는 주석을 입힌다. 구리가 물에 녹아 나오는 것을 막기 위해서다. 주석이 닳으면 다시 입혀 썼다."
+  },
+  {
+   "at": [
+    0.0,
+    0.03,
+    0.028
+   ],
+   "text": "받침 아래의 알코올 버너로 식탁 위에서 물을 데우고 식지 않게 했다."
+  },
+  {
+   "at": [
+    0.0,
+    0.258,
+    0.01
+   ],
+   "text": "쇠 들손은 불 위에서 뜨거워지므로 손이 닿는 곳만 나무로 감쌌다."
+  }
+ ]
+}
