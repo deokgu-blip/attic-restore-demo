@@ -235,8 +235,8 @@
   {
    "id": "data-elephant",
    "path": "data/elephant.json",
-   "bytes": 6983,
-   "sha256": "ce6b7864afb63079e95ba3662d3d8192303d1cde804b56d77e4c8bbfcef23185",
+   "bytes": 6979,
+   "sha256": "0f38f942ad9a15188cf024c5763d9d6b060d016646d7d8265a7a435fa92aa61a",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
@@ -251,8 +251,8 @@
   {
    "id": "data-gramophone",
    "path": "data/gramophone.json",
-   "bytes": 6654,
-   "sha256": "59e477e86b348697d2c6aa5d0cc3047950a192ab4770c980e904c57886b7f596",
+   "bytes": 6652,
+   "sha256": "da7c7e0aaeb70dc6d9357f47eb0d6b7c86b0b698fcaf7ea215ce40d5f8c59d48",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
@@ -267,8 +267,8 @@
   {
    "id": "data-grinder",
    "path": "data/grinder.json",
-   "bytes": 5661,
-   "sha256": "b759735a88f4ed5d18d6c852f2da8334b410c33b96cbed95e5e8a8c6c1c31ddb",
+   "bytes": 5659,
+   "sha256": "b5171671b13ccb63938350c1ce470bd42987b66838ca148ef9fde883c3cdd737",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
@@ -315,48 +315,48 @@
   {
    "id": "data-phone",
    "path": "data/phone.json",
-   "bytes": 7210,
-   "sha256": "1200b86369c218e7d46aabb2781fad2dffde17e8d7ae8617542f5c0f6446a9e0",
+   "bytes": 7208,
+   "sha256": "7af581c6f1b97a32c481327de81722880505a66a03747608e7c5c27db6ce52aa",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-room",
    "path": "data/room.json",
-   "bytes": 79,
-   "sha256": "c8d47d768abfb89e191e2e990723cb72cd5abdbc8ce57881b3e2578804e9ec76",
+   "bytes": 80,
+   "sha256": "a1e3380e3d1ca809c026f716d7219f05665ca269121c67cfb00432404f9279eb",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "fonts-dohyeon",
    "path": "fonts/dohyeon.woff2",
-   "bytes": 48944,
-   "sha256": "b26c7fc95af610366c737f52697020a8272b10dfe79914b2a24fb6ae599ab890",
+   "bytes": 51908,
+   "sha256": "37e9b0bbd03c88630094ccc3009e16d53bd11a842a5f90c78e32d0890d43b046",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 54292,
-   "sha256": "2b590082b47ebee0a33f81b0c7b92f8531131b4bb46278cb2a87dd53b31ff1ae",
+   "bytes": 57740,
+   "sha256": "5903bfa9924e7725889edfb6b2745956fdac8b592a3b9e331a9c8b84d98678a9",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 54288,
-   "sha256": "99ae0d614d8cdcad7acb79db435334f2fbd7d7850b3b40ede4a137a15e478499",
+   "bytes": 57700,
+   "sha256": "52930984dc338aac4a3a7db42f1db343ba59a4a5dd24308d4fa566f829ee63bb",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-800",
    "path": "fonts/pretendard-800.woff2",
-   "bytes": 54312,
-   "sha256": "2f8abfe2861e131ff91ef0b172bcd32d05de65bd56b183b8f58d42ab932d12a0",
+   "bytes": 58028,
+   "sha256": "cbbc512c465de1ca9f963a7ccd81e7fecf1b3644cf951c7ba2b1dabd58e908d9",
    "source": "fonts",
    "generatedBy": "fonts"
   },
@@ -435,16 +435,16 @@
   {
    "id": "models-pins",
    "path": "models/pins.glb",
-   "bytes": 44888,
-   "sha256": "1bcc287642598e849cf74e9359a299bea2bc10a6956eaf1a9d4a1be82b5ada12",
+   "bytes": 107800,
+   "sha256": "ef2c2f6c58fc932dcee233aaf730efd54f91a3c076854cded62235694d7250ad",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
   {
    "id": "models-room",
    "path": "models/room.glb",
-   "bytes": 754744,
-   "sha256": "59e5aea833a4245ac55f5c35374d8dd65b9531e3f7451286542acc506ebf8833",
+   "bytes": 730728,
+   "sha256": "0b563be8f14583f63716c2867eadd6ed06dad3a26165dd132ae88b090ab5384b",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
@@ -1355,10 +1355,20 @@
    "height": 1024
   },
   {
+   "id": "textures-pins-bolt",
+   "path": "textures/pins-bolt.webp",
+   "bytes": 37728,
+   "sha256": "a3286b261155dd91a775b80bf2ea096076b60c9e54674739247bd447d910956d",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
    "id": "textures-pins-nail",
    "path": "textures/pins-nail.webp",
-   "bytes": 14168,
-   "sha256": "9975a15f8e367fd1e72567e044e9de45aebc9a4af9d6ea2299073208c3d156c4",
+   "bytes": 14174,
+   "sha256": "3d3091528fede2456961ac715a75c468a0fc002d6ea35bdb33eec2eb82389adc",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1368,7 +1378,7 @@
    "id": "textures-pins-screw",
    "path": "textures/pins-screw.webp",
    "bytes": 30250,
-   "sha256": "4b645383b33a1bbf7e016b8d7385dfff590e33e76ca0e7efa2f0aaa86f4756f1",
+   "sha256": "a838df8cdb9c6a0dcf6eab585212d1885f79c0600062d56ac8343d7a2f596775",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1377,8 +1387,8 @@
   {
    "id": "textures-room-bench",
    "path": "textures/room-bench.webp",
-   "bytes": 392654,
-   "sha256": "659a3fbf19d1a9596550d290c56737216a6e706328e8e6a6da60fe92dc6d531a",
+   "bytes": 389860,
+   "sha256": "b56b056ac91c59c5582ec8bde66c243b16b58cfeaedffd89c524f3504d880fe4",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 2048,
@@ -1387,8 +1397,8 @@
   {
    "id": "textures-room-far",
    "path": "textures/room-far.webp",
-   "bytes": 133212,
-   "sha256": "69959b1fb5b88cb4b42c4a10f999fd6745ae934a346745924e8f5337dec48311",
+   "bytes": 136050,
+   "sha256": "322ba11ab61dfed4d6ca0c9323d3970fa78655cc543bf8be999297b5346475c0",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 1024,
@@ -1397,8 +1407,8 @@
   {
    "id": "textures-room-mat",
    "path": "textures/room-mat.webp",
-   "bytes": 239718,
-   "sha256": "c790344e3facb9790b9d748036792de2d004cbee942c2cab7e8673aacc37b4f0",
+   "bytes": 240998,
+   "sha256": "ece433f7fe7f4f5d8424f6183762d9237088bc062b56a33a4c6ad46ab5117e6a",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 2048,
@@ -1407,8 +1417,8 @@
   {
    "id": "textures-room-props",
    "path": "textures/room-props.webp",
-   "bytes": 365284,
-   "sha256": "a894d4d3de76ca9e9b628ab82e131af10ba510e016bb3f82a9a5b9d05ab2f77c",
+   "bytes": 342232,
+   "sha256": "9851fa4e50d408e7db0525fdd0baf49be9614ed3ae433effe471ae9a5ed96ade",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 2048,
@@ -1417,8 +1427,8 @@
   {
    "id": "textures-room-room",
    "path": "textures/room-room.webp",
-   "bytes": 310748,
-   "sha256": "79e685ecf968d0feabccbf047b840026153d7d53029ac1cf0d914a45637e0758",
+   "bytes": 307208,
+   "sha256": "136d8188fcc1b51f3e1d67047d0d48f4c93d616e00755191880d8ce769de12ef",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 2048,

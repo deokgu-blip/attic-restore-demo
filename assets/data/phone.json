@@ -425,7 +425,7 @@
  "fasteners": [
   {
    "id": "pan0",
-   "kind": "screw",
+   "kind": "bolt",
    "at": [
     -0.083,
     0.004,
@@ -443,7 +443,7 @@
   },
   {
    "id": "pan1",
-   "kind": "screw",
+   "kind": "bolt",
    "at": [
     0.083,
     0.004,
