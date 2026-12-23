@@ -1,0 +1,449 @@
+{
+ "id": "cleaver",
+ "name": "거위 모양 무쇠 식칼",
+ "origin": "중부 유럽, 19세기 말",
+ "base": "blade",
+ "bath": false,
+ "hoverM": 0.105,
+ "parts": [
+  {
+   "id": "blade",
+   "name": "칼날",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    },
+    {
+     "tool": "torch",
+     "to": "blued"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.02,
+    0,
+    -0.17
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "gripf",
+   "name": "앞쪽 손잡이",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.36,
+    0,
+    0.02
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "old": "#6a2f22"
+  },
+  {
+   "id": "bandf",
+   "name": "앞쪽 놋쇠 띠",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.445,
+    0,
+    0.14
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "foref",
+   "name": "앞쪽 목나무",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.31,
+    0,
+    0.21
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "old": "#6a2f22"
+  },
+  {
+   "id": "gripb",
+   "name": "뒤쪽 손잡이",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "tray": [
+    -0.38,
+    0,
+    0.02
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ],
+   "old": "#6a2f22"
+  },
+  {
+   "id": "bandb",
+   "name": "뒤쪽 놋쇠 띠",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "tray": [
+    -0.465,
+    0,
+    0.14
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "foreb",
+   "name": "뒤쪽 목나무",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "tray": [
+    -0.33,
+    0,
+    0.21
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ],
+   "old": "#6a2f22"
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "nailf0",
+   "kind": "nail",
+   "at": [
+    0.125,
+    0.1225,
+    0.0114
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "gripf",
+   "holds": [
+    "gripf"
+   ]
+  },
+  {
+   "id": "nailf1",
+   "kind": "nail",
+   "at": [
+    0.16,
+    0.131,
+    0.0114
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "gripf",
+   "holds": [
+    "gripf"
+   ]
+  },
+  {
+   "id": "nailf2",
+   "kind": "nail",
+   "at": [
+    0.0925,
+    0.1087,
+    0.0106
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "bandf",
+   "holds": [
+    "bandf"
+   ]
+  },
+  {
+   "id": "nailf3",
+   "kind": "nail",
+   "at": [
+    0.064,
+    0.094,
+    0.0114
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "foref",
+   "holds": [
+    "foref"
+   ]
+  },
+  {
+   "id": "nailb0",
+   "kind": "nail",
+   "at": [
+    0.125,
+    0.1225,
+    -0.0114
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "gripb",
+   "holds": [
+    "gripb"
+   ]
+  },
+  {
+   "id": "nailb1",
+   "kind": "nail",
+   "at": [
+    0.16,
+    0.131,
+    -0.0114
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "gripb",
+   "holds": [
+    "gripb"
+   ]
+  },
+  {
+   "id": "nailb2",
+   "kind": "nail",
+   "at": [
+    0.0925,
+    0.1087,
+    -0.0106
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "bandb",
+   "holds": [
+    "bandb"
+   ]
+  },
+  {
+   "id": "nailb3",
+   "kind": "nail",
+   "at": [
+    0.064,
+    0.094,
+    -0.0114
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "foreb",
+   "holds": [
+    "foreb"
+   ]
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 201",
+   "rgb": "#2b3f66"
+  },
+  {
+   "code": "G 114",
+   "rgb": "#7c2320"
+  },
+  {
+   "code": "G 305",
+   "rgb": "#1f4d3d"
+  },
+  {
+   "code": "G 412",
+   "rgb": "#c9ccc4"
+  },
+  {
+   "code": "G 007",
+   "rgb": "#1c1c1f"
+  },
+  {
+   "code": "G 530",
+   "rgb": "#c4681f"
+  },
+  {
+   "code": "G 618",
+   "rgb": "#d8a92f"
+  },
+  {
+   "code": "G 722",
+   "rgb": "#5e7f8c"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    -0.13,
+    0.142,
+    0.004
+   ],
+   "text": "동물 모양으로 만든 부엌칼은 19세기 유럽에서 유행했다. 쓰임새보다 솜씨를 자랑하는 물건이라 지금은 민속 공예품으로 모은다."
+  },
+  {
+   "at": [
+    -0.03,
+    -0.015,
+    0.004
+   ],
+   "text": "초승달처럼 휜 날은 도마 위에서 앞뒤로 굴려 쓴다. 허브나 고기를 잘게 다질 때 칼끝이 도마에서 떨어지지 않는다."
+  },
+  {
+   "at": [
+    0.14,
+    0.127,
+    0.012
+   ],
+   "text": "손잡이는 날에서 이어진 쇠자루를 나무 두 쪽으로 덮고 못으로 박았다. 나무가 닳으면 못을 빼고 새 나무로 갈았다."
+  },
+  {
+   "at": [
+    0.03,
+    0.075,
+    0.004
+   ],
+   "text": "쇠를 불에 달구면 겉에 검은 산화막이 생긴다. 이 막이 녹을 늦춰서 부엌칼과 총기에 널리 썼다."
+  }
+ ]
+}

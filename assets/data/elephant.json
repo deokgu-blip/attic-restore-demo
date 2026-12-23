@@ -1,0 +1,568 @@
+{
+ "id": "elephant",
+ "name": "바퀴 달린 나무 코끼리",
+ "origin": "독일, 1910년대",
+ "base": "body",
+ "bath": true,
+ "hoverM": 0.075,
+ "parts": [
+  {
+   "id": "body",
+   "name": "몸통",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.05,
+    0,
+    -0.23
+   ],
+   "turn": [
+    0,
+    6,
+    0
+   ],
+   "color": 0,
+   "old": "#8d2f26"
+  },
+  {
+   "id": "head",
+   "name": "머리",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [
+    "earf",
+    "earb"
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "tray": [
+    -0.28,
+    0,
+    -0.16
+   ],
+   "turn": [
+    0,
+    24,
+    0
+   ],
+   "color": 1,
+   "old": "#3c6a5c",
+   "stuck": true
+  },
+  {
+   "id": "earf",
+   "name": "앞쪽 귀",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    -0.42,
+    0,
+    0.05
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "color": 0,
+   "old": "#8d2f26"
+  },
+  {
+   "id": "earb",
+   "name": "뒤쪽 귀",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "tray": [
+    -0.32,
+    0,
+    0.17
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ],
+   "color": 0,
+   "old": "#8d2f26"
+  },
+  {
+   "id": "saddle",
+   "name": "안장 덮개",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.42,
+    0,
+    -0.18
+   ],
+   "turn": [
+    0,
+    -20,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "ring",
+   "name": "끄는 고리",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "tray": [
+    -0.2,
+    0,
+    0.27
+   ],
+   "turn": [
+    0,
+    0,
+    -90
+   ],
+   "stuck": true
+  },
+  {
+   "id": "wheel0f",
+   "name": "앞바퀴",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.3,
+    0,
+    0.21
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "old": "#58734f"
+  },
+  {
+   "id": "wheel0b",
+   "name": "앞바퀴",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "tray": [
+    0.3,
+    0,
+    0.07
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ],
+   "old": "#58734f"
+  },
+  {
+   "id": "wheel1f",
+   "name": "뒤바퀴",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.43,
+    0,
+    0.21
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "old": "#58734f"
+  },
+  {
+   "id": "wheel1b",
+   "name": "뒤바퀴",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    -1
+   ],
+   "tray": [
+    0.43,
+    0,
+    0.07
+   ],
+   "turn": [
+    90,
+    0,
+    0
+   ],
+   "old": "#58734f"
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "axle0f",
+   "kind": "screw",
+   "at": [
+    -0.044,
+    0.024,
+    0.047
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "wheel0f",
+   "holds": [
+    "wheel0f"
+   ]
+  },
+  {
+   "id": "axle0b",
+   "kind": "screw",
+   "at": [
+    -0.044,
+    0.024,
+    -0.047
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "wheel0b",
+   "holds": [
+    "wheel0b"
+   ]
+  },
+  {
+   "id": "axle1f",
+   "kind": "screw",
+   "at": [
+    0.068,
+    0.024,
+    0.047
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "wheel1f",
+   "holds": [
+    "wheel1f"
+   ]
+  },
+  {
+   "id": "axle1b",
+   "kind": "screw",
+   "at": [
+    0.068,
+    0.024,
+    -0.047
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "wheel1b",
+   "holds": [
+    "wheel1b"
+   ]
+  },
+  {
+   "id": "earf0",
+   "kind": "screw",
+   "at": [
+    -0.076,
+    0.146,
+    0.0399
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "earf",
+   "holds": [
+    "earf"
+   ]
+  },
+  {
+   "id": "eyef",
+   "kind": "nail",
+   "at": [
+    -0.1165,
+    0.1465,
+    0.0232
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "head",
+   "holds": [
+    "head"
+   ]
+  },
+  {
+   "id": "earb0",
+   "kind": "screw",
+   "at": [
+    -0.076,
+    0.146,
+    -0.0399
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "earb",
+   "holds": [
+    "earb"
+   ]
+  },
+  {
+   "id": "eyeb",
+   "kind": "nail",
+   "at": [
+    -0.1165,
+    0.1465,
+    -0.0232
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "head",
+   "holds": [
+    "head"
+   ]
+  }
+ ],
+ "palette": [
+  {
+   "code": "T 101",
+   "rgb": "#a8261f"
+  },
+  {
+   "code": "T 204",
+   "rgb": "#24407e"
+  },
+  {
+   "code": "T 310",
+   "rgb": "#2d6b4a"
+  },
+  {
+   "code": "T 415",
+   "rgb": "#e0b13a"
+  },
+  {
+   "code": "T 520",
+   "rgb": "#d9d4c7"
+  },
+  {
+   "code": "T 633",
+   "rgb": "#c8642a"
+  },
+  {
+   "code": "T 708",
+   "rgb": "#4a4f57"
+  },
+  {
+   "code": "T 812",
+   "rgb": "#8a4a6e"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    -0.04,
+    0.03,
+    0.05
+   ],
+   "text": "바퀴를 달아 끈으로 끄는 동물 장난감은 아주 오래됐다. 고대 메소포타미아와 이집트 유적에서도 바퀴 달린 동물이 나왔다."
+  },
+  {
+   "at": [
+    0.02,
+    0.13,
+    0.038
+   ],
+   "text": "독일의 에르츠 산맥 마을들은 광산이 쇠퇴한 뒤 나무 장난감으로 살림을 꾸렸다. 집집마다 깎는 일과 칠하는 일을 나눠 맡았다."
+  },
+  {
+   "at": [
+    -0.15,
+    0.06,
+    0.02
+   ],
+   "text": "이런 장난감은 판자에서 윤곽을 오려 낸 뒤 모서리를 둥글게 갈아 만들었다. 아이가 입에 넣어도 다치지 않게 하려는 것이다."
+  },
+  {
+   "at": [
+    -0.075,
+    0.072,
+    0.004
+   ],
+   "text": "가슴의 고리에 끈을 묶어 끌었다. 바퀴 축을 일부러 가운데에서 벗어나게 달아 코끼리가 뒤뚱거리게 만든 것도 있다."
+  }
+ ]
+}

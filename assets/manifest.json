@@ -177,6 +177,38 @@
    "generatedBy": "audio"
   },
   {
+   "id": "data-cleaver-shapes",
+   "path": "data/cleaver-shapes.json",
+   "bytes": 625,
+   "sha256": "b134f36247f70c8344fe983d6d11ebe66de815dbff1f9cd1c61822ed0717de7b",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-cleaver",
+   "path": "data/cleaver.json",
+   "bytes": 5594,
+   "sha256": "d85914237d842a6cce63680357b1d3447d186b8f27d5ad2158050412916bfd7f",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-elephant-shapes",
+   "path": "data/elephant-shapes.json",
+   "bytes": 942,
+   "sha256": "c2110d61ad35c36d465d2fea9fa6a709b57acaeb33fc13d7b64fcbaad97b9b07",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-elephant",
+   "path": "data/elephant.json",
+   "bytes": 7030,
+   "sha256": "5fafa34814ab6a4b5e1f5b2e21ab9a427309697f53ffcd86068bc4b9ad661455",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
    "id": "data-phone-shapes",
    "path": "data/phone-shapes.json",
    "bytes": 932,
@@ -187,8 +219,8 @@
   {
    "id": "data-phone",
    "path": "data/phone.json",
-   "bytes": 8718,
-   "sha256": "a90e7088d2aec97c7efdd63a46ca45f7565651ccfb62a77a48df6af619a6403b",
+   "bytes": 8733,
+   "sha256": "70f210682648b7eb1ee529a1ff3370bf32ccaaebf2c09163d9bd5801cbb4fd1a",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
@@ -203,34 +235,50 @@
   {
    "id": "fonts-dohyeon",
    "path": "fonts/dohyeon.woff2",
-   "bytes": 40980,
-   "sha256": "8e63a450849d1943e900f3c3daa8b7733a0aa1944f4b146b7968d31310bafb19",
+   "bytes": 43280,
+   "sha256": "1ba3247d6872e20cb7eeb657b7d96bd739646b8f3d6b3c521483c3b5406db203",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 45172,
-   "sha256": "95e80ff070d22f1881a60e8a826f032b429b7e6f109643349359374a0bbc28dc",
+   "bytes": 47924,
+   "sha256": "59ba1f46e0206e99d0e4d3ad1a91cf3e4b986dff494dc392f3f43081e19b6933",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 45412,
-   "sha256": "f7b9e299601b811402e415bab8eb71604fb3af361ad682616942a95b72a53f94",
+   "bytes": 48264,
+   "sha256": "5e4fb2222040aaacb3ab94ed80a83742bb0931f93f9cad027b5da8186a434a89",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-800",
    "path": "fonts/pretendard-800.woff2",
-   "bytes": 45476,
-   "sha256": "f7fadd34fd80744bcb0674c865a5afe064a3b0b42a41fd7bbfac2eb851193bc4",
+   "bytes": 48212,
+   "sha256": "31117b9a0d354bf011df847c4a56d9cec5ab88e44911e99c1e78e378f96a9da5",
    "source": "fonts",
    "generatedBy": "fonts"
+  },
+  {
+   "id": "models-cleaver",
+   "path": "models/cleaver.glb",
+   "bytes": 179676,
+   "sha256": "0e7b6af1deb69c8dde260c97b354f9313eeeaad76d5ad614200796bc06987e33",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-elephant",
+   "path": "models/elephant.glb",
+   "bytes": 345888,
+   "sha256": "d4fb1051abf5461a9e06ecb64fef125e466c70eb65d0b225dafa91642d3e285a",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
   },
   {
    "id": "models-phone",
@@ -257,6 +305,86 @@
    "generatedBy": "pack-models"
   },
   {
+   "id": "textures-cleaver-bandb",
+   "path": "textures/cleaver-bandb.webp",
+   "bytes": 8772,
+   "sha256": "61ec2957eb87f5183cff404b4e10c3bd92eb6e4560671c0295765d548715200b",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-cleaver-bandf",
+   "path": "textures/cleaver-bandf.webp",
+   "bytes": 7748,
+   "sha256": "332faf560fd9246a5ba86d3c9380216380d38e24cabc251e862f854ecad1ae69",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-cleaver-blade",
+   "path": "textures/cleaver-blade.webp",
+   "bytes": 65548,
+   "sha256": "1d6dabf4b0de277136aad44f05ed02c600b2720099e3be8be86d3212178063dc",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-cleaver-foreb",
+   "path": "textures/cleaver-foreb.webp",
+   "bytes": 8040,
+   "sha256": "572ab0023391f465b74db621b5a65f3312ca1d545dd44c880445c03acad30a94",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-cleaver-foref",
+   "path": "textures/cleaver-foref.webp",
+   "bytes": 8704,
+   "sha256": "dd9a16487cdb6eb1d87f68327e8eba2dd49811ce3243637182198c3020df481b",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-cleaver-gripb",
+   "path": "textures/cleaver-gripb.webp",
+   "bytes": 9350,
+   "sha256": "e8f9e57ab45d2847b411135452d60cda753d24920bd27425853110b637de5a2a",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-cleaver-gripf",
+   "path": "textures/cleaver-gripf.webp",
+   "bytes": 10028,
+   "sha256": "0d8ea092afb98236fce6d412bce7a6d5c54fb593d640902de08d056bb09b4c23",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-cleaver-nail",
+   "path": "textures/cleaver-nail.webp",
+   "bytes": 7832,
+   "sha256": "c46d5d820aa1185bb9f721591d51313b84182fe4b0a90a8ce388e4ee9c992003",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 256,
+   "height": 256
+  },
+  {
    "id": "textures-dial",
    "path": "textures/dial.webp",
    "bytes": 48368,
@@ -265,6 +393,126 @@
    "generatedBy": "pack_tex",
    "width": 1024,
    "height": 1024
+  },
+  {
+   "id": "textures-elephant-body",
+   "path": "textures/elephant-body.webp",
+   "bytes": 27584,
+   "sha256": "02f7747c513856005e9ab069d5ab7a8044d15125e7954cd3663138266afb7044",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-elephant-earb",
+   "path": "textures/elephant-earb.webp",
+   "bytes": 9940,
+   "sha256": "4e531b33b73dc123b99f23f5eb0e85dd89498ba6f59aafe8724b341f8bb81310",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-elephant-earf",
+   "path": "textures/elephant-earf.webp",
+   "bytes": 10006,
+   "sha256": "11044fbf296b1cdee65bf39675a386ed276a7939dd798491f1f64000fde8e7a8",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-elephant-head",
+   "path": "textures/elephant-head.webp",
+   "bytes": 44586,
+   "sha256": "4d991c07e64f5bc815ff6126f0fc4e050eec016abe382a9f8a4f5ad1f4ca7b3a",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-elephant-nail",
+   "path": "textures/elephant-nail.webp",
+   "bytes": 7786,
+   "sha256": "62ae441a16b061eb15a43b5b7cbe75b79e703fc3abb5bf2a47229b91db126850",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 256,
+   "height": 256
+  },
+  {
+   "id": "textures-elephant-ring",
+   "path": "textures/elephant-ring.webp",
+   "bytes": 25618,
+   "sha256": "c6ad6d052db57b773633a9404892e73533fe5276b68ee7bc2a0cfdf1f5e729fe",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-elephant-saddle",
+   "path": "textures/elephant-saddle.webp",
+   "bytes": 36990,
+   "sha256": "b318d674108ef02a58ebb520e4affddefa0c6279d71e624582356dd7ea623d6e",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-elephant-screw",
+   "path": "textures/elephant-screw.webp",
+   "bytes": 12364,
+   "sha256": "7c5ae11d04181977eba39d514910142afc30cb81885e6faab317f887a946f86c",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 256,
+   "height": 256
+  },
+  {
+   "id": "textures-elephant-wheel0b",
+   "path": "textures/elephant-wheel0b.webp",
+   "bytes": 30076,
+   "sha256": "7b1551ccb07f7fd14702219b46ce33bec3cd4268b9b9b747816dcc38cd29f80e",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-elephant-wheel0f",
+   "path": "textures/elephant-wheel0f.webp",
+   "bytes": 30500,
+   "sha256": "176ae1399f417c15b129441dbd4ebd5ef1c20cce01584f242ab3dbe4df51097b",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-elephant-wheel1b",
+   "path": "textures/elephant-wheel1b.webp",
+   "bytes": 30764,
+   "sha256": "e8e5d8bbaaadd69da0fe31229139dcd3267763fefec35cbd1a7fd23ec3cbca61",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-elephant-wheel1f",
+   "path": "textures/elephant-wheel1f.webp",
+   "bytes": 30864,
+   "sha256": "7edbe60493ae916325638d8b1ff13126d765bcad45ac282dcac28311641c1da1",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
   },
   {
    "id": "textures-env",
@@ -495,10 +743,30 @@
    "height": 1024
   },
   {
+   "id": "ui-cleaver",
+   "path": "ui/cleaver.webp",
+   "bytes": 9396,
+   "sha256": "e82df5dfee2a3a462109b840e2f23953e4ba89d142f3537c7714c8b2a11fe0fc",
+   "source": "pipeline/blender/",
+   "generatedBy": "icons",
+   "width": 256,
+   "height": 256
+  },
+  {
+   "id": "ui-elephant",
+   "path": "ui/elephant.webp",
+   "bytes": 12272,
+   "sha256": "e62ca8c96d9ea4bcbe94d10d5c7ce82391870ebed5816950b7e966e3cc7ab49d",
+   "source": "pipeline/blender/",
+   "generatedBy": "icons",
+   "width": 256,
+   "height": 256
+  },
+  {
    "id": "ui-phone",
    "path": "ui/phone.webp",
-   "bytes": 14328,
-   "sha256": "ea113ed1f01b47701fc145a12b31c3aa2c842953c9284bd2db6af3c5e53af75b",
+   "bytes": 13830,
+   "sha256": "39571b17cd36269ccfc6fdd5ff639d67fa064de82be7e86acd1f4c3c76403e98",
    "source": "pipeline/blender/",
    "generatedBy": "icons",
    "width": 256,

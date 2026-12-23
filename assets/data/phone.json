@@ -3,6 +3,7 @@
  "name": "탁상 다이얼 전화기",
  "origin": "유럽, 1930년대",
  "base": "pan",
+ "bath": true,
  "hoverM": 0.075,
  "parts": [
   {
