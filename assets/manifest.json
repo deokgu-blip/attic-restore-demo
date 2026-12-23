@@ -3,8 +3,8 @@
   {
    "id": "audio-air",
    "path": "audio/air.m4a",
-   "bytes": 26995,
-   "sha256": "0afa03ac732afc700d3e7fe37f85a2a9280b8d5aa63cac576f75e155d5949b12",
+   "bytes": 26988,
+   "sha256": "a5f44e342a48932f57a1fe91dc70f9849784611010af6b96779b01de7c47541d",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -19,40 +19,40 @@
   {
    "id": "audio-bath",
    "path": "audio/bath.m4a",
-   "bytes": 26940,
-   "sha256": "c38e6093dab7710440bbbfe9e87a1d4462f74eef2d022fb883d2bd3f0301fbda",
+   "bytes": 27001,
+   "sha256": "07fa0604ba3f175f611a6b62aab77b886c6f2b8306ad19d1d8a9af17beae0d54",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
   {
    "id": "audio-blast",
    "path": "audio/blast.m4a",
-   "bytes": 26864,
-   "sha256": "a24f06ee229a1385ee190f3c8b503750fd05f556a74da12174f1d0dd366a74c9",
+   "bytes": 26850,
+   "sha256": "56289ccce45086bc69d13d65779301823fc8af0287e80f91fa9a83e4b1b312ff",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
   {
    "id": "audio-click",
    "path": "audio/click.m4a",
-   "bytes": 2086,
-   "sha256": "155d7edd5eb9dabca557680f4e66841839e77c9f6bf14546e968fc25575cf61b",
+   "bytes": 2120,
+   "sha256": "c62e52ed19dffc7fc5aa6d37c170fd28ec33b4704d335555928e04daa1dedccd",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
   {
    "id": "audio-creak",
    "path": "audio/creak.m4a",
-   "bytes": 7417,
-   "sha256": "178438a1c6f37b55f49b795440c2017d39399ceec80a6bf1a9489bf49e93f978",
+   "bytes": 7212,
+   "sha256": "368c0ec9bf21ab7e06d55e60b8e1bcc5af4ff30ddae2c314eca525ac82a56d57",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
   {
    "id": "audio-crunch",
    "path": "audio/crunch.m4a",
-   "bytes": 27584,
-   "sha256": "b7807757ef7b2bb07ab6fe84fcbf7caa11e8ce9e113f5910debb272be63a37f0",
+   "bytes": 27522,
+   "sha256": "502218836b7981d0d4ed9903895f5670413a12c265304bfef618a145e8eb6471",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -67,16 +67,16 @@
   {
    "id": "audio-laser",
    "path": "audio/laser.m4a",
-   "bytes": 26965,
-   "sha256": "b45209733f7e92fb9e032ea71da037d94209e70b4444b3fb8ecba0851dba8014",
+   "bytes": 27909,
+   "sha256": "f1a6fa7974bd19a11b7134f894821c119d3d778064f2479af4101c5fba366d1c",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
   {
    "id": "audio-lift",
    "path": "audio/lift.m4a",
-   "bytes": 5733,
-   "sha256": "c3494442ecd857a09f43ce1fc33c1c1ff0f256b8c339f0fdfe13828fb0316d6d",
+   "bytes": 5745,
+   "sha256": "89ab59a7fbc51517426af38740cc5ab97100918632b583b449b0ca265fd8c9e3",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -91,24 +91,24 @@
   {
    "id": "audio-music",
    "path": "audio/music.m4a",
-   "bytes": 909971,
-   "sha256": "0557a18ba498fc4086b7ab4c3f254a29e52131971b716010ca8015daeccf9f56",
+   "bytes": 909979,
+   "sha256": "6afabad806c20655e2013bc3fb62e054084341cee0d189f82c8cbdc8f76a1c5a",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
   {
    "id": "audio-place",
    "path": "audio/place.m4a",
-   "bytes": 6020,
-   "sha256": "37460b4984625df97150be1a4f5bbc86eb21546aaed900afd7a8ec4cc77483db",
+   "bytes": 6039,
+   "sha256": "73cafd4b67211ed8d887c1480c528b81806502b30f0821aae8252b23306287a9",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
   {
    "id": "audio-polish",
    "path": "audio/polish.m4a",
-   "bytes": 26913,
-   "sha256": "9566e9d81c55313a9de8aac9a185111b13ccc000bc1dcc784e1d5c7bfd8bbd15",
+   "bytes": 26895,
+   "sha256": "01c1123662a8b438a24a23425c33788b20e3ba619036e2f6f41a4fb94b324735",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -121,18 +121,10 @@
    "generatedBy": "audio"
   },
   {
-   "id": "audio-rain",
-   "path": "audio/rain.m4a",
-   "bytes": 153214,
-   "sha256": "78fe201cd8dae0fc3e8e76b7254b1e256d6a54811825dbf560b5eccb7d804d7f",
-   "source": "pipeline/audio.py",
-   "generatedBy": "audio"
-  },
-  {
    "id": "audio-ratchet",
    "path": "audio/ratchet.m4a",
-   "bytes": 7999,
-   "sha256": "fae44a111b827b6409894da33ccbb29b4c70b4e54f42752c63bdf8894e350626",
+   "bytes": 8003,
+   "sha256": "60b63cbe1fc910fc62d9663389412ce792c473a6ccec5d82cb3d61ce92f4c09e",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -147,8 +139,8 @@
   {
    "id": "audio-spray",
    "path": "audio/spray.m4a",
-   "bytes": 26970,
-   "sha256": "d5fab7bd66084e07b0310c8670c3b677103e2e4a56492e4aaf649bfc0b0b583b",
+   "bytes": 26942,
+   "sha256": "f839440039d93826aa93706ef77fda36dff6ee2d5f8b0b7369beb4aa40b4cd9c",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -163,24 +155,24 @@
   {
    "id": "audio-strip",
    "path": "audio/strip.m4a",
-   "bytes": 26889,
-   "sha256": "9417cc6d2626c9a5fa1517b804177fa8a1d5c8d9354d584f573c8d2801af9822",
+   "bytes": 26938,
+   "sha256": "47c390b052b8be2117f1ef77c28b4f308bdfaef6eaf8024e9ea032e1251352e7",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
   {
    "id": "audio-torch",
    "path": "audio/torch.m4a",
-   "bytes": 26932,
-   "sha256": "afcb1b5e6ec043cad33189ada4cd727f740dc49b2df93ec3e4effb58e416e014",
+   "bytes": 26968,
+   "sha256": "726c756ef4d80ab856fbcab9a6736a6a6673c08005c80a6db5dcf038a7051c52",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
   {
    "id": "audio-uv",
    "path": "audio/uv.m4a",
-   "bytes": 7930,
-   "sha256": "b7a9b0fcc8e931ef71d7cf6326c3d1066500d6341964fd7d5c72de3d3429ca6e",
+   "bytes": 7913,
+   "sha256": "4c8c3bbf9f115a10fa6a84b26eefcca20fdf7bd530130ec08b52ba369b3762f9",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
