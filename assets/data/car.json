@@ -20,6 +20,10 @@
      "to": "carfoam"
     },
     {
+     "tool": "wash",
+     "to": "carfilm"
+    },
+    {
      "tool": "mitt",
      "to": "carsuds"
     },
@@ -37,7 +41,15 @@
     },
     {
      "tool": "towel",
+     "to": "cargloss"
+    },
+    {
+     "tool": "wax",
      "to": "carshine"
+    },
+    {
+     "tool": "tyre",
+     "to": "cartyre"
     }
    ],
    "after": [],
@@ -72,6 +84,10 @@
      "to": "carfoam"
     },
     {
+     "tool": "wash",
+     "to": "carfilm"
+    },
+    {
      "tool": "mitt",
      "to": "carsuds"
     },
@@ -89,6 +105,10 @@
     },
     {
      "tool": "towel",
+     "to": "cargloss"
+    },
+    {
+     "tool": "wax",
      "to": "carshine"
     }
    ],
@@ -112,7 +132,7 @@
   },
   {
    "id": "glass",
-   "name": "앞유리",
+   "name": "유리",
    "look": "cardirt",
    "stages": [
     {
@@ -122,6 +142,10 @@
     {
      "tool": "foam",
      "to": "carfoam"
+    },
+    {
+     "tool": "wash",
+     "to": "carfilm"
     },
     {
      "tool": "mitt",
@@ -141,6 +165,10 @@
     },
     {
      "tool": "towel",
+     "to": "cargloss"
+    },
+    {
+     "tool": "wax",
      "to": "carshine"
     }
    ],
@@ -176,6 +204,10 @@
      "to": "carfoam"
     },
     {
+     "tool": "wash",
+     "to": "carfilm"
+    },
+    {
      "tool": "mitt",
      "to": "carsuds"
     },
@@ -193,6 +225,10 @@
     },
     {
      "tool": "towel",
+     "to": "cargloss"
+    },
+    {
+     "tool": "wax",
      "to": "carshine"
     }
    ],
@@ -217,13 +253,8 @@
   {
    "id": "dash",
    "name": "계기판",
-   "look": "cabdirt",
-   "stages": [
-    {
-     "tool": "air",
-     "to": "cabclean"
-    }
-   ],
+   "look": "cabclean",
+   "stages": [],
    "after": [],
    "out": [
     0,
@@ -245,41 +276,8 @@
   {
    "id": "floor",
    "name": "바닥",
-   "look": "cabdirt",
-   "stages": [
-    {
-     "tool": "vac",
-     "to": "cabclean"
-    }
-   ],
-   "after": [],
-   "out": [
-    0,
-    1,
-    0
-   ],
-   "tray": [
-    0,
-    0,
-    0
-   ],
-   "turn": [
-    0,
-    0,
-    0
-   ],
-   "old": "#6b5a40"
-  },
-  {
-   "id": "trunk",
-   "name": "트렁크",
-   "look": "cabdirt",
-   "stages": [
-    {
-     "tool": "vac",
-     "to": "cabclean"
-    }
-   ],
+   "look": "cabclean",
+   "stages": [],
    "after": [],
    "out": [
     0,
@@ -301,25 +299,8 @@
   {
    "id": "seatl",
    "name": "왼쪽 시트",
-   "look": "seatcrumbs",
-   "stages": [
-    {
-     "tool": "vac",
-     "to": "seatstain"
-    },
-    {
-     "tool": "spray",
-     "to": "seatfoam"
-    },
-    {
-     "tool": "brush",
-     "to": "seatsuds"
-    },
-    {
-     "tool": "extract",
-     "to": "seatclean"
-    }
-   ],
+   "look": "cabclean",
+   "stages": [],
    "after": [],
    "out": [
     0,
@@ -341,25 +322,8 @@
   {
    "id": "seatr",
    "name": "오른쪽 시트",
-   "look": "seatcrumbs",
-   "stages": [
-    {
-     "tool": "vac",
-     "to": "seatstain"
-    },
-    {
-     "tool": "spray",
-     "to": "seatfoam"
-    },
-    {
-     "tool": "brush",
-     "to": "seatsuds"
-    },
-    {
-     "tool": "extract",
-     "to": "seatclean"
-    }
-   ],
+   "look": "cabclean",
+   "stages": [],
    "after": [],
    "out": [
     0,
@@ -381,21 +345,8 @@
   {
    "id": "cardl",
    "name": "왼쪽 문 안쪽",
-   "look": "seatstain",
-   "stages": [
-    {
-     "tool": "spray",
-     "to": "seatfoam"
-    },
-    {
-     "tool": "brush",
-     "to": "seatsuds"
-    },
-    {
-     "tool": "extract",
-     "to": "seatclean"
-    }
-   ],
+   "look": "cabclean",
+   "stages": [],
    "after": [],
    "out": [
     0,
@@ -417,21 +368,8 @@
   {
    "id": "cardr",
    "name": "오른쪽 문 안쪽",
-   "look": "seatstain",
-   "stages": [
-    {
-     "tool": "spray",
-     "to": "seatfoam"
-    },
-    {
-     "tool": "brush",
-     "to": "seatsuds"
-    },
-    {
-     "tool": "extract",
-     "to": "seatclean"
-    }
-   ],
+   "look": "cabclean",
+   "stages": [],
    "after": [],
    "out": [
     0,
@@ -452,263 +390,56 @@
   }
  ],
  "fasteners": [],
+ "car": {
+  "x": [
+   -0.4313,
+   0.4583
+  ],
+  "half": 0.167,
+  "high": 0.2387,
+  "wheels": {
+   "x": [
+    -0.247,
+    0.21
+   ],
+   "y": 0.066,
+   "r": 0.066,
+   "arch": 0.08,
+   "face": 0.142
+  },
+  "trim": "#8e0f12"
+ },
  "steps": [
   {
-   "name": "쓰레기 치우기",
-   "tip": "문과 트렁크를 열고 쓰레기와 낙엽을 쓸어 담으세요",
+   "name": "낙엽 치우기",
+   "tip": "지붕과 보닛, 틈새에 낀 낙엽까지 쓸어 담으세요",
    "works": [
     {
-     "id": "cabin",
-     "name": "실내",
-     "pin": [
-      0.07,
-      0.246,
-      0.0
-     ],
-     "view": {
-      "yaw": 0.16,
-      "pitch": 0.86,
-      "distM": 0.29,
-      "at": [
-       0.086,
-       0.094,
-       0.0
-      ],
-      "turn": "spin",
-      "low": 0.5
-     },
-     "open": [
-      "doorl",
-      "doorr"
-     ],
-     "jobs": [],
-     "pick": {
-      "of": "cabin",
-      "n": 103
-     }
-    },
-    {
-     "id": "boot",
-     "name": "트렁크",
-     "pin": [
-      0.385,
-      0.155,
-      0.0
-     ],
-     "view": {
-      "yaw": 1.42,
-      "pitch": 0.74,
-      "distM": 0.31,
-      "at": [
-       0.322,
-       0.112,
-       0.0
-      ],
-      "turn": 0.85,
-      "low": 0.4
-     },
-     "open": [
-      "boot"
-     ],
-     "jobs": [],
-     "pick": {
-      "of": "trunk",
-      "n": 56
-     }
-    },
-    {
-     "id": "outside",
-     "name": "외관",
-     "pin": [
-      -0.22,
-      0.17,
-      0.0
-     ],
-     "view": {
-      "yaw": -0.75,
-      "pitch": 0.42,
-      "distM": 0.36,
-      "at": [
-       0.0,
-       0.092,
-       0.0
-      ],
-      "turn": "walk",
-      "low": 0.03
-     },
-     "open": [],
      "jobs": [],
      "pick": {
       "of": "out",
-      "n": 196
-     }
-    }
-   ]
-  },
-  {
-   "name": "먼지 불고 청소기 돌리기",
-   "tip": "틈새 먼지는 바람으로 불고, 부스러기는 청소기로 빨아들이세요",
-   "works": [
-    {
-     "id": "cabin",
-     "name": "실내",
-     "pin": [
-      0.07,
-      0.246,
-      0.0
-     ],
-     "view": {
-      "yaw": 0.16,
-      "pitch": 0.86,
-      "distM": 0.29,
-      "at": [
-       0.086,
-       0.094,
-       0.0
-      ],
-      "turn": "spin",
-      "low": 0.5
+      "n": 260
      },
-     "open": [
-      "doorl",
-      "doorr"
-     ],
-     "jobs": [
-      {
-       "tool": "air",
-       "parts": [
-        "dash"
-       ]
-      },
-      {
-       "tool": "vac",
-       "parts": [
-        "seatl",
-        "seatr",
-        "floor"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "boot",
-     "name": "트렁크",
-     "pin": [
-      0.385,
-      0.155,
-      0.0
-     ],
-     "view": {
-      "yaw": 1.42,
-      "pitch": 0.74,
-      "distM": 0.31,
-      "at": [
-       0.322,
-       0.112,
-       0.0
-      ],
-      "turn": 0.85,
-      "low": 0.4
-     },
-     "open": [
-      "boot"
-     ],
-     "jobs": [
-      {
-       "tool": "vac",
-       "parts": [
-        "trunk"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "실내 세차",
-   "tip": "세정제를 뿌리고 솔로 문지른 뒤 물청소기로 빨아들이세요",
-   "works": [
-    {
-     "id": "cabin",
-     "name": "실내",
-     "pin": [
-      0.07,
-      0.246,
-      0.0
-     ],
-     "view": {
-      "yaw": 0.16,
-      "pitch": 0.86,
-      "distM": 0.29,
-      "at": [
-       0.086,
-       0.094,
-       0.0
-      ],
-      "turn": "spin",
-      "low": 0.5
-     },
-     "open": [
-      "doorl",
-      "doorr"
-     ],
-     "jobs": [
-      {
-       "tool": "spray",
-       "parts": [
-        "seatl",
-        "seatr",
-        "cardl",
-        "cardr"
-       ]
-      },
-      {
-       "tool": "brush",
-       "parts": [
-        "seatl",
-        "seatr",
-        "cardl",
-        "cardr"
-       ]
-      },
-      {
-       "tool": "extract",
-       "parts": [
-        "seatl",
-        "seatr",
-        "cardl",
-        "cardr"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "애벌 세척",
-   "tip": "고압수로 흙먼지를 먼저 떨어내세요. 위에서 아래로 쏘면 잘 씻겨요",
-   "works": [
-    {
      "id": "outside",
      "name": "외관",
      "pin": [
-      -0.22,
-      0.17,
+      -0.217,
+      0.1871,
       0.0
      ],
      "view": {
       "yaw": -0.75,
       "pitch": 0.42,
-      "distM": 0.36,
-      "at": [
-       0.0,
-       0.092,
-       0.0
-      ],
-      "turn": "walk",
-      "low": 0.03
-     },
-     "open": [],
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "애벌 고압수",
+   "tip": "고압수로 흙먼지를 떨어내세요. 위에서 아래로 쏘면 잘 씻겨요",
+   "works": [
+    {
      "jobs": [
       {
        "tool": "wash",
@@ -719,7 +450,19 @@
         "panes"
        ]
       }
-     ]
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.217,
+      0.1871,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
     }
    ]
   },
@@ -728,26 +471,6 @@
    "tip": "거품으로 차 전체를 덮어 찌든 때를 불리세요",
    "works": [
     {
-     "id": "outside",
-     "name": "외관",
-     "pin": [
-      -0.22,
-      0.17,
-      0.0
-     ],
-     "view": {
-      "yaw": -0.75,
-      "pitch": 0.42,
-      "distM": 0.36,
-      "at": [
-       0.0,
-       0.092,
-       0.0
-      ],
-      "turn": "walk",
-      "low": 0.03
-     },
-     "open": [],
      "jobs": [
       {
        "tool": "foam",
@@ -758,74 +481,27 @@
         "panes"
        ]
       }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "미트 세정",
-   "tip": "비눗물을 머금은 미트로 겉을 살살 문지르세요",
-   "works": [
-    {
+     ],
      "id": "outside",
      "name": "외관",
      "pin": [
-      -0.22,
-      0.17,
+      -0.217,
+      0.1871,
       0.0
      ],
      "view": {
       "yaw": -0.75,
       "pitch": 0.42,
-      "distM": 0.36,
-      "at": [
-       0.0,
-       0.092,
-       0.0
-      ],
-      "turn": "walk",
-      "low": 0.03
-     },
-     "open": [],
-     "jobs": [
-      {
-       "tool": "mitt",
-       "parts": [
-        "shell",
-        "roof",
-        "glass",
-        "panes"
-       ]
-      }
-     ]
+      "distM": 0.36
+     }
     }
    ]
   },
   {
-   "name": "헹굼",
-   "tip": "고압수로 거품을 말끔히 씻어 내리세요",
+   "name": "거품 헹굼",
+   "tip": "불어난 찌든 때를 거품과 함께 씻어 내리세요",
    "works": [
     {
-     "id": "outside",
-     "name": "외관",
-     "pin": [
-      -0.22,
-      0.17,
-      0.0
-     ],
-     "view": {
-      "yaw": -0.75,
-      "pitch": 0.42,
-      "distM": 0.36,
-      "at": [
-       0.0,
-       0.092,
-       0.0
-      ],
-      "turn": "walk",
-      "low": 0.03
-     },
-     "open": [],
      "jobs": [
       {
        "tool": "wash",
@@ -836,35 +512,89 @@
         "panes"
        ]
       }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "물기 닦기",
-   "tip": "타월을 눕혀 물방울을 거두세요",
-   "works": [
-    {
+     ],
      "id": "outside",
      "name": "외관",
      "pin": [
-      -0.22,
-      0.17,
+      -0.217,
+      0.1871,
       0.0
      ],
      "view": {
       "yaw": -0.75,
       "pitch": 0.42,
-      "distM": 0.36,
-      "at": [
-       0.0,
-       0.092,
-       0.0
-      ],
-      "turn": "walk",
-      "low": 0.03
-     },
-     "open": [],
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "미트질",
+   "tip": "아직 뿌연 막이 남았어요. 거품 먹은 미트로 문지르세요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "mitt",
+       "parts": [
+        "shell",
+        "roof",
+        "glass",
+        "panes"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.217,
+      0.1871,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "마지막 헹굼",
+   "tip": "비눗물을 말끔히 헹구세요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "wash",
+       "parts": [
+        "shell",
+        "roof",
+        "glass",
+        "panes"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.217,
+      0.1871,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "물기 제거",
+   "tip": "타월을 눕혀 물방울을 거두세요",
+   "works": [
+    {
      "jobs": [
       {
        "tool": "towel",
@@ -875,35 +605,27 @@
         "panes"
        ]
       }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "광내기",
-   "tip": "컴파운드를 광택기로 돌려 잔흠집을 지우고, 타월로 거두면 거울이 돼요",
-   "works": [
-    {
+     ],
      "id": "outside",
      "name": "외관",
      "pin": [
-      -0.22,
-      0.17,
+      -0.217,
+      0.1871,
       0.0
      ],
      "view": {
       "yaw": -0.75,
       "pitch": 0.42,
-      "distM": 0.36,
-      "at": [
-       0.0,
-       0.092,
-       0.0
-      ],
-      "turn": "walk",
-      "low": 0.03
-     },
-     "open": [],
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "컴파운드",
+   "tip": "같은 자리에 거듭 돌리면 약이 녹아 없어지며 광이 올라요",
+   "works": [
+    {
      "jobs": [
       {
        "tool": "buff",
@@ -923,7 +645,78 @@
         "panes"
        ]
       }
-     ]
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.217,
+      0.1871,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "왁스칠",
+   "tip": "패드로 얇게 펴 바르면 거울처럼 깊은 광이 나요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "wax",
+       "parts": [
+        "shell",
+        "roof",
+        "glass",
+        "panes"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.217,
+      0.1871,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "타이어 광택",
+   "tip": "잿빛으로 바랜 타이어 옆면을 스펀지로 문지르세요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "tyre",
+       "parts": [
+        "shell"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.217,
+      0.1871,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
     }
    ]
   }
@@ -937,33 +730,33 @@
  "stories": [
   {
    "at": [
-    -0.27,
-    0.165,
-    0.0
+    -0.267,
+    0.1652,
+    0.03
    ],
    "text": "천으로 된 뚜껑을 젖히고 달리는 2인승 스포츠카를 로드스터라고 부른다. 긴 보닛과 뒤로 물러앉은 운전석이 1960년대 유럽 로드스터의 얼굴이다."
   },
   {
    "at": [
     -0.247,
-    0.065,
-    0.172
+    0.066,
+    0.148
    ],
    "text": "살이 촘촘한 와이어 휠은 자전거 바퀴와 원리가 같다. 가는 쇠살이 서로 당기는 힘으로 차 무게를 버티고, 틈으로 드나드는 바람이 브레이크를 식힌다."
   },
   {
    "at": [
-    0.13,
-    0.165,
-    0.06
+    -0.0185,
+    0.1002,
+    0.1674
    ],
-   "text": "시트에 밴 때는 문지를수록 깊이 스민다. 세정제로 불려 솔로 띄운 뒤 물과 함께 빨아들이면 겉감이 덜 상한다."
+   "text": "흙이 묻은 채 문지르면 흙 알갱이가 칠을 긁는다. 그래서 세차는 물로 흙을 먼저 떨어내는 일부터 시작한다."
   },
   {
    "at": [
-    0.3,
-    0.165,
-    0.09
+    0.3583,
+    0.1545,
+    0.04
    ],
    "text": "광내기는 칠을 덧바르는 일이 아니다. 고운 연마제로 잔흠집의 모서리를 깎아 내면 빛이 고르게 되비쳐 깊은 색이 돌아온다."
   }

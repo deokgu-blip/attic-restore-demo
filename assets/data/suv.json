@@ -1,0 +1,511 @@
+{
+ "id": "suv",
+ "name": "고급 SUV",
+ "origin": "영국, 2020년대",
+ "base": "shell",
+ "hoverM": 0,
+ "sky": "night",
+ "parts": [
+  {
+   "id": "shell",
+   "name": "차체",
+   "look": "cardirt",
+   "stages": [
+    {
+     "tool": "wash",
+     "to": "cargrime"
+    },
+    {
+     "tool": "foam",
+     "to": "carfoam"
+    },
+    {
+     "tool": "wash",
+     "to": "carfilm"
+    },
+    {
+     "tool": "mitt",
+     "to": "carsuds"
+    },
+    {
+     "tool": "wash",
+     "to": "carwet"
+    },
+    {
+     "tool": "towel",
+     "to": "cardull"
+    },
+    {
+     "tool": "buff",
+     "to": "carhaze"
+    },
+    {
+     "tool": "towel",
+     "to": "cargloss"
+    },
+    {
+     "tool": "wax",
+     "to": "carshine"
+    },
+    {
+     "tool": "tyre",
+     "to": "cartyre"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0,
+    0,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "old": "#6b5a40"
+  },
+  {
+   "id": "glass",
+   "name": "유리",
+   "look": "cardirt",
+   "stages": [
+    {
+     "tool": "wash",
+     "to": "cargrime"
+    },
+    {
+     "tool": "foam",
+     "to": "carfoam"
+    },
+    {
+     "tool": "wash",
+     "to": "carfilm"
+    },
+    {
+     "tool": "mitt",
+     "to": "carsuds"
+    },
+    {
+     "tool": "wash",
+     "to": "carwet"
+    },
+    {
+     "tool": "towel",
+     "to": "cardull"
+    },
+    {
+     "tool": "buff",
+     "to": "carhaze"
+    },
+    {
+     "tool": "towel",
+     "to": "cargloss"
+    },
+    {
+     "tool": "wax",
+     "to": "carshine"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0,
+    0,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "old": "#6b5a40"
+  },
+  {
+   "id": "cabin",
+   "name": "차 안",
+   "look": "cabclean",
+   "stages": [],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0,
+    0,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "old": "#6b5a40"
+  }
+ ],
+ "fasteners": [],
+ "car": {
+  "x": [
+   -0.5023,
+   0.4961
+  ],
+  "half": 0.197,
+  "high": 0.3735,
+  "wheels": {
+   "x": [
+    -0.308,
+    0.292
+   ],
+   "y": 0.082,
+   "r": 0.082,
+   "arch": 0.09,
+   "face": 0.192
+  },
+  "trim": "#aaaaaa"
+ },
+ "steps": [
+  {
+   "name": "낙엽 치우기",
+   "tip": "지붕과 보닛, 틈새에 낀 낙엽까지 쓸어 담으세요",
+   "works": [
+    {
+     "jobs": [],
+     "pick": {
+      "of": "out",
+      "n": 260
+     },
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.278,
+      0.246,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "애벌 고압수",
+   "tip": "고압수로 흙먼지를 떨어내세요. 위에서 아래로 쏘면 잘 씻겨요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "wash",
+       "parts": [
+        "shell",
+        "glass"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.278,
+      0.246,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "스노우폼",
+   "tip": "거품으로 차 전체를 덮어 찌든 때를 불리세요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "foam",
+       "parts": [
+        "shell",
+        "glass"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.278,
+      0.246,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "거품 헹굼",
+   "tip": "불어난 찌든 때를 거품과 함께 씻어 내리세요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "wash",
+       "parts": [
+        "shell",
+        "glass"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.278,
+      0.246,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "미트질",
+   "tip": "아직 뿌연 막이 남았어요. 거품 먹은 미트로 문지르세요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "mitt",
+       "parts": [
+        "shell",
+        "glass"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.278,
+      0.246,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "마지막 헹굼",
+   "tip": "비눗물을 말끔히 헹구세요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "wash",
+       "parts": [
+        "shell",
+        "glass"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.278,
+      0.246,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "물기 제거",
+   "tip": "타월을 눕혀 물방울을 거두세요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "towel",
+       "parts": [
+        "shell",
+        "glass"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.278,
+      0.246,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "컴파운드",
+   "tip": "같은 자리에 거듭 돌리면 약이 녹아 없어지며 광이 올라요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "buff",
+       "parts": [
+        "shell",
+        "glass"
+       ]
+      },
+      {
+       "tool": "towel",
+       "parts": [
+        "shell",
+        "glass"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.278,
+      0.246,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "왁스칠",
+   "tip": "패드로 얇게 펴 바르면 거울처럼 깊은 광이 나요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "wax",
+       "parts": [
+        "shell",
+        "glass"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.278,
+      0.246,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  },
+  {
+   "name": "타이어 광택",
+   "tip": "잿빛으로 바랜 타이어 옆면을 스펀지로 문지르세요",
+   "works": [
+    {
+     "jobs": [
+      {
+       "tool": "tyre",
+       "parts": [
+        "shell"
+       ]
+      }
+     ],
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.278,
+      0.246,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36
+     }
+    }
+   ]
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 47",
+   "rgb": "#194438"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    -0.328,
+    0.232,
+    0.03
+   ],
+   "text": "바닥이 높고 네 바퀴가 모두 도는 차는 본디 농장과 산길에서 일하던 차였다. 그 큰 몸집에 고급 세단의 가죽과 칠을 입힌 것이 지금의 고급 SUV다."
+  },
+  {
+   "at": [
+    -0.008,
+    0.1569,
+    0.1999
+   ],
+   "text": "짙은 색일수록 잔흠집이 잘 보인다. 등 밑에서 거미줄처럼 드러나는 둥근 흠집은 거의 다 잘못된 세차에서 생긴다."
+  },
+  {
+   "at": [
+    -0.308,
+    0.082,
+    0.198
+   ],
+   "text": "바퀴가 큰 차일수록 휠에 쇳가루가 많이 앉는다. 브레이크가 닳으며 나온 가루라 제때 씻지 않으면 칠에 박힌다."
+  },
+  {
+   "at": [
+    0.3961,
+    0.362,
+    0.04
+   ],
+   "text": "물방울이 동그랗게 맺혀 굴러떨어지면 왁스가 살아 있다는 뜻이다. 물이 넓게 퍼져 앉으면 다시 바를 때가 된 것이다."
+  }
+ ]
+}
