@@ -12,7 +12,7 @@
    "look": "cardirt",
    "stages": [
     {
-     "tool": "air",
+     "tool": "wash",
      "to": "cargrime"
     },
     {
@@ -20,11 +20,75 @@
      "to": "carfoam"
     },
     {
+     "tool": "mitt",
+     "to": "carsuds"
+    },
+    {
      "tool": "wash",
+     "to": "carwet"
+    },
+    {
+     "tool": "towel",
      "to": "cardull"
     },
     {
-     "tool": "polish",
+     "tool": "buff",
+     "to": "carhaze"
+    },
+    {
+     "tool": "towel",
+     "to": "carshine"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0,
+    0,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "old": "#6b5a40"
+  },
+  {
+   "id": "roof",
+   "name": "뚜껑",
+   "look": "cardirt",
+   "stages": [
+    {
+     "tool": "wash",
+     "to": "cargrime"
+    },
+    {
+     "tool": "foam",
+     "to": "carfoam"
+    },
+    {
+     "tool": "mitt",
+     "to": "carsuds"
+    },
+    {
+     "tool": "wash",
+     "to": "carwet"
+    },
+    {
+     "tool": "towel",
+     "to": "cardull"
+    },
+    {
+     "tool": "buff",
+     "to": "carhaze"
+    },
+    {
+     "tool": "towel",
      "to": "carshine"
     }
    ],
@@ -48,11 +112,11 @@
   },
   {
    "id": "glass",
-   "name": "유리",
+   "name": "앞유리",
    "look": "cardirt",
    "stages": [
     {
-     "tool": "air",
+     "tool": "wash",
      "to": "cargrime"
     },
     {
@@ -60,11 +124,75 @@
      "to": "carfoam"
     },
     {
+     "tool": "mitt",
+     "to": "carsuds"
+    },
+    {
      "tool": "wash",
+     "to": "carwet"
+    },
+    {
+     "tool": "towel",
      "to": "cardull"
     },
     {
-     "tool": "polish",
+     "tool": "buff",
+     "to": "carhaze"
+    },
+    {
+     "tool": "towel",
+     "to": "carshine"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0,
+    0,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "old": "#6b5a40"
+  },
+  {
+   "id": "panes",
+   "name": "옆 창과 뒤 창",
+   "look": "cardirt",
+   "stages": [
+    {
+     "tool": "wash",
+     "to": "cargrime"
+    },
+    {
+     "tool": "foam",
+     "to": "carfoam"
+    },
+    {
+     "tool": "mitt",
+     "to": "carsuds"
+    },
+    {
+     "tool": "wash",
+     "to": "carwet"
+    },
+    {
+     "tool": "towel",
+     "to": "cardull"
+    },
+    {
+     "tool": "buff",
+     "to": "carhaze"
+    },
+    {
+     "tool": "towel",
      "to": "carshine"
     }
    ],
@@ -173,11 +301,19 @@
   {
    "id": "seatl",
    "name": "왼쪽 시트",
-   "look": "seatstain",
+   "look": "seatcrumbs",
    "stages": [
     {
-     "tool": "foam",
+     "tool": "vac",
+     "to": "seatstain"
+    },
+    {
+     "tool": "spray",
      "to": "seatfoam"
+    },
+    {
+     "tool": "brush",
+     "to": "seatsuds"
     },
     {
      "tool": "extract",
@@ -205,11 +341,19 @@
   {
    "id": "seatr",
    "name": "오른쪽 시트",
-   "look": "seatstain",
+   "look": "seatcrumbs",
    "stages": [
     {
-     "tool": "foam",
+     "tool": "vac",
+     "to": "seatstain"
+    },
+    {
+     "tool": "spray",
      "to": "seatfoam"
+    },
+    {
+     "tool": "brush",
+     "to": "seatsuds"
     },
     {
      "tool": "extract",
@@ -240,8 +384,12 @@
    "look": "seatstain",
    "stages": [
     {
-     "tool": "foam",
+     "tool": "spray",
      "to": "seatfoam"
+    },
+    {
+     "tool": "brush",
+     "to": "seatsuds"
     },
     {
      "tool": "extract",
@@ -272,8 +420,12 @@
    "look": "seatstain",
    "stages": [
     {
-     "tool": "foam",
+     "tool": "spray",
      "to": "seatfoam"
+    },
+    {
+     "tool": "brush",
+     "to": "seatsuds"
     },
     {
      "tool": "extract",
@@ -302,83 +454,37 @@
  "fasteners": [],
  "steps": [
   {
-   "name": "쓰레기 줍기",
-   "tip": "문과 트렁크를 눌러 열고 쓰레기를 주우세요",
+   "name": "쓰레기 치우기",
+   "tip": "문과 트렁크를 열고 쓰레기와 낙엽을 쓸어 담으세요",
    "works": [
     {
-     "id": "leaf",
-     "name": "차 위의 낙엽",
+     "id": "cabin",
+     "name": "실내",
      "pin": [
-      -0.24,
-      0.165,
-      0
+      0.07,
+      0.246,
+      0.0
      ],
      "view": {
-      "yaw": -0.62,
-      "pitch": 0.62,
-      "distM": 0.76,
+      "yaw": 0.16,
+      "pitch": 0.86,
+      "distM": 0.29,
       "at": [
-       0.0,
-       0.09,
+       0.086,
+       0.094,
        0.0
-      ]
-     },
-     "open": [],
-     "pick": {
-      "of": "leaf",
-      "n": 18
-     }
-    },
-    {
-     "id": "left",
-     "name": "왼쪽 문",
-     "pin": [
-      0.03,
-      0.13,
-      0.172
-     ],
-     "view": {
-      "yaw": -0.12,
-      "pitch": 0.8,
-      "distM": 0.39,
-      "at": [
-       0.075,
-       0.095,
-       0.085
-      ]
+      ],
+      "turn": "spin",
+      "low": 0.5
      },
      "open": [
-      "doorl"
-     ],
-     "pick": {
-      "of": "left",
-      "n": 6
-     }
-    },
-    {
-     "id": "right",
-     "name": "오른쪽 문",
-     "pin": [
-      0.03,
-      0.13,
-      -0.172
-     ],
-     "view": {
-      "yaw": 3.26159,
-      "pitch": 0.8,
-      "distM": 0.39,
-      "at": [
-       0.075,
-       0.095,
-       -0.085
-      ]
-     },
-     "open": [
+      "doorl",
       "doorr"
      ],
+     "jobs": [],
      "pick": {
-      "of": "right",
-      "n": 6
+      "of": "cabin",
+      "n": 103
      }
     },
     {
@@ -386,965 +492,438 @@
      "name": "트렁크",
      "pin": [
       0.385,
-      0.15,
-      0
+      0.155,
+      0.0
      ],
      "view": {
-      "yaw": 1.45,
-      "pitch": 0.62,
-      "distM": 0.39,
+      "yaw": 1.42,
+      "pitch": 0.74,
+      "distM": 0.31,
       "at": [
-       0.325,
-       0.12,
+       0.322,
+       0.112,
        0.0
-      ]
+      ],
+      "turn": 0.85,
+      "low": 0.4
      },
      "open": [
       "boot"
      ],
+     "jobs": [],
      "pick": {
-      "of": "boot",
-      "n": 6
+      "of": "trunk",
+      "n": 56
+     }
+    },
+    {
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.22,
+      0.17,
+      0.0
+     ],
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36,
+      "at": [
+       0.0,
+       0.092,
+       0.0
+      ],
+      "turn": "walk",
+      "low": 0.03
+     },
+     "open": [],
+     "jobs": [],
+     "pick": {
+      "of": "out",
+      "n": 196
      }
     }
    ]
   },
   {
-   "name": "먼지와 부스러기 청소",
-   "tip": "계기판은 바람으로 불고 바닥은 청소기로 빨아들이세요",
+   "name": "먼지 불고 청소기 돌리기",
+   "tip": "틈새 먼지는 바람으로 불고, 부스러기는 청소기로 빨아들이세요",
    "works": [
     {
-     "id": "dash",
-     "name": "계기판",
+     "id": "cabin",
+     "name": "실내",
      "pin": [
-      -0.01,
-      0.17,
+      0.07,
+      0.246,
       0.0
      ],
      "view": {
-      "yaw": 1.45,
-      "pitch": 0.6,
-      "distM": 0.33,
+      "yaw": 0.16,
+      "pitch": 0.86,
+      "distM": 0.29,
       "at": [
-       0.015,
-       0.13,
+       0.086,
+       0.094,
        0.0
-      ]
+      ],
+      "turn": "spin",
+      "low": 0.5
      },
      "open": [
       "doorl",
       "doorr"
      ],
-     "tools": [
-      "air"
-     ],
-     "parts": [
-      "dash"
+     "jobs": [
+      {
+       "tool": "air",
+       "parts": [
+        "dash"
+       ]
+      },
+      {
+       "tool": "vac",
+       "parts": [
+        "seatl",
+        "seatr",
+        "floor"
+       ]
+      }
      ]
     },
     {
-     "id": "floorl",
-     "name": "왼쪽 바닥",
-     "pin": [
-      0.03,
-      0.085,
-      0.1
-     ],
-     "view": {
-      "yaw": -0.05,
-      "pitch": 0.86,
-      "distM": 0.33,
-      "at": [
-       0.045,
-       0.08,
-       0.08
-      ]
-     },
-     "open": [
-      "doorl"
-     ],
-     "tools": [
-      "vac"
-     ],
-     "parts": [
-      "floor"
-     ],
-     "zone": 0
-    },
-    {
-     "id": "floorr",
-     "name": "오른쪽 바닥",
-     "pin": [
-      0.03,
-      0.085,
-      -0.1
-     ],
-     "view": {
-      "yaw": 3.1915899999999997,
-      "pitch": 0.86,
-      "distM": 0.33,
-      "at": [
-       0.045,
-       0.08,
-       -0.08
-      ]
-     },
-     "open": [
-      "doorr"
-     ],
-     "tools": [
-      "vac"
-     ],
-     "parts": [
-      "floor"
-     ],
-     "zone": 1
-    },
-    {
-     "id": "trunk",
+     "id": "boot",
      "name": "트렁크",
      "pin": [
-      0.33,
-      0.135,
-      0
+      0.385,
+      0.155,
+      0.0
      ],
      "view": {
-      "yaw": 1.45,
-      "pitch": 0.62,
-      "distM": 0.39,
+      "yaw": 1.42,
+      "pitch": 0.74,
+      "distM": 0.31,
       "at": [
-       0.325,
-       0.12,
+       0.322,
+       0.112,
        0.0
-      ]
+      ],
+      "turn": 0.85,
+      "low": 0.4
      },
      "open": [
       "boot"
      ],
-     "tools": [
-      "vac"
-     ],
-     "parts": [
-      "trunk"
+     "jobs": [
+      {
+       "tool": "vac",
+       "parts": [
+        "trunk"
+       ]
+      }
      ]
     }
    ]
   },
   {
    "name": "실내 세차",
-   "tip": "거품을 뿌려 때를 불리고, 물청소기로 빨아들이세요",
+   "tip": "세정제를 뿌리고 솔로 문지른 뒤 물청소기로 빨아들이세요",
    "works": [
     {
-     "id": "seatl",
-     "name": "왼쪽 시트",
+     "id": "cabin",
+     "name": "실내",
      "pin": [
-      0.12,
-      0.125,
-      0.074
+      0.07,
+      0.246,
+      0.0
      ],
      "view": {
-      "yaw": -0.34,
-      "pitch": 0.74,
-      "distM": 0.3,
+      "yaw": 0.16,
+      "pitch": 0.86,
+      "distM": 0.29,
       "at": [
-       0.118,
-       0.108,
-       0.08
-      ]
+       0.086,
+       0.094,
+       0.0
+      ],
+      "turn": "spin",
+      "low": 0.5
      },
      "open": [
-      "doorl"
-     ],
-     "tools": [
-      "foam",
-      "extract"
-     ],
-     "parts": [
-      "seatl"
-     ]
-    },
-    {
-     "id": "seatr",
-     "name": "오른쪽 시트",
-     "pin": [
-      0.12,
-      0.125,
-      -0.074
-     ],
-     "view": {
-      "yaw": 3.4815899999999997,
-      "pitch": 0.74,
-      "distM": 0.3,
-      "at": [
-       0.118,
-       0.108,
-       -0.08
-      ]
-     },
-     "open": [
+      "doorl",
       "doorr"
      ],
-     "tools": [
-      "foam",
-      "extract"
-     ],
-     "parts": [
-      "seatr"
-     ]
-    },
-    {
-     "id": "cardl",
-     "name": "왼쪽 문 안쪽",
-     "pin": [
-      0.054,
-      0.135,
-      0.217
-     ],
-     "view": {
-      "yaw": 2.03,
-      "pitch": 0.4,
-      "distM": 0.26,
-      "at": [
-       0.054,
-       0.12,
-       0.215
-      ]
-     },
-     "open": [
-      "doorl"
-     ],
-     "tools": [
-      "foam",
-      "extract"
-     ],
-     "parts": [
-      "cardl"
-     ]
-    },
-    {
-     "id": "cardr",
-     "name": "오른쪽 문 안쪽",
-     "pin": [
-      0.054,
-      0.135,
-      -0.217
-     ],
-     "view": {
-      "yaw": 1.11159,
-      "pitch": 0.4,
-      "distM": 0.26,
-      "at": [
-       0.054,
-       0.12,
-       -0.215
-      ]
-     },
-     "open": [
-      "doorr"
-     ],
-     "tools": [
-      "foam",
-      "extract"
-     ],
-     "parts": [
-      "cardr"
+     "jobs": [
+      {
+       "tool": "spray",
+       "parts": [
+        "seatl",
+        "seatr",
+        "cardl",
+        "cardr"
+       ]
+      },
+      {
+       "tool": "brush",
+       "parts": [
+        "seatl",
+        "seatr",
+        "cardl",
+        "cardr"
+       ]
+      },
+      {
+       "tool": "extract",
+       "parts": [
+        "seatl",
+        "seatr",
+        "cardl",
+        "cardr"
+       ]
+      }
      ]
     }
    ]
   },
   {
-   "name": "바깥 먼지 불기",
-   "tip": "차 겉에 쌓인 흙먼지를 바람으로 불어내세요",
+   "name": "애벌 세척",
+   "tip": "고압수로 흙먼지를 먼저 떨어내세요. 위에서 아래로 쏘면 잘 씻겨요",
    "works": [
     {
-     "id": "front",
-     "name": "앞쪽",
+     "id": "outside",
+     "name": "외관",
      "pin": [
-      -0.33,
-      0.13,
-      0
+      -0.22,
+      0.17,
+      0.0
      ],
      "view": {
-      "yaw": -1.27,
-      "pitch": 0.5,
-      "distM": 0.5,
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36,
       "at": [
-       -0.235,
-       0.085,
+       0.0,
+       0.092,
        0.0
-      ]
+      ],
+      "turn": "walk",
+      "low": 0.03
      },
      "open": [],
-     "tools": [
-      "air"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 0
-    },
-    {
-     "id": "leftf",
-     "name": "왼쪽 앞",
-     "pin": [
-      -0.2,
-      0.125,
-      0.165
-     ],
-     "view": {
-      "yaw": -0.16,
-      "pitch": 0.26,
-      "distM": 0.44,
-      "at": [
-       -0.215,
-       0.085,
-       0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "air"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 1
-    },
-    {
-     "id": "leftr",
-     "name": "왼쪽 뒤",
-     "pin": [
-      0.13,
-      0.125,
-      0.172
-     ],
-     "view": {
-      "yaw": 0.12,
-      "pitch": 0.28,
-      "distM": 0.46,
-      "at": [
-       0.205,
-       0.088,
-       0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "air"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 2
-    },
-    {
-     "id": "rightf",
-     "name": "오른쪽 앞",
-     "pin": [
-      -0.2,
-      0.125,
-      -0.165
-     ],
-     "view": {
-      "yaw": 3.30159,
-      "pitch": 0.26,
-      "distM": 0.44,
-      "at": [
-       -0.215,
-       0.085,
-       -0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "air"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 3
-    },
-    {
-     "id": "rightr",
-     "name": "오른쪽 뒤",
-     "pin": [
-      0.13,
-      0.125,
-      -0.172
-     ],
-     "view": {
-      "yaw": 3.0215899999999998,
-      "pitch": 0.28,
-      "distM": 0.46,
-      "at": [
-       0.205,
-       0.088,
-       -0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "air"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 4
-    },
-    {
-     "id": "rear",
-     "name": "뒤쪽",
-     "pin": [
-      0.41,
-      0.14,
-      0
-     ],
-     "view": {
-      "yaw": 1.27,
-      "pitch": 0.5,
-      "distM": 0.46,
-      "at": [
-       0.33,
-       0.095,
-       0.0
-      ]
-     },
-     "open": [],
-     "tools": [
-      "air"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 5
+     "jobs": [
+      {
+       "tool": "wash",
+       "parts": [
+        "shell",
+        "roof",
+        "glass",
+        "panes"
+       ]
+      }
+     ]
     }
    ]
   },
   {
-   "name": "거품 세차",
-   "tip": "차 전체를 거품으로 덮으세요",
+   "name": "스노우폼",
+   "tip": "거품으로 차 전체를 덮어 찌든 때를 불리세요",
    "works": [
     {
-     "id": "front",
-     "name": "앞쪽",
+     "id": "outside",
+     "name": "외관",
      "pin": [
-      -0.33,
-      0.13,
-      0
+      -0.22,
+      0.17,
+      0.0
      ],
      "view": {
-      "yaw": -1.27,
-      "pitch": 0.5,
-      "distM": 0.5,
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36,
       "at": [
-       -0.235,
-       0.085,
+       0.0,
+       0.092,
        0.0
-      ]
+      ],
+      "turn": "walk",
+      "low": 0.03
      },
      "open": [],
-     "tools": [
-      "foam"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 0
-    },
-    {
-     "id": "leftf",
-     "name": "왼쪽 앞",
-     "pin": [
-      -0.2,
-      0.125,
-      0.165
-     ],
-     "view": {
-      "yaw": -0.16,
-      "pitch": 0.26,
-      "distM": 0.44,
-      "at": [
-       -0.215,
-       0.085,
-       0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "foam"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 1
-    },
-    {
-     "id": "leftr",
-     "name": "왼쪽 뒤",
-     "pin": [
-      0.13,
-      0.125,
-      0.172
-     ],
-     "view": {
-      "yaw": 0.12,
-      "pitch": 0.28,
-      "distM": 0.46,
-      "at": [
-       0.205,
-       0.088,
-       0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "foam"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 2
-    },
-    {
-     "id": "rightf",
-     "name": "오른쪽 앞",
-     "pin": [
-      -0.2,
-      0.125,
-      -0.165
-     ],
-     "view": {
-      "yaw": 3.30159,
-      "pitch": 0.26,
-      "distM": 0.44,
-      "at": [
-       -0.215,
-       0.085,
-       -0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "foam"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 3
-    },
-    {
-     "id": "rightr",
-     "name": "오른쪽 뒤",
-     "pin": [
-      0.13,
-      0.125,
-      -0.172
-     ],
-     "view": {
-      "yaw": 3.0215899999999998,
-      "pitch": 0.28,
-      "distM": 0.46,
-      "at": [
-       0.205,
-       0.088,
-       -0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "foam"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 4
-    },
-    {
-     "id": "rear",
-     "name": "뒤쪽",
-     "pin": [
-      0.41,
-      0.14,
-      0
-     ],
-     "view": {
-      "yaw": 1.27,
-      "pitch": 0.5,
-      "distM": 0.46,
-      "at": [
-       0.33,
-       0.095,
-       0.0
-      ]
-     },
-     "open": [],
-     "tools": [
-      "foam"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 5
+     "jobs": [
+      {
+       "tool": "foam",
+       "parts": [
+        "shell",
+        "roof",
+        "glass",
+        "panes"
+       ]
+      }
+     ]
     }
    ]
   },
   {
-   "name": "물 세차",
-   "tip": "고압수로 거품과 때를 씻어 내리세요",
+   "name": "미트 세정",
+   "tip": "비눗물을 머금은 미트로 겉을 살살 문지르세요",
    "works": [
     {
-     "id": "front",
-     "name": "앞쪽",
+     "id": "outside",
+     "name": "외관",
      "pin": [
-      -0.33,
-      0.13,
-      0
+      -0.22,
+      0.17,
+      0.0
      ],
      "view": {
-      "yaw": -1.27,
-      "pitch": 0.5,
-      "distM": 0.5,
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36,
       "at": [
-       -0.235,
-       0.085,
+       0.0,
+       0.092,
        0.0
-      ]
+      ],
+      "turn": "walk",
+      "low": 0.03
      },
      "open": [],
-     "tools": [
-      "wash"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 0
-    },
+     "jobs": [
+      {
+       "tool": "mitt",
+       "parts": [
+        "shell",
+        "roof",
+        "glass",
+        "panes"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "헹굼",
+   "tip": "고압수로 거품을 말끔히 씻어 내리세요",
+   "works": [
     {
-     "id": "leftf",
-     "name": "왼쪽 앞",
+     "id": "outside",
+     "name": "외관",
      "pin": [
-      -0.2,
-      0.125,
-      0.165
+      -0.22,
+      0.17,
+      0.0
      ],
      "view": {
-      "yaw": -0.16,
-      "pitch": 0.26,
-      "distM": 0.44,
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36,
       "at": [
-       -0.215,
-       0.085,
-       0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "wash"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 1
-    },
-    {
-     "id": "leftr",
-     "name": "왼쪽 뒤",
-     "pin": [
-      0.13,
-      0.125,
-      0.172
-     ],
-     "view": {
-      "yaw": 0.12,
-      "pitch": 0.28,
-      "distM": 0.46,
-      "at": [
-       0.205,
-       0.088,
-       0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "wash"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 2
-    },
-    {
-     "id": "rightf",
-     "name": "오른쪽 앞",
-     "pin": [
-      -0.2,
-      0.125,
-      -0.165
-     ],
-     "view": {
-      "yaw": 3.30159,
-      "pitch": 0.26,
-      "distM": 0.44,
-      "at": [
-       -0.215,
-       0.085,
-       -0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "wash"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 3
-    },
-    {
-     "id": "rightr",
-     "name": "오른쪽 뒤",
-     "pin": [
-      0.13,
-      0.125,
-      -0.172
-     ],
-     "view": {
-      "yaw": 3.0215899999999998,
-      "pitch": 0.28,
-      "distM": 0.46,
-      "at": [
-       0.205,
-       0.088,
-       -0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "wash"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 4
-    },
-    {
-     "id": "rear",
-     "name": "뒤쪽",
-     "pin": [
-      0.41,
-      0.14,
-      0
-     ],
-     "view": {
-      "yaw": 1.27,
-      "pitch": 0.5,
-      "distM": 0.46,
-      "at": [
-       0.33,
-       0.095,
+       0.0,
+       0.092,
        0.0
-      ]
+      ],
+      "turn": "walk",
+      "low": 0.03
      },
      "open": [],
-     "tools": [
-      "wash"
+     "jobs": [
+      {
+       "tool": "wash",
+       "parts": [
+        "shell",
+        "roof",
+        "glass",
+        "panes"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "물기 닦기",
+   "tip": "타월을 눕혀 물방울을 거두세요",
+   "works": [
+    {
+     "id": "outside",
+     "name": "외관",
+     "pin": [
+      -0.22,
+      0.17,
+      0.0
      ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 5
+     "view": {
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36,
+      "at": [
+       0.0,
+       0.092,
+       0.0
+      ],
+      "turn": "walk",
+      "low": 0.03
+     },
+     "open": [],
+     "jobs": [
+      {
+       "tool": "towel",
+       "parts": [
+        "shell",
+        "roof",
+        "glass",
+        "panes"
+       ]
+      }
+     ]
     }
    ]
   },
   {
    "name": "광내기",
-   "tip": "칠이 거울처럼 비칠 때까지 문지르세요",
+   "tip": "컴파운드를 광택기로 돌려 잔흠집을 지우고, 타월로 거두면 거울이 돼요",
    "works": [
     {
-     "id": "front",
-     "name": "앞쪽",
+     "id": "outside",
+     "name": "외관",
      "pin": [
-      -0.33,
-      0.13,
-      0
+      -0.22,
+      0.17,
+      0.0
      ],
      "view": {
-      "yaw": -1.27,
-      "pitch": 0.5,
-      "distM": 0.5,
+      "yaw": -0.75,
+      "pitch": 0.42,
+      "distM": 0.36,
       "at": [
-       -0.235,
-       0.085,
+       0.0,
+       0.092,
        0.0
-      ]
+      ],
+      "turn": "walk",
+      "low": 0.03
      },
      "open": [],
-     "tools": [
-      "polish"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 0
-    },
-    {
-     "id": "leftf",
-     "name": "왼쪽 앞",
-     "pin": [
-      -0.2,
-      0.125,
-      0.165
-     ],
-     "view": {
-      "yaw": -0.16,
-      "pitch": 0.26,
-      "distM": 0.44,
-      "at": [
-       -0.215,
-       0.085,
-       0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "polish"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 1
-    },
-    {
-     "id": "leftr",
-     "name": "왼쪽 뒤",
-     "pin": [
-      0.13,
-      0.125,
-      0.172
-     ],
-     "view": {
-      "yaw": 0.12,
-      "pitch": 0.28,
-      "distM": 0.46,
-      "at": [
-       0.205,
-       0.088,
-       0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "polish"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 2
-    },
-    {
-     "id": "rightf",
-     "name": "오른쪽 앞",
-     "pin": [
-      -0.2,
-      0.125,
-      -0.165
-     ],
-     "view": {
-      "yaw": 3.30159,
-      "pitch": 0.26,
-      "distM": 0.44,
-      "at": [
-       -0.215,
-       0.085,
-       -0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "polish"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 3
-    },
-    {
-     "id": "rightr",
-     "name": "오른쪽 뒤",
-     "pin": [
-      0.13,
-      0.125,
-      -0.172
-     ],
-     "view": {
-      "yaw": 3.0215899999999998,
-      "pitch": 0.28,
-      "distM": 0.46,
-      "at": [
-       0.205,
-       0.088,
-       -0.1
-      ]
-     },
-     "open": [],
-     "tools": [
-      "polish"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 4
-    },
-    {
-     "id": "rear",
-     "name": "뒤쪽",
-     "pin": [
-      0.41,
-      0.14,
-      0
-     ],
-     "view": {
-      "yaw": 1.27,
-      "pitch": 0.5,
-      "distM": 0.46,
-      "at": [
-       0.33,
-       0.095,
-       0.0
-      ]
-     },
-     "open": [],
-     "tools": [
-      "polish"
-     ],
-     "parts": [
-      "shell",
-      "glass"
-     ],
-     "zone": 5
+     "jobs": [
+      {
+       "tool": "buff",
+       "parts": [
+        "shell",
+        "roof",
+        "glass",
+        "panes"
+       ]
+      },
+      {
+       "tool": "towel",
+       "parts": [
+        "shell",
+        "roof",
+        "glass",
+        "panes"
+       ]
+      }
+     ]
     }
    ]
   }
@@ -1362,7 +941,7 @@
     0.165,
     0.0
    ],
-   "text": "지붕 없는 2인승 스포츠카를 로드스터라고 부른다. 긴 보닛과 뒤로 물러앉은 운전석이 1960년대 유럽 로드스터의 얼굴이다."
+   "text": "천으로 된 뚜껑을 젖히고 달리는 2인승 스포츠카를 로드스터라고 부른다. 긴 보닛과 뒤로 물러앉은 운전석이 1960년대 유럽 로드스터의 얼굴이다."
   },
   {
    "at": [
@@ -1378,7 +957,7 @@
     0.165,
     0.06
    ],
-   "text": "시트에 밴 때는 문지를수록 깊이 스민다. 거품으로 불려 띄운 뒤 물과 함께 빨아들이면 겉감이 덜 상한다."
+   "text": "시트에 밴 때는 문지를수록 깊이 스민다. 세정제로 불려 솔로 띄운 뒤 물과 함께 빨아들이면 겉감이 덜 상한다."
   },
   {
    "at": [
