@@ -153,10 +153,26 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-extract",
+   "path": "audio/extract.m4a",
+   "bytes": 55957,
+   "sha256": "1547b91bb6c4f9d2cdd3b90a627fa1a7cba636a4e4bb6eeb39bd5057d39fe23c",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-finish",
    "path": "audio/finish.m4a",
    "bytes": 70418,
    "sha256": "551e4e6d541530e5e911b0655994a7ecfb685b82d048b149c83b95cdc70b2d88",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-foam",
+   "path": "audio/foam.m4a",
+   "bytes": 56232,
+   "sha256": "5f6d0a06271858dc04c14e71303040cffe3ed1f5b3640ec23ece81634fb9aa7b",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -449,12 +465,68 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-vac",
+   "path": "audio/vac.m4a",
+   "bytes": 54831,
+   "sha256": "088e863062379b519787cccd6fc5a7317a36df35e6909986883bb10571464d33",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-varnish",
    "path": "audio/varnish.m4a",
    "bytes": 52510,
    "sha256": "e236a959a32031659f0f820de1d2aa2dd76f33721b8f906c87541e0201a071ad",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
+  },
+  {
+   "id": "audio-wash",
+   "path": "audio/wash.m4a",
+   "bytes": 54525,
+   "sha256": "744e72279c051c0cc8e76413907ed30a0bd3b0774726f362fc37c6894f6d1bb8",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "data-car-garage",
+   "path": "data/car-garage.json",
+   "bytes": 51,
+   "sha256": "56a709f20a01925c2f1edb768bf2875b6e41abba9508708809cf314b93265974",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-car-hinge",
+   "path": "data/car-hinge.json",
+   "bytes": 244,
+   "sha256": "cae409e3244de6d383f8720a0dc9b6f6d35ac10dc5571ecdcbbb578f0c5023dc",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-car-litter",
+   "path": "data/car-litter.json",
+   "bytes": 1296,
+   "sha256": "149263d9ae47a23f533def529bdb0031019d556d1431374b7db83d3a9de03de6",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-car-shapes",
+   "path": "data/car-shapes.json",
+   "bytes": 723,
+   "sha256": "dc08caddb3d77aa4ae0d89a1f0896374ec76cf1768f56ff4e867b6b0d7d7f5cc",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-car",
+   "path": "data/car.json",
+   "bytes": 19316,
+   "sha256": "126aec5407a6461a6cfb0301eba9ddd3af135c33af3973641d465741cd18aed1",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
   },
   {
    "id": "data-cleaver-shapes",
@@ -659,26 +731,58 @@
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 63564,
-   "sha256": "d0adb4fdc2cb5d8437226fc3098d6c4c325369df0fac32229c157c2d2a6ebf8c",
+   "bytes": 65832,
+   "sha256": "57a6b90105425712bfaff49082234673860a082cd5de64f45aec8fa3dd41b9c5",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 63616,
-   "sha256": "6318507c3239883e223f6f4b83846f8bff36bb1b33452aa8e0f37dbed31d002f",
+   "bytes": 65916,
+   "sha256": "b56f7bf5c32faa0b4c658bc6e4a70fbeb2c2ebbda522512845ecb8bf0f7ea3a7",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-900",
    "path": "fonts/pretendard-900.woff2",
-   "bytes": 63876,
-   "sha256": "b40d26b02f0edb63bb340641ec2eca09945d936a1652c6549063707125ab12a7",
+   "bytes": 66296,
+   "sha256": "ea0cb9fbc39bbbce0096f1b20b3bb2d378bf54236ba44f2e568c10f086bfad29",
    "source": "fonts",
    "generatedBy": "fonts"
+  },
+  {
+   "id": "models-car-garage",
+   "path": "models/car-garage.glb",
+   "bytes": 920196,
+   "sha256": "511ee8c482b00db9079faf1bc72b5791349647daac56d31032d657e7f48ac6ae",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-car-litter",
+   "path": "models/car-litter.glb",
+   "bytes": 998904,
+   "sha256": "7f8222e59fc50640f98286999e35f89d56c6adc3cc8f797ce0acdb6123328cf8",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-car-tools",
+   "path": "models/car-tools.glb",
+   "bytes": 316668,
+   "sha256": "c30b8f081f2d229478007950f2c9121bfe53cf3144f066c582fe2088a6708699",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-car",
+   "path": "models/car.glb",
+   "bytes": 1681724,
+   "sha256": "e34ec00017e6c53bd3e941ea371212df81e1961213e24e4a76c40582926043a3",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
   },
   {
    "id": "models-cleaver",
@@ -753,14 +857,6 @@
    "generatedBy": "pack-models"
   },
   {
-   "id": "models-person",
-   "path": "models/person.glb",
-   "bytes": 1411736,
-   "sha256": "87bc74e17c1cf09d299986edaff4f4b8fc0787fdefcc70503b6710e3927aafa8",
-   "source": "pipeline/blender/",
-   "generatedBy": "pack-models"
-  },
-  {
    "id": "models-phone",
    "path": "models/phone.glb",
    "bytes": 785360,
@@ -807,6 +903,134 @@
    "sha256": "ce5aa67c47016b9fb2c52cb63c3f887b1ba10fdb3b42d67a5f68318829b96fcd",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
+  },
+  {
+   "id": "textures-car-cardl",
+   "path": "textures/car-cardl.webp",
+   "bytes": 22676,
+   "sha256": "4b726692984f371f69143ad7145daa7275c848b6f5fd828c1f24add02d61116f",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-car-cardr",
+   "path": "textures/car-cardr.webp",
+   "bytes": 29760,
+   "sha256": "e41a96c9550029cb72a63717405f58a18e2c05b37b7bfd178fd274b05c18d09b",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-car-dash",
+   "path": "textures/car-dash.webp",
+   "bytes": 176138,
+   "sha256": "20d06b8ae968e0084e786577cb9fcb1c97c0e49515a224e760fd803b5f10f6b4",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-car-env",
+   "path": "textures/car-env.hdr",
+   "bytes": 1579312,
+   "sha256": "047acc36da25053af40551bfc34419bf8bdd4bfa46483f5e63f902cfa58b229b",
+   "source": "raw/",
+   "generatedBy": "pack_tex"
+  },
+  {
+   "id": "textures-car-floor",
+   "path": "textures/car-floor.webp",
+   "bytes": 103360,
+   "sha256": "f9b30cd8d0eea556e46ddba18e5eae3832c938f1471bb4876e8a71ae7b087b83",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-car-garage-floor",
+   "path": "textures/car-garage-floor.webp",
+   "bytes": 74696,
+   "sha256": "8f8c4616c21326a1ab8f3565090e5a6fa15d57f6c7a155f8c20fbbbc03d83bd8",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "id": "textures-car-garage-props",
+   "path": "textures/car-garage-props.webp",
+   "bytes": 390468,
+   "sha256": "84ed7da52727cb8afcdd5e8465177839a8c71d218acab240e25b8e78c69d1b72",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "id": "textures-car-garage-walls",
+   "path": "textures/car-garage-walls.webp",
+   "bytes": 45908,
+   "sha256": "f62dedc9de12dfc2cfa18f14519f5fde906f87fed384811197207f2d9ea7bcff",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-car-glass",
+   "path": "textures/car-glass.webp",
+   "bytes": 9130,
+   "sha256": "8cababdbd2a5750b3d46e0170e47ba130a2a8bb4aae1a1eee9c244a1f7a9fd76",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 256,
+   "height": 256
+  },
+  {
+   "id": "textures-car-seatl",
+   "path": "textures/car-seatl.webp",
+   "bytes": 73546,
+   "sha256": "a16b5d02c27953c52f9a110dc4e53cbd59522daf1d9bf548ec67f318fcc9595f",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 768,
+   "height": 768
+  },
+  {
+   "id": "textures-car-seatr",
+   "path": "textures/car-seatr.webp",
+   "bytes": 71658,
+   "sha256": "46bc8935c6c99f2873e276eeea40371197464615e5b399278ae755892196d9bd",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 768,
+   "height": 768
+  },
+  {
+   "id": "textures-car-shell",
+   "path": "textures/car-shell.webp",
+   "bytes": 547432,
+   "sha256": "07ba5e17c867ccdc0a36b9ecaf036a7960701795f85170abba515a6645ffdd83",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "id": "textures-car-trunk",
+   "path": "textures/car-trunk.webp",
+   "bytes": 37636,
+   "sha256": "5d34249e8cfd1ac70488c47a0cb2de611d6694325b5679720211338681c99a72",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
   },
   {
    "id": "textures-cleaver-bandb",
@@ -2117,6 +2341,26 @@
    "height": 1024
   },
   {
+   "id": "ui-car-new",
+   "path": "ui/car-new.webp",
+   "bytes": 7020,
+   "sha256": "30dce30ae0b17b4bb88a3c37de4fd3b4cd9782a4d52083d288cd09b60de4d1a8",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-car",
+   "path": "ui/car.webp",
+   "bytes": 6588,
+   "sha256": "dee73e71a3dafa9ff65dbd01c7fcd4ff28e501a5e81ce4e3530c15611e8058ac",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
+  },
+  {
    "id": "ui-cleaver-new",
    "path": "ui/cleaver-new.webp",
    "bytes": 8266,
@@ -2335,6 +2579,16 @@
    "generatedBy": "icons",
    "width": 224,
    "height": 224
+  },
+  {
+   "id": "ui-scene-car",
+   "path": "ui/scene-car.webp",
+   "bytes": 13406,
+   "sha256": "877589e18758b022d2c34a74a13bbc5c35c853da16ca4d1af865be835569e5fb",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
   },
   {
    "id": "ui-scene-cleaver",
