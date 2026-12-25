@@ -859,24 +859,24 @@
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 68944,
-   "sha256": "a2df6392993501d2649d25f283bcb1961a9480103f8ecf88c8140768332a748d",
+   "bytes": 69100,
+   "sha256": "146391757cdd608af2085b52e2741aa8a8b298cd2a33199340c4ebd24b546771",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 69312,
-   "sha256": "e84bd679e74a65b064028b66285c55f6ee184e6e63da9d39076c0c08b979c073",
+   "bytes": 69264,
+   "sha256": "f3a646d54af2abf2d5e8ad5a5451d53b5fd8dd09c51a830f5119fc89e79fc09f",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-900",
    "path": "fonts/pretendard-900.woff2",
-   "bytes": 69372,
-   "sha256": "25806ba5760d4a57e434ffe5f23fbd44de693bfa310ac74f753a03c3f17b09ea",
+   "bytes": 69724,
+   "sha256": "fc7b87d844e7d981b6cca0edad4fab6ac28f2bf8cd2e268fa9837dd21564dfb0",
    "source": "fonts",
    "generatedBy": "fonts"
   },
