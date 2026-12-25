@@ -3,7 +3,7 @@
  "name": "나무 커피 그라인더",
  "origin": "프랑스, 1900년대",
  "base": "base",
- "bath": true,
+ 
  "hoverM": 0.085,
  "parts": [
   {
@@ -114,10 +114,6 @@
    "look": "tarnish",
    "stages": [
     {
-     "tool": "blast",
-     "to": "brassraw"
-    },
-    {
      "tool": "polish",
      "to": "brass"
     }
@@ -217,8 +213,8 @@
      "to": "steel"
     },
     {
-     "tool": "polish",
-     "to": "chrome"
+     "tool": "torch",
+     "to": "blued"
     }
    ],
    "after": [
@@ -333,11 +329,11 @@
   },
   {
    "id": "top0",
-   "kind": "bolt",
+   "kind": "screw",
    "at": [
-    -0.063,
-    0.1238,
-    0.063
+    -0.055,
+    0.1248,
+    0.055
    ],
    "axis": [
     0,
@@ -351,11 +347,11 @@
   },
   {
    "id": "top1",
-   "kind": "bolt",
+   "kind": "screw",
    "at": [
-    0.063,
-    0.1238,
-    -0.063
+    0.055,
+    0.1248,
+    -0.055
    ],
    "axis": [
     0,
@@ -474,5 +470,66 @@
    "text": "자동차 회사로 알려진 푸조는 자동차보다 먼저, 1840년부터 커피 그라인더를 만들었다."
   }
  ],
- "sky": "dawn"
+ "sky": "dawn",
+ "toys": [
+  {
+   "kind": "spin",
+   "parts": [
+    "crank",
+    "grip"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "at": [
+    0,
+    0.18,
+    0
+   ],
+   "loose": 2.2,
+   "hum": "crunch",
+   "links": [
+    {
+     "kind": "spin",
+     "parts": [
+      "mill"
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0.1,
+      0
+     ],
+     "k": 1
+    }
+   ]
+  },
+  {
+   "kind": "slide",
+   "parts": [
+    "drawer",
+    "knob"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "min": 0,
+   "max": 0.062,
+   "loose": 9,
+   "sound": "place"
+  }
+ ]
 }

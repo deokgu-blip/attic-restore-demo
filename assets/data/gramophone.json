@@ -3,7 +3,7 @@
  "name": "나팔 축음기",
  "origin": "독일, 1910년대",
  "base": "box",
- "bath": true,
+ 
  "hoverM": 0.03,
  "parts": [
   {
@@ -242,11 +242,7 @@
    "look": "tarnish",
    "stages": [
     {
-     "tool": "blast",
-     "to": "brassraw"
-    },
-    {
-     "tool": "polish",
+     "tool": "laser",
      "to": "brass"
     }
    ],
@@ -310,11 +306,7 @@
    "look": "rust",
    "stages": [
     {
-     "tool": "blast",
-     "to": "steel"
-    },
-    {
-     "tool": "polish",
+     "tool": "laser",
      "to": "chrome"
     }
    ],
@@ -552,5 +544,47 @@
    "text": "크랭크로 태엽을 감는다. 음반 한 면은 3분에서 4분이어서 곡을 바꿀 때마다 태엽도 다시 감았다."
   }
  ],
- "sky": "dusk"
+ "sky": "dusk",
+ "toys": [
+  {
+   "kind": "spin",
+   "parts": [
+    "crank",
+    "grip"
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "at": [
+    0,
+    0.042,
+    -0.01
+   ],
+   "loose": 4,
+   "every": 1.57,
+   "sound": "ratchet",
+   "winds": 1
+  },
+  {
+   "kind": "spin",
+   "parts": [
+    "platter",
+    "record"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "at": [
+    0,
+    0,
+    0.012
+   ],
+   "loose": 0.35,
+   "hum": "tune"
+  }
+ ]
 }

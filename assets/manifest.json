@@ -33,14 +33,6 @@
    "generatedBy": "audio"
   },
   {
-   "id": "audio-bath",
-   "path": "audio/bath.m4a",
-   "bytes": 39777,
-   "sha256": "a70ae8c50837a70f3eb9d963960c6bd1e341b4f039778145fc1a175769178512",
-   "source": "pipeline/audio.py",
-   "generatedBy": "audio"
-  },
-  {
    "id": "audio-blast",
    "path": "audio/blast.m4a",
    "bytes": 52481,
@@ -185,6 +177,14 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-lid",
+   "path": "audio/lid.m4a",
+   "bytes": 7682,
+   "sha256": "d5cb555e631a0c5176c96c40bff794c64cc5b1c73ef56bd254f899210640172a",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-lift",
    "path": "audio/lift.m4a",
    "bytes": 5991,
@@ -193,10 +193,10 @@
    "generatedBy": "audio"
   },
   {
-   "id": "audio-match",
-   "path": "audio/match.m4a",
-   "bytes": 11863,
-   "sha256": "24c96c34bfdf5b6c64a17f1f0e5cc9d2fc1365e3c3edfabae7af687334f5d827",
+   "id": "audio-match-light",
+   "path": "audio/match-light.m4a",
+   "bytes": 11292,
+   "sha256": "bf6ce937ec9e2863cf252c5dff83ebbcea461cc6efa8908f9191366e2e6c7f4e",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -313,6 +313,14 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-ring",
+   "path": "audio/ring.m4a",
+   "bytes": 32147,
+   "sha256": "a4118653ec3e9424e7afd63b201515af3893a38a012ebcdeb0a7a0f3e0d95fd1",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-seat",
    "path": "audio/seat.m4a",
    "bytes": 3832,
@@ -361,6 +369,22 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-tick",
+   "path": "audio/tick.m4a",
+   "bytes": 1786,
+   "sha256": "23da6e3312f604fb947bd3f72d5f76193fceeac2b8f0dc3b46b6a8fd5b0b24fc",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-ting",
+   "path": "audio/ting.m4a",
+   "bytes": 15467,
+   "sha256": "1f11eb18240613b6c3f56616244b6ee4e7c4cb7b85915ec467a9db8d6e8977d7",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-torch",
    "path": "audio/torch.m4a",
    "bytes": 55143,
@@ -381,6 +405,14 @@
    "path": "audio/trigger-on.m4a",
    "bytes": 1909,
    "sha256": "98ed0ac24107ec647b1a9f69b8f7d7febaface40a68b68f1f1719eb3b7ebcd81",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-tune",
+   "path": "audio/tune.m4a",
+   "bytes": 218688,
+   "sha256": "9e0e90f9fc03c408b00b2545561102f869a4642156fd4eb24055a787479efd4d",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -427,64 +459,64 @@
   {
    "id": "data-cleaver-shapes",
    "path": "data/cleaver-shapes.json",
-   "bytes": 625,
-   "sha256": "b134f36247f70c8344fe983d6d11ebe66de815dbff1f9cd1c61822ed0717de7b",
+   "bytes": 549,
+   "sha256": "6ca1fa460c888c9e28f49765a9edcfdf0d2dbeb3024423b55797bfda660092d2",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-cleaver",
    "path": "data/cleaver.json",
-   "bytes": 5551,
-   "sha256": "80bcc5bddafbaa6f0b9e0da9f9534291e480601aae8e5df9b42d6799b5bb90a4",
+   "bytes": 5894,
+   "sha256": "5930a278614e1467997d7364b8239b4ab91021092e9cff097b5b6e1ad5820136",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-clock-shapes",
    "path": "data/clock-shapes.json",
-   "bytes": 1045,
-   "sha256": "3dc34f6b9b801ae19f9e7313175f2badc52cf04559c5eb2d5ad68964b12e4095",
+   "bytes": 972,
+   "sha256": "e12cb11176851cf4bfd55596421b1ca87b576a16a070c2daf8dca56a239b525c",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-clock",
    "path": "data/clock.json",
-   "bytes": 7415,
-   "sha256": "aa94ce7bdde1f615dfacc3e2b2524b33bef31fd97f49f017b8cb0e54e5b50cfa",
+   "bytes": 7865,
+   "sha256": "3d493111f205db7dd852af7818484b862ac88936cb9383659dee650d7298b26a",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-compass-shapes",
    "path": "data/compass-shapes.json",
-   "bytes": 665,
-   "sha256": "9a18f6f27de5116f147c5a5cc565f084551c035e6380809f701d154bcc9216da",
+   "bytes": 514,
+   "sha256": "36f38a856e75170c2206713843ab497d13da6caff69c9824f70ba94e1166ad8f",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-compass",
    "path": "data/compass.json",
-   "bytes": 4194,
-   "sha256": "25fe22b984688d8ce396dffca1fd5700cf99fc91db97151fbed0f9ce49cde993",
+   "bytes": 4651,
+   "sha256": "d941754d3c7405667051546c741426c16f3e97c18e15c915329b17a98af8db59",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-elephant-shapes",
    "path": "data/elephant-shapes.json",
-   "bytes": 942,
-   "sha256": "c2110d61ad35c36d465d2fea9fa6a709b57acaeb33fc13d7b64fcbaad97b9b07",
+   "bytes": 793,
+   "sha256": "8cc499f4dc6494e014380c856558e9dd940981c53e128a7d528c28feaf14fa93",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-elephant",
    "path": "data/elephant.json",
-   "bytes": 6979,
-   "sha256": "0f38f942ad9a15188cf024c5763d9d6b060d016646d7d8265a7a435fa92aa61a",
+   "bytes": 7696,
+   "sha256": "09cf7aa6d1ffcfd708cf5bca43d60a7e0df6ad5f812cf19c3f11d9be7ebb1dd8",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
@@ -499,184 +531,240 @@
   {
    "id": "data-gramophone",
    "path": "data/gramophone.json",
-   "bytes": 6652,
-   "sha256": "da7c7e0aaeb70dc6d9357f47eb0d6b7c86b0b698fcaf7ea215ce40d5f8c59d48",
+   "bytes": 6957,
+   "sha256": "640fe98c7bea8ebeeb1050dfc97af6051ebca8fafc0ce1c641d70aab4e196fce",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-grinder-shapes",
    "path": "data/grinder-shapes.json",
-   "bytes": 788,
-   "sha256": "fd297f8ee547ea5a23ba570fc70664a045fecd574fa893c52cf16f486ab59a69",
+   "bytes": 639,
+   "sha256": "40b4e5f817e4ac283046eb48951f7470806fcb850734e8f4a0837c57ea73ce2f",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-grinder",
    "path": "data/grinder.json",
-   "bytes": 5659,
-   "sha256": "b5171671b13ccb63938350c1ce470bd42987b66838ca148ef9fde883c3cdd737",
+   "bytes": 6205,
+   "sha256": "3d0ebd75c942135f1c1c25c2b43277d87c767e6c89222be1a8c4856840482fa7",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-iron-shapes",
+   "path": "data/iron-shapes.json",
+   "bytes": 607,
+   "sha256": "d03b14149935829d35bb8510b74fb41abd17b1b8fb0d1ea14ffd23f5affe617f",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-iron",
+   "path": "data/iron.json",
+   "bytes": 5694,
+   "sha256": "8b98ac06ad4788bc1e316ade4dbeb7c0ab4bef81aab3520a9cb470ce914ba22e",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-kettle-shapes",
    "path": "data/kettle-shapes.json",
-   "bytes": 659,
-   "sha256": "b7ba61e2e69778460edc99936029fe49f0eacad0074eec9098dcc5c186a45d03",
+   "bytes": 586,
+   "sha256": "0515c6020b828f569d64b14777b980eab35486683bb387449e108a450be44428",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-kettle",
    "path": "data/kettle.json",
-   "bytes": 4783,
-   "sha256": "11b52158ec4fb31e228a9888dd0a197e7f164590e3b4681985a8857ea5028cbd",
+   "bytes": 5101,
+   "sha256": "bd00b24b4f79a3479eb6be3bbd63720cb04f20f2113217cd0fe5dcd23bd87d33",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-lantern-shapes",
    "path": "data/lantern-shapes.json",
-   "bytes": 735,
-   "sha256": "9a0a8f7399fb0bba0ba36540fe3fee8e333c0b59229fd3533ff48ca6e27c5585",
+   "bytes": 660,
+   "sha256": "32aff7e010c65f9d63f4a5e72aa115f5b2ec980c0deee700eae1b58146e8c878",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-lantern",
    "path": "data/lantern.json",
-   "bytes": 5639,
-   "sha256": "2bc6520dd76eb24452381118c69288497c943a3a8f5ea7b63994f73121f113dc",
+   "bytes": 5921,
+   "sha256": "8262dadf665be119ba016fbaf86da2a939c9c27e1daa04e3f21bdbb015787847",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-phone-shapes",
    "path": "data/phone-shapes.json",
-   "bytes": 932,
-   "sha256": "e5e83539cebe45a2e438d0049d7e6d7833ff1f9a583b8728453e357f540b1837",
+   "bytes": 865,
+   "sha256": "9e7edd1a807da1b4af0b5615826ff636b826188c2a7d7b2c75d267bb8e69ad19",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-phone",
    "path": "data/phone.json",
-   "bytes": 7208,
-   "sha256": "7af581c6f1b97a32c481327de81722880505a66a03747608e7c5c27db6ce52aa",
+   "bytes": 7893,
+   "sha256": "cca3e14c0ec7f279ccff418cc52da97a089e63cbef41756354c6924eea72bdaf",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
    "id": "data-room",
    "path": "data/room.json",
-   "bytes": 80,
-   "sha256": "a1e3380e3d1ca809c026f716d7219f05665ca269121c67cfb00432404f9279eb",
+   "bytes": 79,
+   "sha256": "e1bbebf3d5b91bf11e9f12fcf5012d14773f376ac375cb0d882547c13ec1c338",
    "source": "pipeline/items.py",
    "generatedBy": "items"
   },
   {
-   "id": "fonts-dohyeon",
-   "path": "fonts/dohyeon.woff2",
-   "bytes": 52848,
-   "sha256": "106ff5158b8f12a66ab9c4320008f2772275e4a2e0f21cf2ba6994522eed5b4e",
-   "source": "fonts",
-   "generatedBy": "fonts"
+   "id": "data-scale-shapes",
+   "path": "data/scale-shapes.json",
+   "bytes": 736,
+   "sha256": "f76a7d8ab97e5a45e06ba71d928030992afa35fb68552c83105791e6122e6cfd",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-scale",
+   "path": "data/scale.json",
+   "bytes": 6654,
+   "sha256": "a823e2317e9b225e4e13a111b6f27da200b58fd5514505cfd4316ca2e2f1e254",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-telescope-shapes",
+   "path": "data/telescope-shapes.json",
+   "bytes": 827,
+   "sha256": "77c506833ddaf33785dc5976024425727b622cef04ecf7ad3f0f2e1e70a904c1",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
+  },
+  {
+   "id": "data-telescope",
+   "path": "data/telescope.json",
+   "bytes": 6962,
+   "sha256": "68028b1347710348de3ed40acd9785375de7c06a5dff3757f3a32a8772ed092e",
+   "source": "pipeline/items.py",
+   "generatedBy": "items"
   },
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 58820,
-   "sha256": "968f2f41b48dcae24897bf7d6e248247f52c8f5520fa10fcbb266054e7717cf3",
+   "bytes": 63564,
+   "sha256": "d0adb4fdc2cb5d8437226fc3098d6c4c325369df0fac32229c157c2d2a6ebf8c",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 58964,
-   "sha256": "6ace201fafd759cfef808fc2e1d050db944441f29f622565b588ec9e4bb9e67c",
+   "bytes": 63616,
+   "sha256": "6318507c3239883e223f6f4b83846f8bff36bb1b33452aa8e0f37dbed31d002f",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
-   "id": "fonts-pretendard-800",
-   "path": "fonts/pretendard-800.woff2",
-   "bytes": 58916,
-   "sha256": "4ae0dd142ba80c0e3e0d1eb75cbdb39d499a2c25be92aaa5ddfc25c482313d30",
+   "id": "fonts-pretendard-900",
+   "path": "fonts/pretendard-900.woff2",
+   "bytes": 63876,
+   "sha256": "b40d26b02f0edb63bb340641ec2eca09945d936a1652c6549063707125ab12a7",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "models-cleaver",
    "path": "models/cleaver.glb",
-   "bytes": 179676,
-   "sha256": "0e7b6af1deb69c8dde260c97b354f9313eeeaad76d5ad614200796bc06987e33",
+   "bytes": 170504,
+   "sha256": "984171693cf35b6310d0768ac907d92752b80198cab7e47aee751ddbf934f747",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
   {
    "id": "models-clock",
    "path": "models/clock.glb",
-   "bytes": 447048,
-   "sha256": "27ab88490c3f2b72057dc1f044d808964f74799cb4db344a856e4ba25c1c6edf",
+   "bytes": 419012,
+   "sha256": "180b72fcb66d7dccb09f6ed3789966df168569e34b008d370c5bf1400205984e",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
   {
    "id": "models-compass",
    "path": "models/compass.glb",
-   "bytes": 248472,
-   "sha256": "5e84063bb15076dd2c7c16452f27b6c1dcb9829f22e0256d3d3834655f4a95c2",
+   "bytes": 211372,
+   "sha256": "5c52e860826a07e3249ce4f60990824d868b54d1556dfc55e964bf354432afa4",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
   {
    "id": "models-elephant",
    "path": "models/elephant.glb",
-   "bytes": 345888,
-   "sha256": "d4fb1051abf5461a9e06ecb64fef125e466c70eb65d0b225dafa91642d3e285a",
+   "bytes": 308616,
+   "sha256": "be5b7952d227a34603cf4378da3f0523efc010a4d2c080c5dbc6223cdf555b43",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
   {
    "id": "models-gramophone",
    "path": "models/gramophone.glb",
-   "bytes": 529364,
-   "sha256": "bd06c7c404044a54f70c443d9ad8d464c0d2cb20f355f979c8a84fbf0b24f61c",
+   "bytes": 528428,
+   "sha256": "328306a6da9a7aeaacdfbc003f86b536c6beed7dbc8f55bd88fd6485496ffe80",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
   {
    "id": "models-grinder",
    "path": "models/grinder.glb",
-   "bytes": 236000,
-   "sha256": "5b7b81932ecacdb2f6e5b8a7eb9a537aa1dfd55b3aa724ae7bbf571955741128",
+   "bytes": 198704,
+   "sha256": "a1884cc46c96edb293698af1d66482aeae8ab8f9e3b85174a9a802014cefadea",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-iron",
+   "path": "models/iron.glb",
+   "bytes": 313016,
+   "sha256": "1418f8d4e7b5984ba8839e092d2ebe70110a97176bc7c292ca0dfc4e765d9b83",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
   {
    "id": "models-kettle",
    "path": "models/kettle.glb",
-   "bytes": 298608,
-   "sha256": "20ce7c6978cf8c305d0046b53f4530cd15ea1f0298f4c32048f4e83d2b2b292c",
+   "bytes": 270840,
+   "sha256": "0429c8c12824e2c8fd35b08b30e721cc6da91bc32eab360be29e5eb947ce7b3f",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
   {
    "id": "models-lantern",
    "path": "models/lantern.glb",
-   "bytes": 393348,
-   "sha256": "1790a280a5f8451c1c82ce7db9773520137620738c3ee2c66a1f931f4ff82b11",
+   "bytes": 365544,
+   "sha256": "3d5e18750540435d539c103d33c01673895b73175566f725ab6183ed800e7f31",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-person",
+   "path": "models/person.glb",
+   "bytes": 1411736,
+   "sha256": "87bc74e17c1cf09d299986edaff4f4b8fc0787fdefcc70503b6710e3927aafa8",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
   {
    "id": "models-phone",
    "path": "models/phone.glb",
-   "bytes": 808724,
-   "sha256": "39394c0a1089688ba886fb8812e1e8a42fe64e129cae936556650a93101ad86a",
+   "bytes": 785360,
+   "sha256": "5f43d8402d3d228e02deccbd73c4978b81483532d4977fb09bb62a4fd1f89b0b",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
@@ -691,8 +779,24 @@
   {
    "id": "models-room",
    "path": "models/room.glb",
-   "bytes": 730728,
-   "sha256": "0b563be8f14583f63716c2867eadd6ed06dad3a26165dd132ae88b090ab5384b",
+   "bytes": 1414520,
+   "sha256": "24186b92de76f022e706ec2cdec21a9d57def030a53064cf8d3ef88e0cfee75b",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-scale",
+   "path": "models/scale.glb",
+   "bytes": 215324,
+   "sha256": "ecf77dee337811dcf71053a3ac6555cb14b3082b7c59c8e307593fb24b31e8f0",
+   "source": "pipeline/blender/",
+   "generatedBy": "pack-models"
+  },
+  {
+   "id": "models-telescope",
+   "path": "models/telescope.glb",
+   "bytes": 141212,
+   "sha256": "bad070afe484475d2b15500d351a36196e0d67cf729fa20d0666299b42a8cf12",
    "source": "pipeline/blender/",
    "generatedBy": "pack-models"
   },
@@ -1107,8 +1211,8 @@
   {
    "id": "textures-env",
    "path": "textures/env.hdr",
-   "bytes": 1623272,
-   "sha256": "3cc3422e6b08df218ef1d840e34a0950dad89b1ef308f069051f0f39df8b8f56",
+   "bytes": 1655881,
+   "sha256": "05d4f0dd26041e8d4adeeb927a7a47db206bba091b02579bc58dfaad91be759f",
    "source": "raw/",
    "generatedBy": "pack_tex"
   },
@@ -1313,6 +1417,86 @@
    "height": 512
   },
   {
+   "id": "textures-iron-body",
+   "path": "textures/iron-body.webp",
+   "bytes": 183516,
+   "sha256": "19726d155ad3bc87040c7d8925f353dab4016a5ee074b3ac7c7dbc36e4452600",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-iron-grate",
+   "path": "textures/iron-grate.webp",
+   "bytes": 38420,
+   "sha256": "fef302964c96927b45a40807b1f4718705467931075f5b3cb3694a6be6d9bd56",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-iron-grip",
+   "path": "textures/iron-grip.webp",
+   "bytes": 10438,
+   "sha256": "31a82bcaa5e30c3c749ea92d5e02ae0a8cc3a46ae878cce652113768b1899aac",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-iron-latch",
+   "path": "textures/iron-latch.webp",
+   "bytes": 37670,
+   "sha256": "516150b7ed6535222324e1a27a66db0b78ed63a4286fe57fe20934586214c27c",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-iron-lid",
+   "path": "textures/iron-lid.webp",
+   "bytes": 78458,
+   "sha256": "7488f69b59821ff896c9ec31bf943d4ba8c2602fb604bdc3da8ab3b7a9bcc8d0",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-iron-posts",
+   "path": "textures/iron-posts.webp",
+   "bytes": 28618,
+   "sha256": "cea5b7f429d3912013f1476212957cea92bf5e74cf5c23053ead49fabd5c2248",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-iron-shield",
+   "path": "textures/iron-shield.webp",
+   "bytes": 29128,
+   "sha256": "db376c25fac86a20d001533f8020fecdcab871667d3a0b2a23e4b144a10110ae",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-iron-sole",
+   "path": "textures/iron-sole.webp",
+   "bytes": 20786,
+   "sha256": "5da8a0ef05ba8f21033e9c3ecbb7cf9ee267be02b37eeee24ef2fb65eae147e4",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
    "id": "textures-kettle-body",
    "path": "textures/kettle-body.webp",
    "bytes": 97116,
@@ -1485,8 +1669,8 @@
   {
    "id": "textures-phone-bell",
    "path": "textures/phone-bell.webp",
-   "bytes": 27232,
-   "sha256": "5e1b80ad67a4399b5f58f5cf4d4365a1f6538d2e9c9a7fa6068c8740933581fa",
+   "bytes": 26890,
+   "sha256": "1de7aa903755434939eebaec9d4f5292b0872eba3d8310d3b54cf1c7af185b19",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1495,8 +1679,8 @@
   {
    "id": "textures-phone-cradle",
    "path": "textures/phone-cradle.webp",
-   "bytes": 90408,
-   "sha256": "1917b025719f99fd37764ce9e1f9a3c6de67ed999e86a02d3a7dba6e739819b4",
+   "bytes": 93096,
+   "sha256": "36bb2c21aab1b58059648d554c9e5dc13b9e4d787aef0f0aac96ef1d1b1acde3",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1505,8 +1689,8 @@
   {
    "id": "textures-phone-ear",
    "path": "textures/phone-ear.webp",
-   "bytes": 32582,
-   "sha256": "7ee0ff968eaa36f9ba0da2f5ea4be6d1f5cb879f8b742e3858af8206f25a797e",
+   "bytes": 32000,
+   "sha256": "3997417f978e2e8669efee57399db88418bc283080f3ffa1260b56b67197ddf3",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1515,8 +1699,8 @@
   {
    "id": "textures-phone-earpad",
    "path": "textures/phone-earpad.webp",
-   "bytes": 23512,
-   "sha256": "f4422145266aa6708fda16928d546098fd2bff91efe90778fb77bbbbb11d0ffb",
+   "bytes": 24476,
+   "sha256": "459e9fa89fecaa4bb13ae5fe1c2dabfaebbea0750f6aee067469ff5e4cc988a9",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1525,8 +1709,8 @@
   {
    "id": "textures-phone-face",
    "path": "textures/phone-face.webp",
-   "bytes": 13034,
-   "sha256": "5e4db46b739aecc4945d57a0ce9a41e273215cde31f8cd77893ca063de75f77f",
+   "bytes": 12934,
+   "sha256": "bfc3e4f85d09089ae678b9f46f7cac825115864427bc36b63eea43dda1d44fe2",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1535,8 +1719,8 @@
   {
    "id": "textures-phone-handle",
    "path": "textures/phone-handle.webp",
-   "bytes": 19908,
-   "sha256": "786b7291f56dfd308e6ebebb2ad6e5e927aae868bcb9e51ebb0e47e6493bf50e",
+   "bytes": 19770,
+   "sha256": "0fb4df55aeb1dd5fea0282d274e6c619667ae19130f9883440994c956d927b2b",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1545,8 +1729,8 @@
   {
    "id": "textures-phone-horn",
    "path": "textures/phone-horn.webp",
-   "bytes": 34206,
-   "sha256": "c6a80df23a325b53549a74877480e5a753c730da049814c2b76ca2780cb9e2bc",
+   "bytes": 35154,
+   "sha256": "e44fa14cd4da3563ce833541c02e258e0b60e75f41a1d66a9bcacc43f66160b4",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1555,8 +1739,8 @@
   {
    "id": "textures-phone-mouth",
    "path": "textures/phone-mouth.webp",
-   "bytes": 37440,
-   "sha256": "0bb5460d389ab5dd4a19b5f0e6c1594dba0586a2a273d553c6797fde024f43d0",
+   "bytes": 37732,
+   "sha256": "9f413b4c7423b6d02c804740ab1a3e139fbce51555e4cdb8f2c426ebc29cdd3f",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1565,8 +1749,8 @@
   {
    "id": "textures-phone-pan",
    "path": "textures/phone-pan.webp",
-   "bytes": 51144,
-   "sha256": "4c9e70895d85ee90c2363353a13d1c41751e53209bf94813885dcbab2110bab3",
+   "bytes": 49210,
+   "sha256": "e8f81f22af9373168394b61a3fc0db6972e253b15f99b1790238096e984869d0",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 1024,
@@ -1575,8 +1759,8 @@
   {
    "id": "textures-phone-shell",
    "path": "textures/phone-shell.webp",
-   "bytes": 90864,
-   "sha256": "8ad5d7ac0e72d623415121a861daa7863997141eef87de4875812a0c4d5adcca",
+   "bytes": 94814,
+   "sha256": "2451378c16757a06135cbd5c1d62f912a5caa0591673cebc277cc445eae1dd79",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 1024,
@@ -1585,8 +1769,8 @@
   {
    "id": "textures-phone-wheel",
    "path": "textures/phone-wheel.webp",
-   "bytes": 54866,
-   "sha256": "8ea31527cde03c60f3eb8854a19771889542e38d3cb13a250a584bc02b65c152",
+   "bytes": 66848,
+   "sha256": "eb4d2df03d1a35b413c7f3c63d6a914b87659861f656483f441fee8e2f6b9ac9",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 512,
@@ -1595,8 +1779,8 @@
   {
    "id": "textures-phone-works",
    "path": "textures/phone-works.webp",
-   "bytes": 244272,
-   "sha256": "d743d66e78d2f14372390c1843b69646a57220154472bbddfc6df27eb2dd2809",
+   "bytes": 242664,
+   "sha256": "1c6a97783050a72ac5ce80be5452372e23a0e52d684be533bb36315f8608b301",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 1024,
@@ -1635,8 +1819,8 @@
   {
    "id": "textures-room-bench",
    "path": "textures/room-bench.webp",
-   "bytes": 389860,
-   "sha256": "b56b056ac91c59c5582ec8bde66c243b16b58cfeaedffd89c524f3504d880fe4",
+   "bytes": 249596,
+   "sha256": "9dec64b67994666a8b5f8659cf18f4237308f33d4831f857952358f214581e99",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 2048,
@@ -1645,18 +1829,18 @@
   {
    "id": "textures-room-far",
    "path": "textures/room-far.webp",
-   "bytes": 136050,
-   "sha256": "322ba11ab61dfed4d6ca0c9323d3970fa78655cc543bf8be999297b5346475c0",
+   "bytes": 340950,
+   "sha256": "053b0b5e22324baa72ed5176495d02601c6749b21619c0635d9806b8bc29571f",
    "source": "raw/",
    "generatedBy": "pack_tex",
-   "width": 1024,
-   "height": 1024
+   "width": 2048,
+   "height": 2048
   },
   {
    "id": "textures-room-mat",
    "path": "textures/room-mat.webp",
-   "bytes": 240998,
-   "sha256": "ece433f7fe7f4f5d8424f6183762d9237088bc062b56a33a4c6ad46ab5117e6a",
+   "bytes": 227842,
+   "sha256": "5c4b17293b4af50d19ba093fef646481874206ce8c63bc14cb14bb96f68a154a",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 2048,
@@ -1665,8 +1849,8 @@
   {
    "id": "textures-room-props",
    "path": "textures/room-props.webp",
-   "bytes": 342232,
-   "sha256": "9851fa4e50d408e7db0525fdd0baf49be9614ed3ae433effe471ae9a5ed96ade",
+   "bytes": 307190,
+   "sha256": "1187696e6fd722b55c24c0b04c9d3e7b3c150826e887a13d741ab49997ed1fe9",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 2048,
@@ -1675,8 +1859,8 @@
   {
    "id": "textures-room-room",
    "path": "textures/room-room.webp",
-   "bytes": 307208,
-   "sha256": "136d8188fcc1b51f3e1d67047d0d48f4c93d616e00755191880d8ce769de12ef",
+   "bytes": 196314,
+   "sha256": "122a6e6d373a983838ca0117b69580671d44bc7214d5f1853475ce86860872d3",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 2048,
@@ -1693,10 +1877,220 @@
    "height": 1024
   },
   {
+   "id": "textures-scale-badge",
+   "path": "textures/scale-badge.webp",
+   "bytes": 24692,
+   "sha256": "73dd095dc194400565656c68e343246cea5b3f806b050a7c7f7216ccf8bca80f",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-scale-base",
+   "path": "textures/scale-base.webp",
+   "bytes": 60758,
+   "sha256": "ac08389bd7c88b7c7f926d29fec3a64bc4688450ad5fd96b63e3d64e23aa84d1",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-scale-beam",
+   "path": "textures/scale-beam.webp",
+   "bytes": 12338,
+   "sha256": "ea8e38def5a0d23b87801a411c71d2275e0f56d4b1e9f54758527fb8b31aa1ce",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-scale-block",
+   "path": "textures/scale-block.webp",
+   "bytes": 29098,
+   "sha256": "a948681de40cddd2f2534a515bb62df05e43ce2360056c4e8cf88d5226bd8e62",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-scale-cupl",
+   "path": "textures/scale-cupl.webp",
+   "bytes": 41150,
+   "sha256": "9d972272ece44b296b7b1b693763d9776d4ba94c2d790de216ee49c07b765014",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-scale-cupr",
+   "path": "textures/scale-cupr.webp",
+   "bytes": 41174,
+   "sha256": "99cc5931e5922ff073bb9add0b9129a15f698752090af4bc9e69f4d04b0cd442",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-scale-needle",
+   "path": "textures/scale-needle.webp",
+   "bytes": 28058,
+   "sha256": "62d6f977e3f4b51d7da8bb4805f8b81bc05883d9822ecd445ce846c5b3bd640d",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-scale-panl",
+   "path": "textures/scale-panl.webp",
+   "bytes": 23506,
+   "sha256": "235ff5c6eafa78ce0059894bf88e609ed634a0e3e9bf8d7f5a6fb50245f6d921",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-scale-panr",
+   "path": "textures/scale-panr.webp",
+   "bytes": 23270,
+   "sha256": "dcb7a96b2434c2244a78c5b50a9ffc64df5de6c0ddd72df4b20e70952784240d",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-scale-weights",
+   "path": "textures/scale-weights.webp",
+   "bytes": 26294,
+   "sha256": "ce3b1f8483b3f11baad3241b3b508b49f2abcd5cab49efb4ae8de56174320c1b",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
    "id": "textures-soil",
    "path": "textures/soil.webp",
    "bytes": 150286,
    "sha256": "cd3a828c7d4aef2f5c05660e237351af780901368f3182f5e7fd5f1f6e6bdb74",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-telescope-collar",
+   "path": "textures/telescope-collar.webp",
+   "bytes": 24152,
+   "sha256": "842f846c27b8d810640e59bb81a4e31d369eb31f695894af05e58774d6de844f",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-telescope-cradle",
+   "path": "textures/telescope-cradle.webp",
+   "bytes": 20686,
+   "sha256": "c7db59bc5b3adcdd37b039de0b704071228b9e86067d1737abf273bc1419c628",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-telescope-draw",
+   "path": "textures/telescope-draw.webp",
+   "bytes": 17550,
+   "sha256": "89d8e199f6775203b75e86caa0fc3ef7e3852a7092c5d532a22a10d71743a82f",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-telescope-eye",
+   "path": "textures/telescope-eye.webp",
+   "bytes": 25710,
+   "sha256": "9eea60c2a24986cc2d51844f1ed99d0265707443482326fa7e285618b6a4ff45",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-telescope-hood",
+   "path": "textures/telescope-hood.webp",
+   "bytes": 19570,
+   "sha256": "4992be3a0dab8050672cda0e119ab0616c81dd4f9ed227144fdf069d4500bd92",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-telescope-leg0",
+   "path": "textures/telescope-leg0.webp",
+   "bytes": 9566,
+   "sha256": "3e5df63722914c781c3c6e135bc7a938ae0c5c79b3315273ad805bb257f552ed",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-telescope-leg1",
+   "path": "textures/telescope-leg1.webp",
+   "bytes": 9844,
+   "sha256": "25b5e233107e081c962cb0794b87cc853df5d2c6d23f224f6860972c5bc6859b",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-telescope-leg2",
+   "path": "textures/telescope-leg2.webp",
+   "bytes": 10170,
+   "sha256": "fc3735e07e26429b14153a1dd1a1a43aacc8fd7fa491daf8e2902fad994f304b",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-telescope-lens",
+   "path": "textures/telescope-lens.webp",
+   "bytes": 10560,
+   "sha256": "7865d739cf5c56a84c59d7608ccad034ce4cb351db1b0b67a249d7ed90d42a4f",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-telescope-mount",
+   "path": "textures/telescope-mount.webp",
+   "bytes": 32074,
+   "sha256": "62e69cf79c66b8cc319f12c65edfb8509326a385be0ee5d0a8fb4df5f2541c1b",
+   "source": "raw/",
+   "generatedBy": "pack_tex",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-telescope-tube",
+   "path": "textures/telescope-tube.webp",
+   "bytes": 20484,
+   "sha256": "ab0627818938ec2321870022d41d38fe5f6aaf338bc0fe88118780e5ef87846b",
    "source": "raw/",
    "generatedBy": "pack_tex",
    "width": 1024,
@@ -1723,94 +2117,364 @@
    "height": 1024
   },
   {
+   "id": "ui-cleaver-new",
+   "path": "ui/cleaver-new.webp",
+   "bytes": 8266,
+   "sha256": "12dd5adbe1388c82bdca761d71e4381319cc4d0ff677ea782ff99025f963d760",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
+  },
+  {
    "id": "ui-cleaver",
    "path": "ui/cleaver.webp",
-   "bytes": 10508,
-   "sha256": "6dd6d20b1a4ea88495c3dda4ecfe0c3a3423abb225c3d645529fb931de01dce6",
-   "source": "pipeline/blender/",
+   "bytes": 9642,
+   "sha256": "4a8202248d59b08605bfe1d25267e5f438a90fe8f481948dfed2be86a7c2bf57",
+   "source": "tools/icons.mjs",
    "generatedBy": "icons",
-   "width": 320,
-   "height": 240
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-clock-new",
+   "path": "ui/clock-new.webp",
+   "bytes": 12504,
+   "sha256": "b8401750d7aa35c26384776b6b516319cf44929377210b67f2ed3a39c807585d",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
   },
   {
    "id": "ui-clock",
    "path": "ui/clock.webp",
-   "bytes": 11486,
-   "sha256": "27bb8a0ab67ffec9196a57c444e96f8402e01a8c1e38d78543521ff6bc3962a0",
-   "source": "pipeline/blender/",
+   "bytes": 12780,
+   "sha256": "6fb7793f10b13ba2b7f8ed21f37f1668e547aed04649028d45ccbeeb3da4fdf8",
+   "source": "tools/icons.mjs",
    "generatedBy": "icons",
-   "width": 320,
-   "height": 240
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-compass-new",
+   "path": "ui/compass-new.webp",
+   "bytes": 8522,
+   "sha256": "450622485b83490d62ca757f4682a564234e3187145b3c617e325d034c07d750",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
   },
   {
    "id": "ui-compass",
    "path": "ui/compass.webp",
-   "bytes": 11588,
-   "sha256": "af0fee58ef04f92b64c03ca77574aaf726fdb675451435c688f12a51ac7367fb",
-   "source": "pipeline/blender/",
+   "bytes": 8560,
+   "sha256": "b20de8bce7bdb9357d7e46de716ce2c8c11a71cf5c2847a23c66c54e1b02b006",
+   "source": "tools/icons.mjs",
    "generatedBy": "icons",
-   "width": 320,
-   "height": 240
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-elephant-new",
+   "path": "ui/elephant-new.webp",
+   "bytes": 9460,
+   "sha256": "cb96cfc513e09fac8cd2c7d74fa4ff14b33a55ac60498f04470ce01fd9971a0a",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
   },
   {
    "id": "ui-elephant",
    "path": "ui/elephant.webp",
-   "bytes": 13792,
-   "sha256": "a8765af63e09cfbba8cf8d5e923015d42b871c4c49138c1ba01020288f09728c",
-   "source": "pipeline/blender/",
+   "bytes": 9910,
+   "sha256": "62106d77b13955d31a888b9263d67da053e1ca61048d104685954a3fc86c3da1",
+   "source": "tools/icons.mjs",
    "generatedBy": "icons",
-   "width": 320,
-   "height": 240
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-gramophone-new",
+   "path": "ui/gramophone-new.webp",
+   "bytes": 9578,
+   "sha256": "febf331f02a76e8d6bdfb6558b3e82b6222ab9fe9cfd0ff30dbd7272b0390e7b",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
   },
   {
    "id": "ui-gramophone",
    "path": "ui/gramophone.webp",
-   "bytes": 13250,
-   "sha256": "5ba0d768de644c2df15e01c7a9182874843e9e1eaf3bd1f824dcf91825874394",
-   "source": "pipeline/blender/",
+   "bytes": 9978,
+   "sha256": "934aeebe6dba05c743386fe30e42c54468b209b545d84e81023cbfecfc0e3e31",
+   "source": "tools/icons.mjs",
    "generatedBy": "icons",
-   "width": 320,
-   "height": 240
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-grinder-new",
+   "path": "ui/grinder-new.webp",
+   "bytes": 9856,
+   "sha256": "f40d900e6e1c11546cd69db8ae8a19f67a511758fd01005f87a8a50a26b7fcba",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
   },
   {
    "id": "ui-grinder",
    "path": "ui/grinder.webp",
-   "bytes": 12464,
-   "sha256": "56322923ecfaa7256397ba10b08f832da9f326bce38b74f29edf99fa4ba63ef6",
-   "source": "pipeline/blender/",
+   "bytes": 9116,
+   "sha256": "53ccbe4539667eb5f4e47dea753ff00ceef81539d53bb55959f5da790a518e36",
+   "source": "tools/icons.mjs",
    "generatedBy": "icons",
-   "width": 320,
-   "height": 240
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-iron-new",
+   "path": "ui/iron-new.webp",
+   "bytes": 15412,
+   "sha256": "d67a66656b4809223b3b9c91b4984d34c3c0ba0413e42342581b6b127a7c1c55",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-iron",
+   "path": "ui/iron.webp",
+   "bytes": 17770,
+   "sha256": "19047737081e0d45e313e97ca8f1a27489625b1249b0e88a43087e56b1eda6a4",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-kettle-new",
+   "path": "ui/kettle-new.webp",
+   "bytes": 13030,
+   "sha256": "ae1ec2720203b5ba6de7bd768a2c28781c975a9e34a6654d7baa39bce8524eb0",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
   },
   {
    "id": "ui-kettle",
    "path": "ui/kettle.webp",
-   "bytes": 11738,
-   "sha256": "935aaf4269eca4e3cbc69badbfb7046038f6e56bb8f4993a1fbe8759d21e4858",
-   "source": "pipeline/blender/",
+   "bytes": 13080,
+   "sha256": "603aed9d253f4320fb06a14fed2a6a2a7ac60bfe6b73403d8f94219325afd025",
+   "source": "tools/icons.mjs",
    "generatedBy": "icons",
-   "width": 320,
-   "height": 240
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-lantern-new",
+   "path": "ui/lantern-new.webp",
+   "bytes": 12130,
+   "sha256": "993260a748d12ac3448030f393e0e4c02eb35fa7297c1edc37126dff78779933",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
   },
   {
    "id": "ui-lantern",
    "path": "ui/lantern.webp",
-   "bytes": 12196,
-   "sha256": "2060294704cf96ef41ac9020bb20920c15acf9c0968f9f89f6f2845d2807f78a",
-   "source": "pipeline/blender/",
+   "bytes": 12876,
+   "sha256": "2a6365ab124dac4ee2ee2ee161e06347e4514aa76c93586200b617c810eb1584",
+   "source": "tools/icons.mjs",
    "generatedBy": "icons",
-   "width": 320,
-   "height": 240
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-phone-new",
+   "path": "ui/phone-new.webp",
+   "bytes": 15168,
+   "sha256": "d83483378f7724c1d7ce5e63f7a8912e9057955b4f6a6e4db1b6e93ffdb69ab5",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
   },
   {
    "id": "ui-phone",
    "path": "ui/phone.webp",
-   "bytes": 14064,
-   "sha256": "c0547902172d5ea46a4e183a9d98cf14eadefa983c9a860897962f1f0072d94f",
-   "source": "pipeline/blender/",
+   "bytes": 17148,
+   "sha256": "e1830f305f1e8b1859812caa9fa8cf8bace6d6366a77ec91b24e578486dd1575",
+   "source": "tools/icons.mjs",
    "generatedBy": "icons",
-   "width": 320,
-   "height": 240
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-scale-new",
+   "path": "ui/scale-new.webp",
+   "bytes": 11896,
+   "sha256": "8400e56da65dd8b2855ac88d21b4672cfab5462fd9e25f65d28dcd56d9caeb8c",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-scale",
+   "path": "ui/scale.webp",
+   "bytes": 12206,
+   "sha256": "baef6bfd5f92da60f1a9f4ef97f2f26132780d33f0dea4297f55dabc9b830313",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-scene-cleaver",
+   "path": "ui/scene-cleaver.webp",
+   "bytes": 19374,
+   "sha256": "7526d368995e6856ddc5e567bacfe74862fb557c0aa3969f10acbb2423fd309f",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-clock",
+   "path": "ui/scene-clock.webp",
+   "bytes": 13334,
+   "sha256": "d5d5b2c5f47899cdeb4807129203a64bf6509a335c570d8d527e47eef041fb44",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-compass",
+   "path": "ui/scene-compass.webp",
+   "bytes": 20134,
+   "sha256": "fcb92b304ee76fbb48726243dabe8abce3d71ca655e1a0c6857815f8708a30e9",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-elephant",
+   "path": "ui/scene-elephant.webp",
+   "bytes": 13614,
+   "sha256": "4f0e9e856cdb031a92fbe999156c12c2edafc5771e985e0d45b676ecbd93139b",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-gramophone",
+   "path": "ui/scene-gramophone.webp",
+   "bytes": 17664,
+   "sha256": "692c849bf284e89dccc67ef8591f2e11c763f207632ec46015804300da18ecaf",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-grinder",
+   "path": "ui/scene-grinder.webp",
+   "bytes": 16608,
+   "sha256": "72f74d1b47984489f22554964c0eb434ecfbd2a9e132cc84554010bea3f66754",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-iron",
+   "path": "ui/scene-iron.webp",
+   "bytes": 14916,
+   "sha256": "732d4c2d36744a25b2ce65020a1b6fe02068ae01cae20d43be9faf6aa6a3bfc6",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-kettle",
+   "path": "ui/scene-kettle.webp",
+   "bytes": 16214,
+   "sha256": "3fb85ab8c109451d71f9ecb34d834e8737860f989bf54f3738ad966f1bb5e178",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-lantern",
+   "path": "ui/scene-lantern.webp",
+   "bytes": 9612,
+   "sha256": "c30466285f7db03b02f8a1cff668fd82141101380a1ebd1634b0c6191294ea15",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-phone",
+   "path": "ui/scene-phone.webp",
+   "bytes": 14120,
+   "sha256": "f81851c61f5b10ab1956061efa07f1889b1e5dbc190bd68201b01e9e9eb8d816",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-scale",
+   "path": "ui/scene-scale.webp",
+   "bytes": 15604,
+   "sha256": "a44f448be2282b5a4ef28214142d7b7b5c97096f722e7da9d84464e51b23c302",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-scene-telescope",
+   "path": "ui/scene-telescope.webp",
+   "bytes": 8114,
+   "sha256": "9118e7d228d5ffc0711074016e055221d7789bca374bcaf8f5607ed4bb4ea3ac",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 332,
+   "height": 276
+  },
+  {
+   "id": "ui-telescope-new",
+   "path": "ui/telescope-new.webp",
+   "bytes": 9992,
+   "sha256": "54b88aec35f85f38cc2b9144111b49d00bf5ae48bcff1803c742c66a00e1c1d1",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
+  },
+  {
+   "id": "ui-telescope",
+   "path": "ui/telescope.webp",
+   "bytes": 9592,
+   "sha256": "5e74c6a74fd0c301eeff05c1a262e1ebd059f8ce3b6691ee195083a363915984",
+   "source": "tools/icons.mjs",
+   "generatedBy": "icons",
+   "width": 224,
+   "height": 224
   }
  ]
 }

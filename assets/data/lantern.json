@@ -3,7 +3,7 @@
  "name": "등유 랜턴",
  "origin": "미국, 1910년대",
  "base": "tank",
- "bath": true,
+ 
  "hoverM": 0.055,
  "parts": [
   {
@@ -52,10 +52,6 @@
    "look": "tarnish",
    "stages": [
     {
-     "tool": "blast",
-     "to": "brassraw"
-    },
-    {
      "tool": "polish",
      "to": "brass"
     }
@@ -83,11 +79,7 @@
    "look": "tarnish",
    "stages": [
     {
-     "tool": "blast",
-     "to": "brassraw"
-    },
-    {
-     "tool": "polish",
+     "tool": "laser",
      "to": "brass"
     }
    ],
@@ -262,8 +254,8 @@
      "to": "steel"
     },
     {
-     "tool": "polish",
-     "to": "chrome"
+     "tool": "torch",
+     "to": "blued"
     }
    ],
    "after": [
@@ -461,6 +453,47 @@
     0.06
    ],
    "text": "등유는 1850년대부터 쓰였다. 비싼 고래기름을 대신하면서 밤에 책을 읽는 집이 늘었다."
+  }
+ ],
+ "toys": [
+  {
+   "kind": "lamp",
+   "parts": [
+    "burner",
+    "glass"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "at": [
+    0,
+    0.094,
+    0
+   ],
+   "sound": "match-light"
+  },
+  {
+   "kind": "spin",
+   "parts": [
+    "bail",
+    "grip"
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "at": [
+    0,
+    0.14,
+    0
+   ],
+   "min": -1.35,
+   "max": 1.35,
+   "loose": 3,
+   "sound": "click"
   }
  ]
 }

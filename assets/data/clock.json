@@ -3,7 +3,7 @@
  "name": "종 두 개짜리 자명종",
  "origin": "독일, 1920년대",
  "base": "body",
- "bath": true,
+ 
  "hoverM": 0.075,
  "parts": [
   {
@@ -125,10 +125,6 @@
    "look": "tarnish",
    "stages": [
     {
-     "tool": "blast",
-     "to": "brassraw"
-    },
-    {
      "tool": "polish",
      "to": "brass"
     }
@@ -192,8 +188,8 @@
      "to": "steel"
     },
     {
-     "tool": "polish",
-     "to": "chrome"
+     "tool": "torch",
+     "to": "blued"
     }
    ],
    "after": [
@@ -307,7 +303,8 @@
     0,
     0,
     -23
-   ]
+   ],
+   "set": "bell"
   },
   {
    "id": "bellr",
@@ -340,7 +337,8 @@
     0,
     0,
     23
-   ]
+   ],
+   "set": "bell"
   },
   {
    "id": "hammer",
@@ -348,11 +346,7 @@
    "look": "rust",
    "stages": [
     {
-     "tool": "blast",
-     "to": "steel"
-    },
-    {
-     "tool": "polish",
+     "tool": "laser",
      "to": "chrome"
     }
    ],
@@ -383,10 +377,6 @@
    "look": "rust",
    "stages": [
     {
-     "tool": "blast",
-     "to": "steel"
-    },
-    {
      "tool": "polish",
      "to": "chrome"
     }
@@ -407,17 +397,14 @@
     40,
     90
    ],
-   "stuck": true
+   "stuck": true,
+   "set": "foot"
   },
   {
    "id": "footr",
    "name": "오른쪽 다리",
    "look": "rust",
    "stages": [
-    {
-     "tool": "blast",
-     "to": "steel"
-    },
     {
      "tool": "polish",
      "to": "chrome"
@@ -439,7 +426,8 @@
     -20,
     90
    ],
-   "stuck": true
+   "stuck": true,
+   "set": "foot"
   }
  ],
  "fasteners": [
@@ -624,5 +612,65 @@
   "art": "clock",
   "sizeM": 0.113
  },
- "sky": "dawn"
+ "sky": "dawn",
+ "toys": [
+  {
+   "kind": "ring",
+   "parts": [
+    "belll",
+    "bellr",
+    "hammer"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    0,
+    0.15,
+    0
+   ],
+   "sound": "ring",
+   "ringSec": 1.6
+  },
+  {
+   "kind": "spin",
+   "parts": [
+    "hands"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    0,
+    0.09,
+    0.0186
+   ],
+   "loose": 5,
+   "every": 0.2618,
+   "sound": "tick"
+  },
+  {
+   "kind": "spin",
+   "parts": [
+    "key"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    0,
+    0.09,
+    -0.0337
+   ],
+   "loose": 8,
+   "every": 0.8,
+   "sound": "ratchet"
+  }
+ ]
 }

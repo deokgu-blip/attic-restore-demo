@@ -1,0 +1,486 @@
+{
+ "id": "iron",
+ "name": "수탉 잠금쇠 숯다리미",
+ "origin": "인도, 1920년대",
+ "base": "sole",
+ 
+ "hoverM": 0.06,
+ "parts": [
+  {
+   "id": "sole",
+   "name": "밑판",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [
+    "body"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.31,
+    0,
+    -0.2
+   ],
+   "turn": [
+    0,
+    12,
+    0
+   ]
+  },
+  {
+   "id": "body",
+   "name": "몸통",
+   "look": "oldpaint",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "steel"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [
+    "grate"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.32,
+    0,
+    -0.2
+   ],
+   "turn": [
+    0,
+    -10,
+    0
+   ],
+   "color": 1,
+   "old": "#2f4a5a"
+  },
+  {
+   "id": "grate",
+   "name": "재받이",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "torch",
+     "to": "blued"
+    }
+   ],
+   "after": [
+    "lid"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.02,
+    0,
+    -0.27
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "lid",
+   "name": "뚜껑",
+   "look": "oldpaint",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "steel"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [
+    "latch",
+    "posts"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.36,
+    0,
+    0.03
+   ],
+   "turn": [
+    0,
+    16,
+    0
+   ],
+   "color": 1,
+   "old": "#2f4a5a"
+  },
+  {
+   "id": "latch",
+   "name": "수탉 잠금쇠",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "tray": [
+    0.45,
+    0,
+    0.02
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "stuck": true
+  },
+  {
+   "id": "posts",
+   "name": "손잡이 기둥",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [
+    "shield"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.14,
+    0,
+    0.27
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "shield",
+   "name": "열막이 판",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "grip"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.15,
+    0,
+    0.27
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "grip",
+   "name": "손잡이",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.36,
+    0,
+    0.19
+   ],
+   "turn": [
+    0,
+    24,
+    0
+   ],
+   "old": "#5a3a24",
+   "stuck": true
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hinge",
+   "kind": "nail",
+   "at": [
+    -0.0975,
+    0.069,
+    0.0106
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "lid",
+   "holds": [
+    "lid"
+   ]
+  },
+  {
+   "id": "end",
+   "kind": "screw",
+   "at": [
+    0.0407,
+    0.145,
+    0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "on": "grip",
+   "holds": [
+    "grip"
+   ]
+  },
+  {
+   "id": "post0",
+   "kind": "screw",
+   "at": [
+    -0.0705,
+    0.0794,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "posts",
+   "holds": [
+    "posts"
+   ],
+   "scale": 0.9
+  },
+  {
+   "id": "post1",
+   "kind": "screw",
+   "at": [
+    0.0505,
+    0.0794,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "posts",
+   "holds": [
+    "posts"
+   ],
+   "scale": 0.9
+  },
+  {
+   "id": "sole0",
+   "kind": "bolt",
+   "at": [
+    -0.05,
+    0.0,
+    0
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "on": "sole",
+   "holds": [
+    "body"
+   ]
+  },
+  {
+   "id": "sole1",
+   "kind": "bolt",
+   "at": [
+    0.048,
+    0.0,
+    0
+   ],
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "on": "sole",
+   "holds": [
+    "body"
+   ]
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 201",
+   "rgb": "#2b3f66"
+  },
+  {
+   "code": "G 114",
+   "rgb": "#7c2320"
+  },
+  {
+   "code": "G 305",
+   "rgb": "#1f4d3d"
+  },
+  {
+   "code": "G 412",
+   "rgb": "#c9ccc4"
+  },
+  {
+   "code": "G 007",
+   "rgb": "#1c1c1f"
+  },
+  {
+   "code": "G 530",
+   "rgb": "#c4681f"
+  },
+  {
+   "code": "G 618",
+   "rgb": "#d8a92f"
+  },
+  {
+   "code": "G 722",
+   "rgb": "#5e7f8c"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    0.0,
+    0.03,
+    0.046
+   ],
+   "text": "속에 벌겋게 단 숯을 넣어 썼다. 불 위에 올려 데우는 통쇠 다리미보다 열이 오래갔다."
+  },
+  {
+   "at": [
+    -0.044,
+    0.03,
+    0.049
+   ],
+   "text": "옆구리의 구멍으로 바람이 들어가야 숯이 꺼지지 않는다. 앞뒤로 흔들어 불씨를 살렸다."
+  },
+  {
+   "at": [
+    0.09,
+    0.1,
+    0.006
+   ],
+   "text": "앞의 잠금쇠는 다림질하다 뚜껑이 열려 숯이 쏟아지는 것을 막는다. 수탉 모양이 가장 흔했다."
+  },
+  {
+   "at": [
+    -0.01,
+    0.118,
+    0.02
+   ],
+   "text": "손잡이 밑의 판은 뚜껑에서 올라오는 열이 손에 바로 닿지 않게 한다."
+  }
+ ],
+ "sky": "dawn",
+ "toys": [
+  {
+   "kind": "spin",
+   "parts": [
+    "lid",
+    "posts",
+    "grip",
+    "shield",
+    "latch"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    -0.1,
+    0.066,
+    0
+   ],
+   "min": 0,
+   "max": 1.15,
+   "loose": 7,
+   "every": 0.3,
+   "sound": "creak"
+  }
+ ]
+}

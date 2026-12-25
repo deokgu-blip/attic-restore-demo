@@ -3,7 +3,7 @@
  "name": "뚜껑 달린 놋쇠 나침반",
  "origin": "영국, 1900년대",
  "base": "case",
- "bath": true,
+ 
  "hoverM": 0.055,
  "parts": [
   {
@@ -78,10 +78,6 @@
    "look": "tarnish",
    "stages": [
     {
-     "tool": "blast",
-     "to": "brassraw"
-    },
-    {
      "tool": "polish",
      "to": "brass"
     }
@@ -143,8 +139,8 @@
      "to": "steel"
     },
     {
-     "tool": "polish",
-     "to": "chrome"
+     "tool": "torch",
+     "to": "blued"
     }
    ],
    "after": [
@@ -202,11 +198,7 @@
    "look": "tarnish",
    "stages": [
     {
-     "tool": "blast",
-     "to": "brassraw"
-    },
-    {
-     "tool": "polish",
+     "tool": "laser",
      "to": "brass"
     }
    ],
@@ -343,5 +335,63 @@
  "dial": {
   "art": "compass",
   "sizeM": 0.112
- }
+ },
+ "toys": [
+  {
+   "kind": "spin",
+   "parts": [
+    "needle"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    0,
+    0.098,
+    0
+   ],
+   "back": "spring",
+   "links": [
+    {
+     "kind": "spin",
+     "parts": [
+      "glass"
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "at": [
+      0,
+      0.098,
+      0
+     ],
+     "k": 0
+    }
+   ]
+  },
+  {
+   "kind": "spin",
+   "parts": [
+    "lid"
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "at": [
+    0,
+    0.1585,
+    -0.0035
+   ],
+   "min": 0,
+   "max": 2.95,
+   "loose": 5,
+   "sound": "place"
+  }
+ ]
 }

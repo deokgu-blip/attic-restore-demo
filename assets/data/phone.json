@@ -3,7 +3,6 @@
  "name": "탁상 다이얼 전화기",
  "origin": "유럽, 1930년대",
  "base": "pan",
- "bath": true,
  "hoverM": 0.075,
  "parts": [
   {
@@ -152,11 +151,7 @@
    "look": "tarnish",
    "stages": [
     {
-     "tool": "blast",
-     "to": "brassraw"
-    },
-    {
-     "tool": "polish",
+     "tool": "laser",
      "to": "brass"
     }
    ],
@@ -313,7 +308,8 @@
     30,
     0
    ],
-   "stuck": true
+   "stuck": true,
+   "set": "cup"
   },
   {
    "id": "earpad",
@@ -349,7 +345,8 @@
     0,
     0
    ],
-   "color": 0
+   "color": 0,
+   "set": "pad"
   },
   {
    "id": "mouth",
@@ -383,7 +380,8 @@
     -20,
     0
    ],
-   "stuck": true
+   "stuck": true,
+   "set": "cup"
   },
   {
    "id": "horn",
@@ -419,7 +417,8 @@
     0,
     0
    ],
-   "color": 0
+   "color": 0,
+   "set": "pad"
   }
  ],
  "fasteners": [
@@ -428,7 +427,7 @@
    "kind": "bolt",
    "at": [
     -0.083,
-    0.004,
+    0.0,
     0.064
    ],
    "axis": [
@@ -446,7 +445,7 @@
    "kind": "bolt",
    "at": [
     0.083,
-    0.004,
+    0.0,
     -0.064
    ],
    "axis": [
@@ -465,7 +464,7 @@
    "at": [
     0,
     0.064,
-    0.0906
+    0.0972
    ],
    "axis": [
     0,
@@ -581,7 +580,7 @@
    "at": [
     0.026,
     0.064,
-    0.094
+    0.1006
    ],
    "text": "다이얼을 돌렸다 놓으면 태엽이 되돌아오며 번호만큼 전류를 끊는다. 0번은 열 번 끊는다."
   },
@@ -602,5 +601,71 @@
    "text": "수화기를 받침대에 올리면 그 무게로 안쪽 스위치가 눌려 통화가 끊긴다."
   }
  ],
- "sky": "dusk"
+ "sky": "dusk",
+ "toys": [
+  {
+   "kind": "spin",
+   "parts": [
+    "wheel"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    0,
+    0.064,
+    0.0938
+   ],
+   "min": -5.3,
+   "max": 0,
+   "back": "rewind",
+   "every": 0.524,
+   "sound": "tick"
+  },
+  {
+   "kind": "slide",
+   "parts": [
+    "handle",
+    "ear",
+    "earpad",
+    "mouth",
+    "horn"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "min": 0,
+   "max": 0.075,
+   "loose": 8,
+   "sound": "place"
+  },
+  {
+   "kind": "ring",
+   "parts": [
+    "bell",
+    "cradle"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    0,
+    0.1252,
+    0
+   ],
+   "sound": "ring",
+   "ringSec": 1.6
+  }
+ ]
 }

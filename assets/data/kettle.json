@@ -3,7 +3,7 @@
  "name": "구리 주전자와 화로",
  "origin": "네덜란드, 1890년대",
  "base": "stand",
- "bath": true,
+ 
  "hoverM": 0.075,
  "parts": [
   {
@@ -16,8 +16,8 @@
      "to": "steel"
     },
     {
-     "tool": "polish",
-     "to": "chrome"
+     "tool": "torch",
+     "to": "blued"
     }
    ],
    "after": [],
@@ -43,11 +43,7 @@
    "look": "tarnish",
    "stages": [
     {
-     "tool": "blast",
-     "to": "brassraw"
-    },
-    {
-     "tool": "polish",
+     "tool": "laser",
      "to": "brass"
     }
    ],
@@ -207,10 +203,6 @@
    "name": "들손",
    "look": "rust",
    "stages": [
-    {
-     "tool": "blast",
-     "to": "steel"
-    },
     {
      "tool": "polish",
      "to": "chrome"
@@ -391,6 +383,50 @@
     0.01
    ],
    "text": "쇠 들손은 불 위에서 뜨거워지므로 손이 닿는 곳만 나무로 감쌌다."
+  }
+ ],
+ "toys": [
+  {
+   "kind": "slide",
+   "parts": [
+    "lid",
+    "knob"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "min": 0,
+   "max": 0.055,
+   "loose": 9,
+   "sound": "lid"
+  },
+  {
+   "kind": "spin",
+   "parts": [
+    "handle",
+    "grip"
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "at": [
+    0,
+    0.152,
+    0
+   ],
+   "min": -1.05,
+   "max": 1.05,
+   "loose": 3,
+   "sound": "click"
   }
  ]
 }

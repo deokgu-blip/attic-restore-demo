@@ -1,0 +1,594 @@
+{
+ "id": "telescope",
+ "name": "놋쇠 망원경",
+ "origin": "영국, 1890년대",
+ "base": "mount",
+ 
+ "hoverM": 0.04,
+ "parts": [
+  {
+   "id": "mount",
+   "name": "받침쇠",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "torch",
+     "to": "blued"
+    }
+   ],
+   "after": [
+    "cradle",
+    "leg0",
+    "leg1",
+    "leg2"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.02,
+    0,
+    -0.27
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "cradle",
+   "name": "몸통 고리",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "tube"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.13,
+    0,
+    -0.24
+   ],
+   "turn": [
+    0,
+    0,
+    90
+   ]
+  },
+  {
+   "id": "tube",
+   "name": "나무 몸통",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [
+    "hood",
+    "collar"
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "tray": [
+    0.33,
+    0,
+    -0.21
+   ],
+   "turn": [
+    0,
+    -14,
+    0
+   ],
+   "old": "#5a3a24"
+  },
+  {
+   "id": "hood",
+   "name": "렌즈 갓",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "lens"
+   ],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "tray": [
+    0.46,
+    0,
+    -0.04
+   ],
+   "turn": [
+    0,
+    0,
+    90
+   ],
+   "stuck": true
+  },
+  {
+   "id": "lens",
+   "name": "앞 유리",
+   "look": "sooty",
+   "stages": [
+    {
+     "tool": "air",
+     "to": "lens"
+    }
+   ],
+   "after": [],
+   "out": [
+    1,
+    0,
+    0
+   ],
+   "tray": [
+    0.45,
+    0,
+    0.09
+   ],
+   "turn": [
+    0,
+    0,
+    90
+   ]
+  },
+  {
+   "id": "collar",
+   "name": "뒤 고리",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "draw"
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "tray": [
+    -0.46,
+    0,
+    0.0
+   ],
+   "turn": [
+    0,
+    0,
+    90
+   ],
+   "stuck": true
+  },
+  {
+   "id": "draw",
+   "name": "빼는 관",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [
+    "eye"
+   ],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "tray": [
+    -0.34,
+    0,
+    0.26
+   ],
+   "turn": [
+    0,
+    24,
+    0
+   ]
+  },
+  {
+   "id": "eye",
+   "name": "눈대는 고리",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    -1,
+    0,
+    0
+   ],
+   "tray": [
+    -0.45,
+    0,
+    0.13
+   ],
+   "turn": [
+    0,
+    0,
+    90
+   ],
+   "stuck": true
+  },
+  {
+   "id": "leg0",
+   "name": "나무 다리",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "tray": [
+    -0.2,
+    0,
+    -0.24
+   ],
+   "turn": [
+    -62.0,
+    0.0,
+    -0.0
+   ],
+   "old": "#5a3a24",
+   "set": "leg"
+  },
+  {
+   "id": "leg1",
+   "name": "나무 다리",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "tray": [
+    -0.33,
+    0,
+    -0.19
+   ],
+   "turn": [
+    27.0,
+    13.3,
+    51.8
+   ],
+   "old": "#5a3a24",
+   "set": "leg"
+  },
+  {
+   "id": "leg2",
+   "name": "나무 다리",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    -1,
+    0
+   ],
+   "tray": [
+    0.14,
+    0,
+    0.27
+   ],
+   "turn": [
+    27.0,
+    -13.3,
+    -51.8
+   ],
+   "old": "#5a3a24",
+   "set": "leg"
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hood0",
+   "kind": "screw",
+   "at": [
+    0.0645,
+    0.1948,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "hood",
+   "holds": [
+    "hood"
+   ],
+   "scale": 0.55
+  },
+  {
+   "id": "grip0",
+   "kind": "screw",
+   "at": [
+    0.006,
+    0.14,
+    0.0101
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "cradle",
+   "holds": [
+    "cradle"
+   ],
+   "scale": 0.8
+  },
+  {
+   "id": "leg0s",
+   "kind": "screw",
+   "at": [
+    0.006,
+    0.1046,
+    -0.0278
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "leg0",
+   "holds": [
+    "leg0"
+   ],
+   "scale": 0.8
+  },
+  {
+   "id": "leg1s",
+   "kind": "screw",
+   "at": [
+    -0.01808,
+    0.1046,
+    0.0139
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "leg1",
+   "holds": [
+    "leg1"
+   ],
+   "scale": 0.8
+  },
+  {
+   "id": "leg2s",
+   "kind": "screw",
+   "at": [
+    0.03008,
+    0.1046,
+    0.0139
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "on": "leg2",
+   "holds": [
+    "leg2"
+   ],
+   "scale": 0.8
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 201",
+   "rgb": "#2b3f66"
+  },
+  {
+   "code": "G 114",
+   "rgb": "#7c2320"
+  },
+  {
+   "code": "G 305",
+   "rgb": "#1f4d3d"
+  },
+  {
+   "code": "G 412",
+   "rgb": "#c9ccc4"
+  },
+  {
+   "code": "G 007",
+   "rgb": "#1c1c1f"
+  },
+  {
+   "code": "G 530",
+   "rgb": "#c4681f"
+  },
+  {
+   "code": "G 618",
+   "rgb": "#d8a92f"
+  },
+  {
+   "code": "G 722",
+   "rgb": "#5e7f8c"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    0.08,
+    0.18,
+    0.022
+   ],
+   "text": "망원경은 1608년에 네덜란드의 안경장이 한스 리퍼르헤이가 특허를 신청하면서 널리 알려졌다."
+  },
+  {
+   "at": [
+    -0.09,
+    0.172,
+    0.014
+   ],
+   "text": "빼는 관을 밀고 당겨 초점을 맞춘다. 가까운 것을 볼수록 관을 길게 뺀다."
+  },
+  {
+   "at": [
+    0.105,
+    0.172,
+    0.02
+   ],
+   "text": "렌즈 앞의 갓은 옆에서 들어오는 빛을 막는다. 그래서 상이 뿌옇게 번지지 않는다."
+  },
+  {
+   "at": [
+    0.006,
+    0.1,
+    0.018
+   ],
+   "text": "갈릴레이는 1610년에 직접 만든 망원경으로 목성을 도는 위성 네 개를 찾았다."
+  }
+ ],
+ "sky": "night",
+ "toys": [
+  {
+   "kind": "slide",
+   "parts": [
+    "draw",
+    "eye"
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "min": 0,
+   "max": 0.05,
+   "loose": 8,
+   "every": 0.012,
+   "sound": "click"
+  },
+  {
+   "kind": "spin",
+   "parts": [
+    "tube",
+    "hood",
+    "lens",
+    "collar",
+    "cradle"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    0.006,
+    0.137,
+    0
+   ],
+   "min": -0.55,
+   "max": 0.45,
+   "loose": 6,
+   "links": [
+    {
+     "kind": "spin",
+     "parts": [
+      "draw",
+      "eye"
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "at": [
+      0.006,
+      0.137,
+      0
+     ],
+     "k": 1
+    }
+   ]
+  }
+ ]
+}

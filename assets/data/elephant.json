@@ -35,7 +35,7 @@
  "name": "바퀴 달린 나무 코끼리",
  "origin": "독일, 1910년대",
  "base": "body",
- "bath": true,
+ 
  "hoverM": 0.075,
  "parts": [
   {
@@ -151,7 +151,8 @@
     0
    ],
    "color": 0,
-   "old": "#8d2f26"
+   "old": "#8d2f26",
+   "set": "ear"
   },
   {
    "id": "earb",
@@ -188,7 +189,8 @@
     0
    ],
    "color": 0,
-   "old": "#8d2f26"
+   "old": "#8d2f26",
+   "set": "ear"
   },
   {
    "id": "saddle",
@@ -227,10 +229,6 @@
    "name": "끄는 고리",
    "look": "tarnish",
    "stages": [
-    {
-     "tool": "blast",
-     "to": "brassraw"
-    },
     {
      "tool": "polish",
      "to": "brass"
@@ -284,7 +282,8 @@
     0,
     0
    ],
-   "old": "#58734f"
+   "old": "#58734f",
+   "set": "wheel"
   },
   {
    "id": "wheel0b",
@@ -316,7 +315,8 @@
     0,
     0
    ],
-   "old": "#58734f"
+   "old": "#58734f",
+   "set": "wheel"
   },
   {
    "id": "wheel1f",
@@ -348,7 +348,8 @@
     0,
     0
    ],
-   "old": "#58734f"
+   "old": "#58734f",
+   "set": "wheel"
   },
   {
    "id": "wheel1b",
@@ -380,7 +381,8 @@
     0,
     0
    ],
-   "old": "#58734f"
+   "old": "#58734f",
+   "set": "wheel"
   }
  ],
  "fasteners": [
@@ -559,6 +561,69 @@
     0.004
    ],
    "text": "가슴의 고리에 끈을 묶어 끌었다. 바퀴 축을 일부러 가운데에서 벗어나게 달아 코끼리가 뒤뚱거리게 만든 것도 있다."
+  }
+ ],
+ "toys": [
+  {
+   "kind": "spin",
+   "parts": [
+    "wheel0f",
+    "wheel0b"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    -0.044,
+    0.024,
+    0
+   ],
+   "loose": 0.7,
+   "every": 1.05,
+   "sound": "click",
+   "links": [
+    {
+     "kind": "spin",
+     "parts": [
+      "wheel1f",
+      "wheel1b"
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "at": [
+      0.068,
+      0.024,
+      0
+     ],
+     "k": 1
+    }
+   ]
+  },
+  {
+   "kind": "spin",
+   "parts": [
+    "head",
+    "earf",
+    "earb"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    -0.072,
+    0.118,
+    0
+   ],
+   "min": -0.1,
+   "max": 0.16,
+   "back": "spring"
   }
  ]
 }

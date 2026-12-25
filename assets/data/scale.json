@@ -1,0 +1,573 @@
+{
+ "id": "scale",
+ "name": "두 접시 저울",
+ "origin": "영국, 1910년대",
+ "base": "base",
+ 
+ "hoverM": 0.05,
+ "parts": [
+  {
+   "id": "base",
+   "name": "받침",
+   "look": "oldpaint",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "steel"
+    },
+    {
+     "tool": "primer",
+     "to": "primer"
+    },
+    {
+     "tool": "paint",
+     "to": "paint"
+    }
+   ],
+   "after": [
+    "beam",
+    "badge",
+    "block"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.31,
+    0,
+    -0.19
+   ],
+   "turn": [
+    0,
+    10,
+    0
+   ],
+   "color": 2,
+   "old": "#7c2f26"
+  },
+  {
+   "id": "beam",
+   "name": "저울대",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "polish",
+     "to": "chrome"
+    }
+   ],
+   "after": [
+    "cupl",
+    "cupr",
+    "needle"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.05,
+    0,
+    -0.27
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "needle",
+   "name": "바늘",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "steel"
+    },
+    {
+     "tool": "torch",
+     "to": "blued"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.47,
+    0,
+    0.0
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "badge",
+   "name": "이름판",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.45,
+    0,
+    0.12
+   ],
+   "turn": [
+    -90,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "cupl",
+   "name": "접시 받침",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "chrome"
+    }
+   ],
+   "after": [
+    "panl"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.13,
+    0,
+    0.27
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "set": "cup"
+  },
+  {
+   "id": "cupr",
+   "name": "접시 받침",
+   "look": "rust",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "chrome"
+    }
+   ],
+   "after": [
+    "panr"
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.01,
+    0,
+    0.27
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "set": "cup"
+  },
+  {
+   "id": "panl",
+   "name": "접시",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.33,
+    0,
+    -0.2
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "set": "pan"
+  },
+  {
+   "id": "panr",
+   "name": "접시",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "blast",
+     "to": "brassraw"
+    },
+    {
+     "tool": "polish",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    -0.4,
+    0,
+    0.12
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "set": "pan"
+  },
+  {
+   "id": "block",
+   "name": "추 받침",
+   "look": "oldwood",
+   "stages": [
+    {
+     "tool": "strip",
+     "to": "woodraw"
+    },
+    {
+     "tool": "varnish",
+     "to": "varnish"
+    }
+   ],
+   "after": [
+    "weights"
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "tray": [
+    0.2,
+    0,
+    0.28
+   ],
+   "turn": [
+    0,
+    0,
+    0
+   ],
+   "old": "#5a3a24"
+  },
+  {
+   "id": "weights",
+   "name": "놋쇠 추",
+   "look": "tarnish",
+   "stages": [
+    {
+     "tool": "laser",
+     "to": "brass"
+    }
+   ],
+   "after": [],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "tray": [
+    0.36,
+    0,
+    0.24
+   ],
+   "turn": [
+    0,
+    18,
+    0
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "axis",
+   "kind": "bolt",
+   "at": [
+    0,
+    0.096,
+    -0.0221
+   ],
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "on": "base",
+   "holds": [
+    "beam"
+   ]
+  },
+  {
+   "id": "ndl",
+   "kind": "screw",
+   "at": [
+    0,
+    0.096,
+    0.0263
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "needle",
+   "holds": [
+    "needle"
+   ],
+   "scale": 0.8
+  },
+  {
+   "id": "cup0",
+   "kind": "screw",
+   "at": [
+    -0.088,
+    0.0995,
+    0.0129
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "cupl",
+   "holds": [
+    "cupl"
+   ],
+   "scale": 0.8
+  },
+  {
+   "id": "cup1",
+   "kind": "screw",
+   "at": [
+    0.088,
+    0.0995,
+    0.0129
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "cupr",
+   "holds": [
+    "cupr"
+   ],
+   "scale": 0.8
+  },
+  {
+   "id": "bdg0",
+   "kind": "nail",
+   "at": [
+    -0.0255,
+    0.043,
+    0.0324
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "badge",
+   "holds": [
+    "badge"
+   ],
+   "scale": 0.55
+  },
+  {
+   "id": "bdg1",
+   "kind": "nail",
+   "at": [
+    0.0255,
+    0.043,
+    0.0324
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "on": "badge",
+   "holds": [
+    "badge"
+   ],
+   "scale": 0.55
+  }
+ ],
+ "palette": [
+  {
+   "code": "G 201",
+   "rgb": "#2b3f66"
+  },
+  {
+   "code": "G 114",
+   "rgb": "#7c2320"
+  },
+  {
+   "code": "G 305",
+   "rgb": "#1f4d3d"
+  },
+  {
+   "code": "G 412",
+   "rgb": "#c9ccc4"
+  },
+  {
+   "code": "G 007",
+   "rgb": "#1c1c1f"
+  },
+  {
+   "code": "G 530",
+   "rgb": "#c4681f"
+  },
+  {
+   "code": "G 618",
+   "rgb": "#d8a92f"
+  },
+  {
+   "code": "G 722",
+   "rgb": "#5e7f8c"
+  }
+ ],
+ "stories": [
+  {
+   "at": [
+    0.0,
+    0.14,
+    0.026
+   ],
+   "text": "바늘이 가운데에 서면 양쪽 무게가 같다. 주인과 손님이 마주 보고 함께 확인했다."
+  },
+  {
+   "at": [
+    0.088,
+    0.15,
+    0.04
+   ],
+   "text": "접시를 저울대 위에 얹는 방식은 프랑스 수학자 로베르발이 1669년에 내놓았다. 물건을 접시 어디에 놓아도 무게가 같게 나온다."
+  },
+  {
+   "at": [
+    -0.02,
+    0.03,
+    0.076
+   ],
+   "text": "추는 놋쇠로 깎았다. 쇠는 녹이 슬면 무게가 달라지기 때문이다."
+  },
+  {
+   "at": [
+    0.0,
+    0.05,
+    0.032
+   ],
+   "text": "가게 저울은 해마다 검사를 받았다. 통과하면 추와 받침에 도장을 찍어 주었다."
+  }
+ ],
+ "toys": [
+  {
+   "kind": "spin",
+   "parts": [
+    "beam",
+    "needle"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "at": [
+    0,
+    0.0985,
+    0
+   ],
+   "min": -0.12,
+   "max": 0.12,
+   "back": "spring",
+   "sound": "click",
+   "links": [
+    {
+     "kind": "slide",
+     "parts": [
+      "cupl",
+      "panl"
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "k": -0.088
+    },
+    {
+     "kind": "slide",
+     "parts": [
+      "cupr",
+      "panr"
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "k": 0.088
+    }
+   ]
+  }
+ ]
+}
